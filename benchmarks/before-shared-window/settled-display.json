@@ -1,0 +1,314 @@
+{
+  "studioAcceptance": "failed: full-power studio field unavailable",
+  "records": [
+    {
+      "label": "cold studio lamp",
+      "size": null,
+      "published": false,
+      "rgbHash": null,
+      "request": {
+        "position": [
+          2.15,
+          1.62,
+          3.8
+        ],
+        "size": [
+          160,
+          90
+        ],
+        "worker": 1,
+        "newScene": true
+      },
+      "unresolvedSides": 39,
+      "settledComponents": [
+        1,
+        2,
+        3
+      ],
+      "contextRequests": 0,
+      "nonblack": 0,
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 3
+      },
+      "ms": 68.3,
+      "status": "The coupled settled field for this scene is unresolved. No illumination frame is available."
+    },
+    {
+      "label": "walk with fixed studio lamp",
+      "size": null,
+      "published": false,
+      "rgbHash": null,
+      "request": {
+        "position": [
+          2.0220324380525208,
+          1.62,
+          3.479610700726104
+        ],
+        "size": [
+          160,
+          90
+        ],
+        "worker": 1,
+        "newScene": false
+      },
+      "unresolvedSides": 39,
+      "settledComponents": [
+        1,
+        2,
+        3
+      ],
+      "contextRequests": 0,
+      "nonblack": 0,
+      "work": {
+        "sceneCompilations": 0,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      },
+      "ms": 1.4,
+      "status": "The coupled settled field for this scene is unresolved. No illumination frame is available."
+    },
+    {
+      "label": "same studio lamp camera at 4K",
+      "size": null,
+      "published": false,
+      "rgbHash": null,
+      "request": {
+        "position": [
+          2.0220324380525208,
+          1.62,
+          3.479610700726104
+        ],
+        "size": [
+          3840,
+          2160
+        ],
+        "worker": 1,
+        "newScene": false
+      },
+      "unresolvedSides": 39,
+      "settledComponents": [
+        1,
+        2,
+        3
+      ],
+      "contextRequests": 0,
+      "nonblack": 0,
+      "work": {
+        "sceneCompilations": 0,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      },
+      "ms": 1,
+      "status": "The coupled settled field for this scene is unresolved. No illumination frame is available."
+    },
+    {
+      "label": "source-free studio",
+      "size": [
+        160,
+        90
+      ],
+      "published": true,
+      "rgbHash": 3056280773,
+      "request": {
+        "position": [
+          2.0220324380525208,
+          1.62,
+          3.479610700726104
+        ],
+        "size": [
+          160,
+          90
+        ],
+        "worker": 1,
+        "newScene": true
+      },
+      "contextRequests": 1,
+      "nonblack": 0,
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 1
+      },
+      "ms": 65.5,
+      "status": "Settled field · 14400 visible surface positions."
+    },
+    {
+      "label": "source-free studio at 4K",
+      "size": [
+        3840,
+        2160
+      ],
+      "published": true,
+      "rgbHash": 3173801413,
+      "request": {
+        "position": [
+          2.0220324380525208,
+          1.62,
+          3.479610700726104
+        ],
+        "size": [
+          3840,
+          2160
+        ],
+        "worker": 1,
+        "newScene": false
+      },
+      "contextRequests": 1,
+      "nonblack": 0,
+      "work": {
+        "sceneCompilations": 0,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      },
+      "ms": 2604.5,
+      "status": "Settled field · 8294400 visible surface positions."
+    },
+    {
+      "label": "return to unresolved lamp",
+      "size": null,
+      "published": false,
+      "rgbHash": null,
+      "request": {
+        "position": [
+          2.0220324380525208,
+          1.62,
+          3.479610700726104
+        ],
+        "size": [
+          3840,
+          2160
+        ],
+        "worker": 1,
+        "newScene": true
+      },
+      "unresolvedSides": 39,
+      "settledComponents": [
+        1,
+        2,
+        3
+      ],
+      "contextRequests": 1,
+      "nonblack": 0,
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 3
+      },
+      "ms": 51.6,
+      "status": "The coupled settled field for this scene is unresolved. No illumination frame is available."
+    }
+  ],
+  "exactFiniteEmitter": [
+    {
+      "size": [
+        160,
+        90
+      ],
+      "position": [
+        1.9,
+        0.8,
+        2.5
+      ],
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 1,
+        "equilibriumSolves": 1
+      },
+      "published": true,
+      "nonblack": 12708,
+      "hash": 2008840592,
+      "covered": 13135
+    },
+    {
+      "size": [
+        160,
+        90
+      ],
+      "position": [
+        2.3,
+        0.8,
+        2.5
+      ],
+      "work": {
+        "sceneCompilations": 0,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      },
+      "published": true,
+      "nonblack": 12771,
+      "hash": -1709455675,
+      "covered": 13137
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "position": [
+        2.3,
+        0.8,
+        2.5
+      ],
+      "work": {
+        "sceneCompilations": 0,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      },
+      "published": true,
+      "nonblack": 7355830,
+      "hash": -229153493,
+      "covered": 7566668
+    },
+    {
+      "size": [
+        160,
+        90
+      ],
+      "position": [
+        2.3,
+        0.8,
+        2.5
+      ],
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 1,
+        "equilibriumSolves": 1
+      },
+      "published": true,
+      "nonblack": 12759,
+      "hash": -951092749,
+      "covered": 13137
+    }
+  ],
+  "queuedResize": [
+    {
+      "position": [
+        2.0220324380525208,
+        1.62,
+        3.479610700726104
+      ],
+      "size": [
+        3840,
+        2160
+      ],
+      "worker": 1,
+      "newScene": false
+    },
+    {
+      "position": [
+        2.0220324380525208,
+        1.62,
+        3.479610700726104
+      ],
+      "size": [
+        160,
+        90
+      ],
+      "worker": 1,
+      "newScene": false
+    }
+  ],
+  "errors": []
+}

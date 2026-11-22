@@ -55,3 +55,49 @@ export function scalarValue(value) {
   const q = exact(value);
   return typeof value === 'string' && !value.includes('/') ? Number(value) : approximate(q);
 }
+
+export const divQ = (a, b) => ratio(a.n * b.d, a.d * b.n);
+export const absQ = (a) => (a.n < 0n ? { n: -a.n, d: a.d } : a);
+export const dotQ = (a, b) => a.reduce((z, v, k) => addQ(z, mulQ(v, b[k])), exact(0));
+export const crossQ = (a, b) =>
+  [0, 1, 2].map((k) => subQ(mulQ(a[(k + 1) % 3], b[(k + 2) % 3]), mulQ(a[(k + 2) % 3], b[(k + 1) % 3])));
+
+// Correctly round a rational result once, including the binary64 subnormal range.
+export function roundedNumber(q) {
+  if (!q.n) return 0;
+  if (q.n < 0n) return -roundedNumber({ n: -q.n, d: q.d });
+  let exponent = q.n.toString(2).length - q.d.toString(2).length;
+  if (exponent >= 0 ? q.n < q.d << BigInt(exponent) : q.n << BigInt(-exponent) < q.d) exponent--;
+  const power = Math.max(-1074, exponent - 52);
+  const a = power < 0 ? q.n << BigInt(-power) : q.n,
+    b = power > 0 ? q.d << BigInt(power) : q.d;
+  let m = a / b;
+  const twice = 2n * (a - m * b);
+  if (twice > b || (twice === b && m & 1n)) m++;
+  return Number(m) * 2 ** power;
+}
+
+export function integerRoot(n) {
+  if (n < 2n) return n;
+  let x = 1n << BigInt(Math.ceil(n.toString(2).length / 2));
+  for (;;) {
+    const y = (x + n / x) >> 1n;
+    if (y >= x) return x;
+    x = y;
+  }
+}
+// Round the square root of a nonnegative rational by comparing its square
+// with the exact midpoint between two adjacent output values.
+export function roundedRoot(q) {
+  if (q.n < 0n) throw RangeError('Negative squared magnitude');
+  if (!q.n) return 0;
+  let exponent = q.n.toString(2).length - q.d.toString(2).length;
+  if (exponent >= 0 ? q.n < q.d << BigInt(exponent) : q.n << BigInt(-exponent) < q.d) exponent--;
+  const step = Math.max(-1074, Math.floor(exponent / 2) - 52);
+  const a = step < 0 ? q.n << BigInt(-2 * step) : q.n,
+    b = step > 0 ? q.d << BigInt(2 * step) : q.d;
+  let m = integerRoot(a / b);
+  const middle = (2n * m + 1n) ** 2n * b;
+  if (4n * a > middle || (4n * a === middle && m & 1n)) m++;
+  return Number(m) * 2 ** step;
+}

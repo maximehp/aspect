@@ -1,0 +1,64 @@
+{
+  "sourceSnapshotSHA256": "5635a505d5c22ce7d84cf65087c1ef5bb994b93db9389e85dbe5a68531e08491",
+  "complete": false,
+  "replays": {
+    "one-slat": {
+      "renderer": "reciprocal-apertures",
+      "extra": 0,
+      "slats": 1,
+      "matched": 120,
+      "optionalOpticsRequests": [],
+      "missing": [],
+      "startToSwapMs": {
+        "median": 1446.26,
+        "p95": 1580.91
+      },
+      "throughBothMs": {
+        "median": 1446.26,
+        "p95": 1580.91
+      },
+      "finishedMs": {
+        "median": 1440.95,
+        "p95": 1573.5
+      },
+      "cameraMs": {
+        "median": 2.1,
+        "p95": 2.6
+      },
+      "peakCountedMiB": 42.30027770996094,
+      "meanUnknownsPerChannel": 716.525,
+      "meanApertureTerms": 2884.5666666666666,
+      "meanPolynomialProducts": 1142794.175,
+      "overFrameBudget": {
+        "1": 120,
+        "16.666666666666668": 120
+      },
+      "maxAlgebraicResidual": 8.601045648371206e-16,
+      "assemblyMs": {
+        "median": 1343.75,
+        "p95": 1458.5
+      },
+      "solveMs": {
+        "median": 69.25,
+        "p95": 83.3
+      },
+      "preparationMs": {
+        "median": 1412.9,
+        "p95": 1550.1
+      },
+      "applyAndDrawMs": {
+        "median": 0.1,
+        "p95": 0.2
+      },
+      "markAndFinishMs": {
+        "median": 27.3,
+        "p95": 38.3
+      },
+      "syncToSwapMs": {
+        "median": 4.08,
+        "p95": 9.96
+      },
+      "beforeSync": 0
+    }
+  }
+}

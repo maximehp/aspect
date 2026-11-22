@@ -1,3 +1,4 @@
+import { withSheetEdges } from './sheet-geometry.js';
 import { DEFAULT_LAMP_RGB } from './lamp.js';
 import { roundedBox } from './rounded-box.js';
 
@@ -21,8 +22,8 @@ export const START_CAMERA = {
 
 export const WALK_BOUNDS = { minX: -3.16, maxX: 3.16, minZ: -4.16, maxZ: 4.26 };
 
-function rectangle(id, center, axisU, axisV, color) {
-  return { id, center, axisU, axisV, color };
+function rectangle(id, center, axisU, axisV, color, edges) {
+  return withSheetEdges({ id, center, axisU, axisV, color }, edges);
 }
 
 function block(id, [x, y, z], [width, height, depth], color, caps = true) {
@@ -43,7 +44,7 @@ function block(id, [x, y, z], [width, height, depth], color, caps = true) {
 // The four pieces meet at the window edges. The opening has no surface.
 function windowWall(id, y0, y1, z0, z1) {
   return rectangle(id, [-3.4, (y0 + y1) / 2, (z0 + z1) / 2],
-    [0, 0, (z1 - z0) / 2], [0, (y1 - y0) / 2, 0], plaster);
+    [0, 0, (z1 - z0) / 2], [0, (y1 - y0) / 2, 0], plaster, [[z0,z1],[y0,y1]]);
 }
 
 const limestoneFloor = rectangle('floor', [0, 0, 0.05], [3.4, 0, 0], [0, 0, 4.45], limestone);
@@ -58,6 +59,15 @@ const walls = [
   windowWall('window-front', 0.94, 3.10, 0.75, 4.5),
   rectangle('exterior-wall', [-6.9, 2.5, -1.5], [0, 0, 15], [0, 7, 0], [0.58, 0.69, 0.72]),
 ];
+
+// A spatial emitter with a warm end and a cool end across the studio.
+const luminousCeiling = {...walls[0],emission:[
+  {powers:[0,0,0],rgb:[0.42,0.30,0.38]},
+  {powers:[1,0,0],rgb:[0.095,0,-0.080]},
+  {powers:[0,0,2],rgb:[0.003,0.004,0.002]},
+]};
+const ceilingSourceWalls=[luminousCeiling,...walls.slice(1)];
+const unpoweredLamp=[0,0,0];
 
 const floors = {
   limestone: limestoneFloor,
@@ -101,13 +111,17 @@ export function buildRoom({
   slats = 9,
   radius = slats===1 ? "0.028" : "0.008",
   secondRadius = radius,
+  illumination = 'lamp',
+  intensity = 1,
   layout = 'studio',
   floor = 'limestone',
 } = {}) {
+  if (!Number.isFinite(intensity) || intensity < 0) throw RangeError('Light intensity must be finite and nonnegative');
+  const suppliedWalls = illumination === 'ceiling' ? ceilingSourceWalls : walls;
   return {
     rectangles: [
       floors[floor],
-      ...walls,
+      ...suppliedWalls.map(wall => !wall.emission || intensity===1 ? wall : {...wall, emission:wall.emission.map(t=>({...t,rgb:t.rgb.map(x=>x*intensity)}))}),
       ...furnishings[layout],
     ],
     roundedBoxes: [
@@ -115,6 +129,6 @@ export function buildRoom({
       ...(secondBlind ? interiorBlind(secondAngle,secondRadius,slats) : []),
     ],
     lightPosition,
-    lampRGB: DEFAULT_LAMP_RGB,
+    lampRGB: illumination==='ceiling'?unpoweredLamp:DEFAULT_LAMP_RGB.map(v=>v*intensity),
   };
 }

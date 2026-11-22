@@ -1,0 +1,204 @@
+{
+  "geometry": {
+    "ms": 76.9929,
+    "peak_bytes": 5042527,
+    "counts": {
+      "edge checks": 3,
+      "rank tests": 3
+    },
+    "kernel_ops": 18
+  },
+  "merge": {
+    "ms": 6.5104,
+    "peak_bytes": 79614,
+    "counts": {
+      "pair factorizations merged": 3
+    },
+    "basis_ops": 9,
+    "global_rank": 3
+  },
+  "equilibrium": {
+    "ms": 3.0668,
+    "peak_bytes": 84447,
+    "counts": {
+      "material moments": 3,
+      "small solves": 1
+    },
+    "response_entries": 9,
+    "response_bits": 1513
+  },
+  "source": {
+    "ms": 1.5956,
+    "peak_bytes": 24193,
+    "counts": {
+      "source moments": 1
+    }
+  },
+  "publish": {
+    "ms": 0.7623,
+    "peak_bytes": 27476,
+    "counts": {
+      "response applications": 1
+    },
+    "field_ops": 19
+  },
+  "intensity": {
+    "ms": 1.2278,
+    "peak_bytes": 35952,
+    "counts": {
+      "unit lamp field scalings": 3
+    },
+    "field_ops": 21
+  },
+  "source shape": {
+    "ms": 3.119,
+    "peak_bytes": 53060,
+    "counts": {
+      "source moments": 1,
+      "response applications": 1
+    },
+    "field_ops": 24
+  },
+  "reflectance": {
+    "ms": 3.3366,
+    "peak_bytes": 57366,
+    "counts": {
+      "material moments": 1,
+      "rank-one response updates": 1,
+      "response applications": 1
+    },
+    "field_ops": 30
+  },
+  "shutter geometry": {
+    "ms": 9.5125,
+    "peak_bytes": 110854,
+    "counts": {
+      "old/new candidate tests": 3,
+      "edge checks": 1,
+      "screen certificates": 1
+    }
+  },
+  "shutter merge": {
+    "ms": 4.5463,
+    "peak_bytes": 43128,
+    "counts": {
+      "coupling assemblies": 1
+    },
+    "global_rank": 2
+  },
+  "shutter equilibrium": {
+    "ms": 0.2791,
+    "peak_bytes": 15222,
+    "counts": {
+      "small solves": 1
+    }
+  },
+  "shutter publish": {
+    "ms": 1.2906,
+    "peak_bytes": 32085,
+    "counts": {
+      "response applications": 1
+    },
+    "field_ops": 30
+  },
+  "orthographic prepare": {
+    "ms": 1.4352,
+    "peak_bytes": 30948,
+    "counts": {
+      "field coefficient extractions": 1,
+      "blocker boxes": 3
+    }
+  },
+  "camera": {
+    "ms": 39.6844,
+    "peak_bytes": 416565,
+    "counts": {
+      "whole-region projections": 1,
+      "transfer integrations": 0,
+      "equilibrium solves": 0
+    },
+    "field_ops": 18
+  },
+  "camera direct read": {
+    "ms": 0.1663,
+    "peak_bytes": 4706,
+    "counts": {
+      "whole-region primitives": 1,
+      "transfer integrations": 0,
+      "equilibrium solves": 0
+    }
+  },
+  "camera 160x90 box": {
+    "ms": 2.4113,
+    "peak_bytes": 53171,
+    "counts": {
+      "pixel polynomials": 1
+    },
+    "field_ops": 11
+  },
+  "camera 160x90 write": {
+    "ms": 0.1853,
+    "peak_bytes": 251456,
+    "counts": {
+      "pixel writes": 14400,
+      "transfer integrations": 0,
+      "equilibrium solves": 0
+    },
+    "output_bytes": 115200
+  },
+  "camera move": {
+    "ms": 47.4284,
+    "peak_bytes": 470684,
+    "counts": {
+      "whole-region projections": 1,
+      "transfer integrations": 0,
+      "equilibrium solves": 0
+    },
+    "field_ops": 21
+  },
+  "camera move direct read": {
+    "ms": 0.1381,
+    "peak_bytes": 3524,
+    "counts": {
+      "whole-region primitives": 1,
+      "transfer integrations": 0,
+      "equilibrium solves": 0
+    }
+  },
+  "camera move 160x90 box": {
+    "ms": 1.7969,
+    "peak_bytes": 37246,
+    "counts": {
+      "pixel polynomials": 1
+    },
+    "field_ops": 11
+  },
+  "camera move 160x90 write": {
+    "ms": 0.1652,
+    "peak_bytes": 250952,
+    "counts": {
+      "pixel writes": 14400,
+      "transfer integrations": 0,
+      "equilibrium solves": 0
+    },
+    "output_bytes": 115200
+  },
+  "camera move 3840x2160 box": {
+    "ms": 1.32,
+    "peak_bytes": 35597,
+    "counts": {
+      "pixel polynomials": 1
+    },
+    "field_ops": 11
+  },
+  "camera move 3840x2160 write": {
+    "ms": 21.1137,
+    "peak_bytes": 66558712,
+    "counts": {
+      "pixel writes": 8294400,
+      "transfer integrations": 0,
+      "equilibrium solves": 0
+    },
+    "output_bytes": 66355200
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "productionModules": [
+    "src/authored-scalar.js",
+    "src/cap-arithmetic.js",
+    "src/constant-domain.js",
+    "src/cpu-geometry.js",
+    "src/elementary-interval.js",
+    "src/field-raster.js",
+    "src/fillet-transport.js",
+    "src/join-sheets.js",
+    "src/light-work.js",
+    "src/optical-incidence.js",
+    "src/optical-reachability.js",
+    "src/optical-topology.js",
+    "src/painter.js",
+    "src/physical-worker.js",
+    "src/projected-incidence.js",
+    "src/projected-surfaces.js",
+    "src/projective-geometry.js",
+    "src/quadratic-real.js",
+    "src/quadratic-scalar.js",
+    "src/rectangle-aperture.js",
+    "src/room-display.js",
+    "src/rounded-box.js",
+    "src/rounded-elementary.js",
+    "src/settled-field.js",
+    "src/shape-support.js",
+    "src/sheet-geometry.js",
+    "src/solid-projection.js",
+    "src/spatial-emission.js",
+    "src/sphere-aperture.js",
+    "src/transfer-density.js"
+  ],
+  "combinedEmissionAndLamp": 1.0000000000000002,
+  "projectedShadowEdge": {
+    "sheet": {
+      "radiance": 0.08944271909999159,
+      "display": 81,
+      "quadratic": false
+    },
+    "sphere": {
+      "radiance": 0.125,
+      "display": 94,
+      "quadratic": true
+    },
+    "curvedPairDensity": 0.07167920320659116
+  },
+  "shallow": {
+    "clear": 0.125,
+    "blocked": [
+      0,
+      0,
+      0
+    ]
+  },
+  "penumbra": {
+    "edgeValue": 0,
+    "slitValue": 5.014467299723956e-18,
+    "outputRoundingChecks": 65
+  },
+  "planarCases": 6,
+  "sphereCases": 6,
+  "emittingSphere": {
+    "value": [
+      0.125,
+      0.125,
+      0.125
+    ],
+    "grazingValue": 5.774251126850791e-43,
+    "expression": "spherical-cap",
+    "density": [
+      0.039788735772973836,
+      0.039788735772973836,
+      0.039788735772973836
+    ],
+    "horizon": [
+      {
+        "h": -0.8,
+        "value": 0.00007974275507954436,
+        "expected": 0.00007974275477644167
+      },
+      {
+        "h": -0.2,
+        "value": 0.0024224186515974526,
+        "expected": 0.002422418650825593
+      },
+      {
+        "h": 0,
+        "value": 0.004069150864857139,
+        "expected": 0.0040691508639604974
+      },
+      {
+        "h": 0.6,
+        "value": 0.010924279665713825,
+        "expected": 0.010924279665417425
+      },
+      {
+        "h": 0.99,
+        "value": 0.015700160416378138,
+        "expected": 0.01570016041657097
+      }
+    ]
+  },
+  "separatedReflectors": {
+    "nearSide": [
+      0.11972823523038677,
+      0.11972823523038677,
+      0.11972823523038677
+    ],
+    "farSide": [
+      0.11972823523038677,
+      0.11972823523038677,
+      0.11972823523038677
+    ]
+  },
+  "pointLampHorizon": {
+    "obliqueValue": 1.3319721969083024e-55,
+    "grazingDensity": 2.9979907538604257e-56
+  },
+  "contact": {
+    "sealed": true,
+    "subUlpOpeningPublished": false
+  },
+  "rooms": [
+    {
+      "edits": {
+        "slats": 1
+      },
+      "cycle": {
+        "from": "ceiling",
+        "to": "exterior-wall",
+        "a": [
+          0.7854,
+          3.7,
+          1.73655
+        ],
+        "b": [
+          -6.9,
+          4.019,
+          -6.195
+        ]
+      },
+      "owners": 28,
+      "pairs": 378,
+      "certifiedZero": 15,
+      "checks": 740,
+      "clear": 330,
+      "tangential": 16
+    },
+    {
+      "edits": {
+        "slats": 1,
+        "angle": -0.8028514559173915
+      },
+      "cycle": {
+        "from": "ceiling",
+        "to": "exterior-wall",
+        "a": [
+          0.7854,
+          3.7,
+          1.73655
+        ],
+        "b": [
+          -6.9,
+          4.019,
+          -6.195
+        ]
+      },
+      "owners": 28,
+      "pairs": 378,
+      "certifiedZero": 15,
+      "checks": 740,
+      "clear": 327,
+      "tangential": 16
+    },
+    {
+      "edits": {
+        "slats": 9,
+        "secondBlind": true
+      },
+      "cycle": {
+        "from": "ceiling",
+        "to": "exterior-wall",
+        "a": [
+          0.7854,
+          3.7,
+          1.73655
+        ],
+        "b": [
+          -6.9,
+          4.019,
+          -6.195
+        ]
+      },
+      "owners": 45,
+      "pairs": 990,
+      "certifiedZero": 15,
+      "checks": 1964,
+      "clear": 787,
+      "tangential": 16
+    }
+  ]
+}

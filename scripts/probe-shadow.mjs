@@ -2,7 +2,7 @@
 // the inner box and the tangent cone of its axial fillet. Probe both sides of
 // each actual floor shadow edge at representable positions around its root.
 import { buildRoom } from '../src/room.js';
-import { roundedBoxDistance } from '../src/rounded-box.js';
+import { roundedBoxDistance } from '../src/rounded-intersection.js';
 import { exactRoundedHit } from '../src/exact-hit.js';
 import { exact, addQ, mulQ, approximate } from '../src/authored-scalar.js';
 import { filletBoundary } from '../src/silhouette.js';

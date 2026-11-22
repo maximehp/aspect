@@ -1,0 +1,13 @@
+{
+  "edits": {
+    "slats": 1
+  },
+  "width": 256,
+  "height": 144,
+  "published": false,
+  "passed": false,
+  "reason": "The coupled settled field for this scene is unresolved.",
+  "unresolvedSides": 39,
+  "covered": 0,
+  "measuredPhysicalImage": false
+}

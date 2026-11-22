@@ -60,6 +60,8 @@ class BrowserTab:
                 if "error" in message:
                     raise RuntimeError(message["error"])
                 return message["result"]
+            if message.get("method") in ("Inspector.targetCrashed", "Target.targetCrashed"):
+                raise RuntimeError("Chrome renderer crashed during the measured frame")
             if message.get("method") == "Network.requestWillBeSent":
                 url = message["params"]["request"]["url"]
                 if "/optical-operations.js" in url:
@@ -86,48 +88,34 @@ class BrowserTab:
 
 
 SETUP = """(async () => {
-  const { LiveRenderer } = await import('/src/room-display.js');
+  const { PhysicalRenderer } = await import('/src/room-display.js');
   window.pose = (await import('/src/motion-benchmark.js')).motionPose;
   const canvas = document.createElement('canvas');
   document.body.replaceChildren(canvas);
   canvas.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;display:block';
-  window.room = new LiveRenderer(canvas);
+  window.room = new PhysicalRenderer(canvas);
 })"""
 
-REPLAY = """(async (extra, slats, ticks, digest) => {
-  const times = [], gl = room.gl;
-  for (const tick of ticks) {
+REPLAY = """(async (extra, slats, ticks, digest, height) => {
+  const width=Math.round(height*16/9), times=[];
+  for(const tick of ticks){
     await new Promise(requestAnimationFrame);
-    const start = performance.now();
-    const {scene, camera} = pose(tick / 60, extra, slats);
-    const solution=await room.prepareScene(scene,camera,[3840,2160]);
-    const prepared=performance.now();
-    room.applyScene(scene,solution,start);
-    room.draw(camera, 1, [3840, 2160]);
-    const submitted=performance.now();
-    // Stamp this actual framebuffer, so compositor capture can identify its pose.
-    gl.enable(gl.SCISSOR_TEST);
-    for (let y = 0; y < 2; y++) for (let k = 0; k < 8; k++) {
-      const value = ((tick >> k) & 1) ^ y;
-      gl.scissor(120*k, 2160 - 135*(y+1), 120, 135);
-      gl.clearColor(value, value, value, 1);
-      gl.clear(gl.COLOR_BUFFER_BIT);
-    }
-    gl.disable(gl.SCISSOR_TEST);
-    room.synchronize();
-    times.push([performance.timeOrigin + start, performance.timeOrigin + performance.now(),room.frameStats.scanMs||0,
-      room.countedBytes(), solution.counts, solution.newJobs, solution.timings.workerMs,
-      solution.timings.assemblyMs, solution.timings.solve, prepared-start, submitted-prepared,
-      performance.now()-submitted, solution.history.at(-1), solution.operator.closure,
-      solution.maxMass, solution.timings.operatorMs]);
+    const start=performance.now(), {scene,camera}=pose(tick/60,extra,slats);
+    const result=await room.render(scene,camera,[width,height]);
+    if(!result.published)throw Error(result.reason);
+    const ctx=room.ctx;
+    let hash=null;
     if(digest){
-      const pixels=new Uint8Array(3840*2160*4);
-      gl.readPixels(0,0,3840,2160,gl.RGBA,gl.UNSIGNED_BYTE,pixels);
-      const hash=await crypto.subtle.digest('SHA-256',pixels);
-      times.at(-1).push(Array.from(new Uint8Array(hash),v=>v.toString(16).padStart(2,'0')).join(''));
+      const bytes=ctx.getImageData(0,0,width,height).data;
+      hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
     }
+    for(let y=0;y<2;y++)for(let k=0;k<8;k++){
+      ctx.fillStyle=(((tick>>k)&1)^y)?'white':'black';
+      ctx.fillRect(Math.round(width*k/32),Math.round(height*y/16),Math.ceil(width/32),Math.ceil(height/16));
+    }
+    times.push([performance.timeOrigin+start,performance.timeOrigin+performance.now(),result,hash]);
   }
-  for (let i = 0; i < 4; i++) await new Promise(requestAnimationFrame);
+  for(let i=0;i<4;i++)await new Promise(requestAnimationFrame);
   return times;
 })"""
 
@@ -153,8 +141,16 @@ def main():
                         help="Evenly spaced moving poses from the same two-second replay")
     parser.add_argument("--exclude-optional-optics", action="store_true", help="Block optional optical operation modules")
     parser.add_argument("--digest-frames", action="store_true", help="Hash every 4K framebuffer in a separate image comparison run")
+    parser.add_argument("--consecutive",action="store_true",help="Measure adjacent 60 Hz scene updates from tick zero")
+    parser.add_argument("--ticks", nargs="+", type=int,
+                        help="Explicit ordered game ticks, including the initial warm-up")
+    parser.add_argument("--height",type=int,choices=[90,108,144,1080,2160],default=2160)
     args = parser.parse_args()
-    ticks = [round(120*i/args.poses) for i in range(args.poses+1)]
+    ticks = list(range(args.poses+1)) if args.consecutive else [round(120*i/args.poses) for i in range(args.poses+1)]
+    if args.ticks is not None:
+        if len(args.ticks)<2 or any(t<0 or t>255 for t in args.ticks):
+            parser.error("The stamped replay needs at least two ticks from 0 through 255")
+        ticks=args.ticks
     api = f"http://127.0.0.1:{args.port}/json/"
     page = urllib.parse.quote(args.room.rstrip("/") + "/motion.html", safe=":/")
     with urllib.request.urlopen(
@@ -164,10 +160,11 @@ def main():
     try:
         with closing(
             websocket.create_connection(
-                tab["webSocketDebuggerUrl"], suppress_origin=True, timeout=600
+                tab["webSocketDebuggerUrl"], suppress_origin=True, timeout=None
             )
         ) as ws:
             browser = BrowserTab(ws)
+            browser.call("Inspector.enable")
             browser.call("Network.enable")
             browser.call("Network.setCacheDisabled", cacheDisabled=True)
             if args.exclude_optional_optics:
@@ -189,9 +186,9 @@ def main():
             )
             rows = []
             for tick in ticks:
-                row, = browser.evaluate(REPLAY + "(" + ",".join(map(json.dumps, [args.extra, args.slats, [tick], args.digest_frames])) + ")")
+                row, = browser.evaluate(REPLAY + "(" + ",".join(map(json.dumps, [args.extra, args.slats, [tick], args.digest_frames, args.height])) + ")")
                 rows.append(row)
-                print(json.dumps({"tick": tick, "gpuMs": row[1]-row[0], "field": row[12]}), file=sys.stderr, flush=True)
+                print(json.dumps({"tick": tick, "finishedMs": row[1]-row[0], "settled": row[2]["settled"]}), file=sys.stderr, flush=True)
             # CDP may deliver the final stamped swap just after the draw returns.
             # Drain that event before asking Chrome to stop sending frames.
             deadline = time.monotonic() + 3
@@ -211,32 +208,18 @@ def main():
             print(
                 json.dumps(
                     {
-                        "renderer": "diffuse-field",
+                        "renderer": "physical lower bound", "height": args.height,
                         "extra": args.extra,
                         "slats": args.slats,
                         "matched": len(latencies),
                         "optionalOpticsRequests": browser.optional_requests,
-                        **({"frameDigests": [r[-1] for r in rows]} if args.digest_frames else {}),
+                        "ticks":ticks, **({"frameDigests":[r[3] for r in rows]} if args.digest_frames else {}),
                         "missing": missing,
                         "startToSwapMs": percentiles(latencies),
                         "throughBothMs": percentiles(completed),
                         "finishedMs": percentiles([r[1]-r[0] for r in rows[1:]]),
-                        "cameraMs": percentiles([r[2] for r in rows[1:]]),
-                        "peakCountedMiB": max(r[3] for r in rows)/1048576,
-                        "meanWorkCounts": [statistics.mean(v) for v in zip(*(r[4] for r in rows[1:]))],
+                        "poses":[r[2] for r in rows],
                         "overFrameBudget": {str(b): sum(t > b for t in completed) for b in (1, 1000/60)},
-                        "meanGpuApertures": statistics.mean(r[5] for r in rows[1:]),
-                        "worstSpatialResidual": max(r[12]["maximum"] for r in rows[1:]),
-                        "framesExceedingSpatialTolerance": sum(r[12]["failed"] > 0 for r in rows[1:]),
-                        "worstEquilibriumClosure": max(r[13] for r in rows[1:]),
-                        "maximumUnitFieldGain": max(r[14] for r in rows[1:]),
-                        "workerMs": percentiles([r[6] for r in rows[1:]]),
-                        "assemblyMs": percentiles([r[7] for r in rows[1:]]),
-                        "solveMs": percentiles([r[8] for r in rows[1:]]),
-                        "operatorConstructionMs": percentiles([r[15] for r in rows[1:]]),
-                        "preparationMs": percentiles([r[9] for r in rows[1:]]),
-                        "applyAndDrawMs": percentiles([r[10] for r in rows[1:]]),
-                        "markAndFinishMs": percentiles([r[11] for r in rows[1:]]),
                         "syncToSwapMs": percentiles(tails),
                         "beforeSync": sum(t < -1 for t in tails),
                     }

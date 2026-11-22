@@ -81,7 +81,10 @@ export function filletFootprint(chart, box, eye) {
   }
   // A support line can leave a spherical arc only at a tangent generator
   // endpoint. Between these events the same two features bound the section.
-  const stops = [...new Set(cuts)].sort((a, b) => a - b),
+  // A generator endpoint belongs to a corner ball. The ball extrema are
+  // therefore global section bounds even when the projected endpoint rounds
+  // one ULP beyond them.
+  const stops = [...new Set(cuts.map(y=>Math.max(low,Math.min(high,y))))].sort((a, b) => a - b),
     bands = [];
   for (let i = 1; i < stops.length; i++) {
     const lo = stops[i - 1],

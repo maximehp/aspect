@@ -1,0 +1,65 @@
+{
+  "records": [
+    {
+      "size": "160 × 90",
+      "status": "Total lower bound · 0 of 14400 visible surface positions have a settled value.",
+      "problem": "",
+      "frame": "46136.7 ms",
+      "compile": "123.9 ms",
+      "data": "135,123,104,255"
+    },
+    {
+      "size": "160 × 90",
+      "status": "Authored emission and direct point light.",
+      "problem": "",
+      "frame": "965.4 ms",
+      "compile": "0.0 ms",
+      "data": "129,118,100,255"
+    },
+    {
+      "size": "160 × 90",
+      "status": "Authored emission and direct point light.",
+      "problem": "",
+      "frame": "1044.7 ms",
+      "compile": "91.9 ms",
+      "data": "129,118,100,255"
+    },
+    {
+      "size": "160 × 90",
+      "status": "Authored emission and direct point light.",
+      "problem": "",
+      "frame": "1015.3 ms",
+      "compile": "90.5 ms",
+      "data": "0,0,0,255"
+    },
+    {
+      "size": "160 × 90",
+      "status": "Total lower bound · 0 of 14400 visible surface positions have a settled value.",
+      "problem": "",
+      "frame": "2959.9 ms",
+      "compile": "0.0 ms",
+      "data": "73,64,69,255"
+    },
+    {
+      "size": "160 × 90",
+      "status": "Upper bound · 0 of 14400 visible surface positions have a settled value.",
+      "problem": "",
+      "frame": "2855.4 ms",
+      "compile": "0.0 ms",
+      "data": "204,157,160,255"
+    },
+    {
+      "size": "160 × 90",
+      "status": "Upper bound · 14400 of 14400 visible surface positions have a settled value.",
+      "problem": "",
+      "frame": "107.6 ms",
+      "compile": "74.9 ms",
+      "data": "0,0,0,255"
+    }
+  ],
+  "recovered": {
+    "size": "160 × 90",
+    "pixel": "0,0,0,255"
+  },
+  "errors": []
+}

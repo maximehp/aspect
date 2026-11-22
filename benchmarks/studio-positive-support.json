@@ -1,0 +1,2064 @@
+[
+  {
+    "name": "studio",
+    "sceneHash": "7c87d8b0a392ee75ef17fcd333908e056240d559884e5cf76f353cecea1f95db",
+    "nodes": 162,
+    "clearProducts": 1264,
+    "positiveRecurrentWitnesses": 108,
+    "orientedOwnersWithPositiveReturn": [
+      "floor front",
+      "floor back",
+      "ceiling front",
+      "ceiling back",
+      "north-wall front",
+      "north-wall back",
+      "south-wall front",
+      "south-wall back",
+      "east-wall front",
+      "window-below front",
+      "window-below back",
+      "window-above front",
+      "window-above back",
+      "window-rear front",
+      "window-rear back",
+      "window-front front",
+      "window-front back",
+      "exterior-wall back",
+      "bench-seat-top back",
+      "bench-seat-bottom front",
+      "bench-seat-left front",
+      "bench-seat-right back",
+      "bench-seat-front front",
+      "bench-seat-back back",
+      "bench-left-leg-left front",
+      "bench-left-leg-right back",
+      "bench-left-leg-front front",
+      "bench-left-leg-back back",
+      "bench-right-leg-left front",
+      "bench-right-leg-right back",
+      "bench-right-leg-front front",
+      "bench-right-leg-back back",
+      "print-paper back",
+      "print-clay front",
+      "print-ink front",
+      "print-ink back"
+    ],
+    "entireRegularSheetInteriors": [
+      {
+        "receiver": "ceiling",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "south-wall",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "east-wall",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "window-front",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "window-rear",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-back",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-back",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-top",
+        "side": "back",
+        "source": "ceiling",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          3.7,
+          0.05
+        ]
+      },
+      {
+        "receiver": "print-paper",
+        "side": "back",
+        "source": "north-wall",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          1.85,
+          -4.4
+        ]
+      },
+      {
+        "receiver": "exterior-wall",
+        "side": "back",
+        "source": "window-below",
+        "sourceSide": "front",
+        "sourcePosition": [
+          -3.4,
+          0.47,
+          0.04999999999999982
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-rear",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-front",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "ceiling",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "south-wall",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "floor",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "front",
+        "source": "print-paper",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0.25,
+          1.94,
+          -4.36
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "back",
+        "source": "print-clay",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0.22,
+          1.91,
+          -4.354
+        ]
+      },
+      {
+        "receiver": "print-clay",
+        "side": "front",
+        "source": "print-ink",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0.36,
+          1.69,
+          -4.348
+        ]
+      }
+    ],
+    "paperBack": {
+      "p": [
+        0.25,
+        1.94,
+        -4.36
+      ],
+      "supplied": false,
+      "positiveSettled": true,
+      "positiveFeedback": true,
+      "reference": [
+        0.004323640565591051,
+        0.001831253892102903,
+        0.00039136696958505334
+      ],
+      "standardError": [
+        0.000038092580464407715,
+        0.000019437380312304127,
+        0.000006024074840764688
+      ]
+    }
+  },
+  {
+    "name": "rotated",
+    "sceneHash": "fec1aa046213ac4685b6ca82d4752bb3b8c0ffbd62428f1b0d09dc6652deb41b",
+    "nodes": 162,
+    "clearProducts": 1263,
+    "positiveRecurrentWitnesses": 108,
+    "orientedOwnersWithPositiveReturn": [
+      "floor front",
+      "floor back",
+      "ceiling front",
+      "ceiling back",
+      "north-wall front",
+      "north-wall back",
+      "south-wall front",
+      "south-wall back",
+      "east-wall front",
+      "window-below front",
+      "window-below back",
+      "window-above front",
+      "window-above back",
+      "window-rear front",
+      "window-rear back",
+      "window-front front",
+      "window-front back",
+      "exterior-wall back",
+      "bench-seat-top back",
+      "bench-seat-bottom front",
+      "bench-seat-left front",
+      "bench-seat-right back",
+      "bench-seat-front front",
+      "bench-seat-back back",
+      "bench-left-leg-left front",
+      "bench-left-leg-right back",
+      "bench-left-leg-front front",
+      "bench-left-leg-back back",
+      "bench-right-leg-left front",
+      "bench-right-leg-right back",
+      "bench-right-leg-front front",
+      "bench-right-leg-back back",
+      "print-paper back",
+      "print-clay front",
+      "print-ink front",
+      "print-ink back"
+    ],
+    "entireRegularSheetInteriors": [
+      {
+        "receiver": "ceiling",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "south-wall",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "east-wall",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "window-front",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "window-rear",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-back",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-back",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-top",
+        "side": "back",
+        "source": "ceiling",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          3.7,
+          0.05
+        ]
+      },
+      {
+        "receiver": "print-paper",
+        "side": "back",
+        "source": "north-wall",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          1.85,
+          -4.4
+        ]
+      },
+      {
+        "receiver": "exterior-wall",
+        "side": "back",
+        "source": "window-below",
+        "sourceSide": "front",
+        "sourcePosition": [
+          -3.4,
+          0.47,
+          0.04999999999999982
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-rear",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-front",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "ceiling",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "south-wall",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "floor",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "front",
+        "source": "print-paper",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0.25,
+          1.94,
+          -4.36
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "back",
+        "source": "print-clay",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0.22,
+          1.91,
+          -4.354
+        ]
+      },
+      {
+        "receiver": "print-clay",
+        "side": "front",
+        "source": "print-ink",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0.36,
+          1.69,
+          -4.348
+        ]
+      }
+    ],
+    "paperBack": {
+      "p": [
+        0.25,
+        1.94,
+        -4.36
+      ],
+      "supplied": false,
+      "positiveSettled": true,
+      "positiveFeedback": true,
+      "reference": [
+        0.004022287015879535,
+        0.0017082632306169895,
+        0.0003677206773257997
+      ],
+      "standardError": [
+        0.00007186861700773831,
+        0.00003638547236607879,
+        0.000011593377820469313
+      ]
+    }
+  },
+  {
+    "name": "ceiling",
+    "sceneHash": "3007325df763147cb4edf6e4d9bc899ba246bb710bf97f8ff4f42e5c4a3d66ad",
+    "nodes": 162,
+    "clearProducts": 1264,
+    "positiveRecurrentWitnesses": 108,
+    "orientedOwnersWithPositiveReturn": [
+      "floor front",
+      "floor back",
+      "ceiling front",
+      "ceiling back",
+      "north-wall front",
+      "north-wall back",
+      "south-wall front",
+      "south-wall back",
+      "east-wall front",
+      "window-below front",
+      "window-below back",
+      "window-above front",
+      "window-above back",
+      "window-rear front",
+      "window-rear back",
+      "window-front front",
+      "window-front back",
+      "exterior-wall back",
+      "bench-seat-top back",
+      "bench-seat-bottom front",
+      "bench-seat-left front",
+      "bench-seat-right back",
+      "bench-seat-front front",
+      "bench-seat-back back",
+      "bench-left-leg-left front",
+      "bench-left-leg-right back",
+      "bench-left-leg-front front",
+      "bench-left-leg-back back",
+      "bench-right-leg-left front",
+      "bench-right-leg-right back",
+      "bench-right-leg-front front",
+      "bench-right-leg-back back",
+      "print-paper back",
+      "print-clay front",
+      "print-ink front",
+      "print-ink back"
+    ],
+    "entireRegularSheetInteriors": [
+      {
+        "receiver": "ceiling",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "south-wall",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "east-wall",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "window-front",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "window-rear",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-back",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-back",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-top",
+        "side": "back",
+        "source": "ceiling",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          3.7,
+          0.05
+        ]
+      },
+      {
+        "receiver": "print-paper",
+        "side": "back",
+        "source": "north-wall",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          1.85,
+          -4.4
+        ]
+      },
+      {
+        "receiver": "exterior-wall",
+        "side": "back",
+        "source": "window-below",
+        "sourceSide": "front",
+        "sourcePosition": [
+          -3.4,
+          0.47,
+          0.04999999999999982
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-rear",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-front",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "ceiling",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "south-wall",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "floor",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "front",
+        "source": "print-paper",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0.25,
+          1.94,
+          -4.36
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "back",
+        "source": "print-clay",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0.22,
+          1.91,
+          -4.354
+        ]
+      },
+      {
+        "receiver": "print-clay",
+        "side": "front",
+        "source": "print-ink",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0.36,
+          1.69,
+          -4.348
+        ]
+      }
+    ],
+    "paperBack": {
+      "p": [
+        0.25,
+        1.94,
+        -4.36
+      ],
+      "supplied": false,
+      "positiveSettled": true,
+      "positiveFeedback": true,
+      "reference": [
+        0.005843031086516033,
+        0.0021362125016588787,
+        0.000712200183528744
+      ],
+      "standardError": [
+        0.00006649079114244169,
+        0.000024048661136649348,
+        0.000010821822178923393
+      ]
+    }
+  },
+  {
+    "name": "blind",
+    "sceneHash": "a392a128806a9142e69e46b7d9612ab82e47d6bfc56d1652af0949d4aaa5c4ec",
+    "nodes": 162,
+    "clearProducts": 1260,
+    "positiveRecurrentWitnesses": 108,
+    "orientedOwnersWithPositiveReturn": [
+      "floor front",
+      "floor back",
+      "ceiling front",
+      "ceiling back",
+      "north-wall front",
+      "north-wall back",
+      "south-wall front",
+      "south-wall back",
+      "east-wall front",
+      "window-below front",
+      "window-below back",
+      "window-above front",
+      "window-above back",
+      "window-rear front",
+      "window-rear back",
+      "window-front front",
+      "window-front back",
+      "exterior-wall back",
+      "bench-seat-top back",
+      "bench-seat-bottom front",
+      "bench-seat-left front",
+      "bench-seat-right back",
+      "bench-seat-front front",
+      "bench-seat-back back",
+      "bench-left-leg-left front",
+      "bench-left-leg-right back",
+      "bench-left-leg-front front",
+      "bench-left-leg-back back",
+      "bench-right-leg-left front",
+      "bench-right-leg-right back",
+      "bench-right-leg-front front",
+      "bench-right-leg-back back",
+      "print-paper back",
+      "print-clay front",
+      "print-ink front",
+      "print-ink back"
+    ],
+    "entireRegularSheetInteriors": [
+      {
+        "receiver": "ceiling",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "south-wall",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "east-wall",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "bench-seat-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-seat-back",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-back",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "back",
+        "source": "ceiling",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          3.7,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-top",
+        "side": "back",
+        "source": "ceiling",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          3.7,
+          0.05
+        ]
+      },
+      {
+        "receiver": "print-paper",
+        "side": "back",
+        "source": "north-wall",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          1.85,
+          -4.4
+        ]
+      },
+      {
+        "receiver": "exterior-wall",
+        "side": "back",
+        "source": "window-below",
+        "sourceSide": "front",
+        "sourcePosition": [
+          -3.4,
+          0.47,
+          0.04999999999999982
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "ceiling",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "south-wall",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "floor",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "front",
+        "source": "print-paper",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0.25,
+          1.94,
+          -4.36
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "back",
+        "source": "print-clay",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0.22,
+          1.91,
+          -4.354
+        ]
+      },
+      {
+        "receiver": "print-clay",
+        "side": "front",
+        "source": "print-ink",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0.36,
+          1.69,
+          -4.348
+        ]
+      }
+    ],
+    "paperBack": {
+      "p": [
+        0.25,
+        1.94,
+        -4.36
+      ],
+      "supplied": false,
+      "positiveSettled": true,
+      "positiveFeedback": true,
+      "reference": [
+        0.003171200435762884,
+        0.0013019700432398925,
+        0.00027738014194657237
+      ],
+      "standardError": [
+        0.00006503147906492827,
+        0.000032256248613171585,
+        0.000010156092520051588
+      ]
+    }
+  },
+  {
+    "name": "crowded",
+    "sceneHash": "54faf50930317ae89e4078ffd5c88b5ffaf2933cee8b1d46a2dd0a906c7799b0",
+    "nodes": 162,
+    "clearProducts": 1234,
+    "positiveRecurrentWitnesses": 108,
+    "orientedOwnersWithPositiveReturn": [
+      "floor front",
+      "floor back",
+      "ceiling front",
+      "ceiling back",
+      "north-wall front",
+      "north-wall back",
+      "south-wall front",
+      "south-wall back",
+      "east-wall front",
+      "window-below front",
+      "window-below back",
+      "window-above front",
+      "window-above back",
+      "window-rear front",
+      "window-rear back",
+      "window-front front",
+      "window-front back",
+      "exterior-wall back",
+      "bench-seat-top back",
+      "bench-seat-bottom front",
+      "bench-seat-left front",
+      "bench-seat-right back",
+      "bench-seat-front front",
+      "bench-seat-back back",
+      "bench-left-leg-left front",
+      "bench-left-leg-right back",
+      "bench-left-leg-front front",
+      "bench-left-leg-back back",
+      "bench-right-leg-left front",
+      "bench-right-leg-right back",
+      "bench-right-leg-front front",
+      "bench-right-leg-back back",
+      "print-paper back",
+      "print-clay front",
+      "print-ink front",
+      "print-ink back"
+    ],
+    "entireRegularSheetInteriors": [
+      {
+        "receiver": "south-wall",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-front",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      {
+        "receiver": "ceiling",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "east-wall",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-right",
+        "side": "back",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          1.7,
+          0,
+          2.275
+        ]
+      },
+      {
+        "receiver": "bench-seat-left",
+        "side": "front",
+        "source": "floor",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -1.7,
+          0,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "back",
+        "source": "ceiling",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          3.7,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-top",
+        "side": "back",
+        "source": "ceiling",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          3.7,
+          0.05
+        ]
+      },
+      {
+        "receiver": "bench-seat-back",
+        "side": "back",
+        "source": "north-wall",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          1.85,
+          -4.4
+        ]
+      },
+      {
+        "receiver": "print-paper",
+        "side": "back",
+        "source": "north-wall",
+        "sourceSide": "front",
+        "sourcePosition": [
+          0,
+          1.85,
+          -4.4
+        ]
+      },
+      {
+        "receiver": "bench-seat-right",
+        "side": "back",
+        "source": "east-wall",
+        "sourceSide": "front",
+        "sourcePosition": [
+          3.4,
+          1.85,
+          0.05
+        ]
+      },
+      {
+        "receiver": "exterior-wall",
+        "side": "back",
+        "source": "window-below",
+        "sourceSide": "front",
+        "sourcePosition": [
+          -3.4,
+          0.47,
+          0.04999999999999982
+        ]
+      },
+      {
+        "receiver": "bench-left-leg-back",
+        "side": "back",
+        "source": "window-below",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -3.4,
+          0.235,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "bench-right-leg-back",
+        "side": "back",
+        "source": "window-below",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -3.4,
+          0.235,
+          -2.1750000000000003
+        ]
+      },
+      {
+        "receiver": "window-below",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "window-above",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          2.5,
+          -1.5
+        ]
+      },
+      {
+        "receiver": "ceiling",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "south-wall",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          6,
+          6
+        ]
+      },
+      {
+        "receiver": "floor",
+        "side": "front",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "back",
+        "source": "exterior-wall",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -6.9,
+          -1,
+          -9
+        ]
+      },
+      {
+        "receiver": "north-wall",
+        "side": "front",
+        "source": "print-paper",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -0.95,
+          1.94,
+          -4.36
+        ]
+      },
+      {
+        "receiver": "print-ink",
+        "side": "back",
+        "source": "print-clay",
+        "sourceSide": "front",
+        "sourcePosition": [
+          -0.98,
+          1.91,
+          -4.354
+        ]
+      },
+      {
+        "receiver": "print-clay",
+        "side": "front",
+        "source": "print-ink",
+        "sourceSide": "back",
+        "sourcePosition": [
+          -0.84,
+          1.69,
+          -4.348
+        ]
+      }
+    ],
+    "paperBack": {
+      "p": [
+        -0.95,
+        1.94,
+        -4.36
+      ],
+      "supplied": false,
+      "positiveSettled": true,
+      "positiveFeedback": true,
+      "reference": [
+        0.0004881365789191779,
+        0.00018135469216898546,
+        0.00005309979503314321
+      ],
+      "standardError": [
+        0.00002773628219467857,
+        0.0000126579955999842,
+        0.00000483476261191373
+      ]
+    }
+  }
+]

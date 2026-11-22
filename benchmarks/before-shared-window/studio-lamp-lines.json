@@ -1,0 +1,1738 @@
+{
+  "scope": "Planar sources. One source coordinate eliminated at arbitrary fixed transverse coordinate. Row values are verification densities per transverse metre. The second source integration and the global return are open.",
+  "studies": [
+    {
+      "study": "studio",
+      "sourceReceiverRows": 1614,
+      "checkedOpenIntervals": 23406,
+      "exactSegmentDisagreements": 0,
+      "legacyFloatDisagreements": 38,
+      "legacyExamples": [
+        {
+          "source": "north-wall",
+          "receiver": "floor",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        },
+        {
+          "source": "south-wall",
+          "receiver": "floor",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        },
+        {
+          "source": "north-wall",
+          "receiver": "print-paper",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        }
+      ],
+      "visibleIntervals": 137,
+      "maxAbsoluteDifference": 2.609821463733545e-18,
+      "receivers": [
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 5,
+          "summedRedDensityPerTransverseMetre": 0.04108691567229694,
+          "maxAbsoluteDifference": 3.66882540465798e-19
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 2.974070745781773e-05,
+          "maxAbsoluteDifference": 1.9065811606071586e-22
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 7,
+          "summedRedDensityPerTransverseMetre": 0.17392863997281371,
+          "maxAbsoluteDifference": 8.379305945458982e-19
+        },
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 9,
+          "summedRedDensityPerTransverseMetre": 0.01743749389253498,
+          "maxAbsoluteDifference": 3.048152797073301e-19
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 6.390976524578402e-05,
+          "maxAbsoluteDifference": 1.1955543610041535e-21
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 11,
+          "summedRedDensityPerTransverseMetre": 0.15362182387223494,
+          "maxAbsoluteDifference": 9.276978106453309e-19
+        },
+        {
+          "receiver": "floor",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 7,
+          "summedRedDensityPerTransverseMetre": 0.026256673660733396,
+          "maxAbsoluteDifference": 8.026108748194063e-20
+        },
+        {
+          "receiver": "floor",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "ceiling",
+          "position": [
+            0,
+            3.7,
+            0.05
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "ceiling",
+          "position": [
+            0,
+            3.7,
+            0.05
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 7,
+          "summedRedDensityPerTransverseMetre": 0.009556222102413275,
+          "maxAbsoluteDifference": 1.8774444783615205e-19
+        },
+        {
+          "receiver": "north-wall",
+          "position": [
+            0,
+            1.85,
+            -4.4
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 0.00032190404899872465,
+          "maxAbsoluteDifference": 3.0646416780460997e-21
+        },
+        {
+          "receiver": "north-wall",
+          "position": [
+            0,
+            1.85,
+            -4.4
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "south-wall",
+          "position": [
+            0,
+            1.85,
+            4.5
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 7,
+          "summedRedDensityPerTransverseMetre": 0.005178863540733026,
+          "maxAbsoluteDifference": 4.385770252128128e-20
+        },
+        {
+          "receiver": "south-wall",
+          "position": [
+            0,
+            1.85,
+            4.5
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 0.0007794069315369615,
+          "maxAbsoluteDifference": 3.47122272951549e-21
+        },
+        {
+          "receiver": "east-wall",
+          "position": [
+            3.4,
+            1.85,
+            0.05
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "east-wall",
+          "position": [
+            3.4,
+            1.85,
+            0.05
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 7,
+          "summedRedDensityPerTransverseMetre": 0.023589524716829794,
+          "maxAbsoluteDifference": 2.7121364423150027e-19
+        },
+        {
+          "receiver": "window-below",
+          "position": [
+            -3.4,
+            0.47,
+            0.04999999999999982
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 7,
+          "summedRedDensityPerTransverseMetre": 0.00944930003590637,
+          "maxAbsoluteDifference": 1.3112538923456007e-19
+        },
+        {
+          "receiver": "window-below",
+          "position": [
+            -3.4,
+            0.47,
+            0.04999999999999982
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 0.12059464843767193,
+          "maxAbsoluteDifference": 9.97808149488754e-19
+        },
+        {
+          "receiver": "window-above",
+          "position": [
+            -3.4,
+            3.4000000000000004,
+            0.04999999999999982
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 8,
+          "summedRedDensityPerTransverseMetre": 0.00599656390423767,
+          "maxAbsoluteDifference": 6.154853619828677e-20
+        },
+        {
+          "receiver": "window-above",
+          "position": [
+            -3.4,
+            3.4000000000000004,
+            0.04999999999999982
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 0.32892724346784424,
+          "maxAbsoluteDifference": 1.932329132430254e-18
+        },
+        {
+          "receiver": "window-rear",
+          "position": [
+            -3.4,
+            2.02,
+            -3.825
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 4,
+          "summedRedDensityPerTransverseMetre": 0.05236806590216496,
+          "maxAbsoluteDifference": 1.5155487472334991e-18
+        },
+        {
+          "receiver": "window-rear",
+          "position": [
+            -3.4,
+            2.02,
+            -3.825
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 0.061982419807013064,
+          "maxAbsoluteDifference": 4.85093860426875e-19
+        },
+        {
+          "receiver": "window-front",
+          "position": [
+            -3.4,
+            2.02,
+            2.625
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 8,
+          "summedRedDensityPerTransverseMetre": 0.002737898624766593,
+          "maxAbsoluteDifference": 7.700959485554312e-20
+        },
+        {
+          "receiver": "window-front",
+          "position": [
+            -3.4,
+            2.02,
+            2.625
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 0.2325456285472843,
+          "maxAbsoluteDifference": 2.609821463733545e-18
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 7,
+          "summedRedDensityPerTransverseMetre": 0.17392863997281371,
+          "maxAbsoluteDifference": 8.379305945458982e-19
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-seat-top",
+          "position": [
+            -0.4,
+            0.6200000000000001,
+            -1.62
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 3,
+          "summedRedDensityPerTransverseMetre": 0.02017775437708963,
+          "maxAbsoluteDifference": 4.0392379260098583e-19
+        },
+        {
+          "receiver": "bench-seat-top",
+          "position": [
+            -0.4,
+            0.6200000000000001,
+            -1.62
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-seat-bottom",
+          "position": [
+            -0.4,
+            0.5,
+            -1.62
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-seat-bottom",
+          "position": [
+            -0.4,
+            0.5,
+            -1.62
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 0.00019586431800535647,
+          "maxAbsoluteDifference": 3.681655336903939e-19
+        },
+        {
+          "receiver": "bench-seat-left",
+          "position": [
+            -1.5,
+            0.56,
+            -1.62
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-seat-left",
+          "position": [
+            -1.5,
+            0.56,
+            -1.62
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.04624096815936643,
+          "maxAbsoluteDifference": 4.575422654254689e-19
+        },
+        {
+          "receiver": "bench-seat-right",
+          "position": [
+            0.7000000000000001,
+            0.56,
+            -1.62
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-seat-right",
+          "position": [
+            0.7000000000000001,
+            0.56,
+            -1.62
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-seat-front",
+          "position": [
+            -0.4,
+            0.56,
+            -1.2950000000000002
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-seat-front",
+          "position": [
+            -0.4,
+            0.56,
+            -1.2950000000000002
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.012597745073600768,
+          "maxAbsoluteDifference": 7.039076841514306e-20
+        },
+        {
+          "receiver": "bench-seat-back",
+          "position": [
+            -0.4,
+            0.56,
+            -1.945
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.006339358601952573,
+          "maxAbsoluteDifference": 1.1344986856175243e-20
+        },
+        {
+          "receiver": "bench-seat-back",
+          "position": [
+            -0.4,
+            0.56,
+            -1.945
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-left-leg-left",
+          "position": [
+            -1.315,
+            0.25,
+            -1.62
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-left-leg-left",
+          "position": [
+            -1.315,
+            0.25,
+            -1.62
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.008450181536563356,
+          "maxAbsoluteDifference": 4.846345977351988e-19
+        },
+        {
+          "receiver": "bench-left-leg-right",
+          "position": [
+            -1.185,
+            0.25,
+            -1.62
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 3,
+          "summedRedDensityPerTransverseMetre": 5.177645320289231e-05,
+          "maxAbsoluteDifference": 4.596735523232143e-19
+        },
+        {
+          "receiver": "bench-left-leg-right",
+          "position": [
+            -1.185,
+            0.25,
+            -1.62
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-left-leg-front",
+          "position": [
+            -1.25,
+            0.25,
+            -1.355
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-left-leg-front",
+          "position": [
+            -1.25,
+            0.25,
+            -1.355
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.0032771518579832832,
+          "maxAbsoluteDifference": 4.7082430270361206e-20
+        },
+        {
+          "receiver": "bench-left-leg-back",
+          "position": [
+            -1.25,
+            0.25,
+            -1.8850000000000002
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.0014481538491676982,
+          "maxAbsoluteDifference": 2.4023441461450294e-20
+        },
+        {
+          "receiver": "bench-left-leg-back",
+          "position": [
+            -1.25,
+            0.25,
+            -1.8850000000000002
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-right-leg-left",
+          "position": [
+            0.38499999999999995,
+            0.25,
+            -1.62
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-right-leg-left",
+          "position": [
+            0.38499999999999995,
+            0.25,
+            -1.62
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 3,
+          "summedRedDensityPerTransverseMetre": 0.0007327444001050648,
+          "maxAbsoluteDifference": 2.2740935299416843e-20
+        },
+        {
+          "receiver": "bench-right-leg-right",
+          "position": [
+            0.5149999999999999,
+            0.25,
+            -1.62
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-right-leg-right",
+          "position": [
+            0.5149999999999999,
+            0.25,
+            -1.62
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-right-leg-front",
+          "position": [
+            0.44999999999999996,
+            0.25,
+            -1.355
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "bench-right-leg-front",
+          "position": [
+            0.44999999999999996,
+            0.25,
+            -1.355
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.0017569767054787368,
+          "maxAbsoluteDifference": 3.6506031469234697e-19
+        },
+        {
+          "receiver": "bench-right-leg-back",
+          "position": [
+            0.44999999999999996,
+            0.25,
+            -1.8850000000000002
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.0006738578391722736,
+          "maxAbsoluteDifference": 1.2235251545812087e-20
+        },
+        {
+          "receiver": "bench-right-leg-back",
+          "position": [
+            0.44999999999999996,
+            0.25,
+            -1.8850000000000002
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 2.974070745781773e-05,
+          "maxAbsoluteDifference": 1.9065811606071586e-22
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "print-clay",
+          "position": [
+            0.22,
+            1.91,
+            -4.354
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "print-clay",
+          "position": [
+            0.22,
+            1.91,
+            -4.354
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "print-ink",
+          "position": [
+            0.36,
+            1.69,
+            -4.348
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "print-ink",
+          "position": [
+            0.36,
+            1.69,
+            -4.348
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 3,
+          "summedRedDensityPerTransverseMetre": 0.003591207716311851,
+          "maxAbsoluteDifference": 2.9981275767169572e-19
+        },
+        {
+          "receiver": "window-slat-0",
+          "position": [
+            -3.4,
+            2.02,
+            -3
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 27,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.019797924094373132,
+          "maxAbsoluteDifference": 3.010170421073776e-19
+        },
+        {
+          "receiver": "window-slat-0",
+          "position": [
+            -3.4,
+            2.02,
+            0.5
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "transverse": "1/7",
+          "sources": 27,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.03226549023569894,
+          "maxAbsoluteDifference": 6.746522976343965e-19
+        }
+      ]
+    },
+    {
+      "study": "rotated",
+      "sourceReceiverRows": 156,
+      "checkedOpenIntervals": 2970,
+      "exactSegmentDisagreements": 0,
+      "legacyFloatDisagreements": 5,
+      "legacyExamples": [
+        {
+          "source": "north-wall",
+          "receiver": "floor",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        },
+        {
+          "source": "south-wall",
+          "receiver": "floor",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        },
+        {
+          "source": "north-wall",
+          "receiver": "print-paper",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        }
+      ],
+      "visibleIntervals": 31,
+      "maxAbsoluteDifference": 9.276978106453309e-19,
+      "receivers": [
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 4,
+          "summedRedDensityPerTransverseMetre": 0.039181961380358156,
+          "maxAbsoluteDifference": 3.66882540465798e-19
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 2.974070745781773e-05,
+          "maxAbsoluteDifference": 1.9065811606071586e-22
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 6,
+          "summedRedDensityPerTransverseMetre": 0.17302931073416747,
+          "maxAbsoluteDifference": 8.379305945458982e-19
+        },
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 8,
+          "summedRedDensityPerTransverseMetre": 0.01197951938785668,
+          "maxAbsoluteDifference": 1.401893455584901e-19
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 6.194935595333953e-05,
+          "maxAbsoluteDifference": 3.2065366300866305e-22
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 10,
+          "summedRedDensityPerTransverseMetre": 0.15258313443963187,
+          "maxAbsoluteDifference": 9.276978106453309e-19
+        }
+      ]
+    },
+    {
+      "study": "ceiling",
+      "sourceReceiverRows": 156,
+      "checkedOpenIntervals": 0,
+      "exactSegmentDisagreements": 0,
+      "legacyFloatDisagreements": 0,
+      "legacyExamples": [],
+      "visibleIntervals": 0,
+      "maxAbsoluteDifference": 0,
+      "receivers": [
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 0,
+          "summedRedDensityPerTransverseMetre": 0,
+          "maxAbsoluteDifference": 0
+        }
+      ]
+    },
+    {
+      "study": "blind",
+      "sourceReceiverRows": 156,
+      "checkedOpenIntervals": 11642,
+      "exactSegmentDisagreements": 0,
+      "legacyFloatDisagreements": 3,
+      "legacyExamples": [
+        {
+          "source": "north-wall",
+          "receiver": "floor",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        },
+        {
+          "source": "south-wall",
+          "receiver": "floor",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        },
+        {
+          "source": "north-wall",
+          "receiver": "print-paper",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        }
+      ],
+      "visibleIntervals": 67,
+      "maxAbsoluteDifference": 9.276978106453309e-19,
+      "receivers": [
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 7,
+          "summedRedDensityPerTransverseMetre": 0.01105837529623405,
+          "maxAbsoluteDifference": 1.0366538466806341e-19
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 3,
+          "summedRedDensityPerTransverseMetre": 2.67489156538401e-05,
+          "maxAbsoluteDifference": 5.968559910957379e-22
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 9,
+          "summedRedDensityPerTransverseMetre": 0.17374259411502882,
+          "maxAbsoluteDifference": 8.379305945458982e-19
+        },
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 16,
+          "summedRedDensityPerTransverseMetre": 0.012868236306138467,
+          "maxAbsoluteDifference": 1.481171053825591e-19
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            0.25,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 8,
+          "summedRedDensityPerTransverseMetre": 4.852174862986198e-05,
+          "maxAbsoluteDifference": 3.5855225538521513e-22
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 24,
+          "summedRedDensityPerTransverseMetre": 0.15229895893666956,
+          "maxAbsoluteDifference": 9.276978106453309e-19
+        }
+      ]
+    },
+    {
+      "study": "crowded",
+      "sourceReceiverRows": 156,
+      "checkedOpenIntervals": 22801,
+      "exactSegmentDisagreements": 0,
+      "legacyFloatDisagreements": 2,
+      "legacyExamples": [
+        {
+          "source": "south-wall",
+          "receiver": "floor",
+          "u": -0.28373702422145297,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-above",
+            "t": 0.5369649805447473
+          },
+          "floatReceiverHit": null
+        },
+        {
+          "source": "south-wall",
+          "receiver": "floor",
+          "u": 0.8044982698961943,
+          "lit": true,
+          "floatLampHit": {
+            "owner": "window-front",
+            "t": 0.7449999999999999
+          },
+          "floatReceiverHit": null
+        }
+      ],
+      "visibleIntervals": 16,
+      "maxAbsoluteDifference": 9.276978106453309e-19,
+      "receivers": [
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 0.00016483234050838831,
+          "maxAbsoluteDifference": 4.018615481113731e-20
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            -0.95,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 1,
+          "summedRedDensityPerTransverseMetre": 1.178093965761381e-05,
+          "maxAbsoluteDifference": 2.7385885375498775e-22
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "1/7",
+          "sources": 26,
+          "visibleIntervals": 4,
+          "summedRedDensityPerTransverseMetre": 0.17256541849758017,
+          "maxAbsoluteDifference": 8.379305945458982e-19
+        },
+        {
+          "receiver": "floor",
+          "position": [
+            -1.8809564113417876,
+            0,
+            -2.914904366654522
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 3,
+          "summedRedDensityPerTransverseMetre": 0.00011392789376951721,
+          "maxAbsoluteDifference": 1.1839438754873374e-19
+        },
+        {
+          "receiver": "print-paper",
+          "position": [
+            -0.95,
+            1.94,
+            -4.36
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 2,
+          "summedRedDensityPerTransverseMetre": 1.929986389736787e-06,
+          "maxAbsoluteDifference": 1.2893628385621238e-22
+        },
+        {
+          "receiver": "exterior-wall",
+          "position": [
+            -6.9,
+            2.5,
+            -1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "transverse": "-2/3",
+          "sources": 26,
+          "visibleIntervals": 4,
+          "summedRedDensityPerTransverseMetre": 0.15045166740935978,
+          "maxAbsoluteDifference": 9.276978106453309e-19
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "completedLightFrames": 0,
+  "poses": [
+    {
+      "window": 1,
+      "tick": 0,
+      "shapes": 30,
+      "components": 4,
+      "compileMs": 116.534375,
+      "nativeCameraMs": 7.5516660000000115,
+      "beforeFirstLightQueryMs": 124.08604100000001,
+      "runs": 13956
+    },
+    {
+      "window": 1,
+      "tick": 1,
+      "shapes": 30,
+      "components": 4,
+      "compileMs": 97.27354100000002,
+      "nativeCameraMs": 2.7334999999999923,
+      "beforeFirstLightQueryMs": 100.00704100000002,
+      "runs": 14059
+    },
+    {
+      "window": 1,
+      "tick": 2,
+      "shapes": 30,
+      "components": 4,
+      "compileMs": 82.99450000000002,
+      "nativeCameraMs": 2.7006249999999454,
+      "beforeFirstLightQueryMs": 85.69512499999996,
+      "runs": 14365
+    },
+    {
+      "window": 2,
+      "tick": 0,
+      "shapes": 31,
+      "components": 4,
+      "compileMs": 93.47200000000004,
+      "nativeCameraMs": 4.44845799999996,
+      "beforeFirstLightQueryMs": 97.920458,
+      "runs": 14087
+    },
+    {
+      "window": 2,
+      "tick": 1,
+      "shapes": 31,
+      "components": 4,
+      "compileMs": 93.24766600000004,
+      "nativeCameraMs": 2.411999999999921,
+      "beforeFirstLightQueryMs": 95.65966599999996,
+      "runs": 14191
+    },
+    {
+      "window": 2,
+      "tick": 2,
+      "shapes": 31,
+      "components": 4,
+      "compileMs": 87.177416,
+      "nativeCameraMs": 2.2958340000000135,
+      "beforeFirstLightQueryMs": 89.47325000000001,
+      "runs": 14496
+    },
+    {
+      "window": 0,
+      "tick": 0,
+      "shapes": 47,
+      "components": 4,
+      "compileMs": 196.55425000000002,
+      "nativeCameraMs": 7.641165999999998,
+      "beforeFirstLightQueryMs": 204.19541600000002,
+      "runs": 18668
+    },
+    {
+      "window": 0,
+      "tick": 1,
+      "shapes": 47,
+      "components": 4,
+      "compileMs": 209.88308300000006,
+      "nativeCameraMs": 3.712332999999944,
+      "beforeFirstLightQueryMs": 213.595416,
+      "runs": 18882
+    },
+    {
+      "window": 0,
+      "tick": 2,
+      "shapes": 47,
+      "components": 4,
+      "compileMs": 187.96791700000017,
+      "nativeCameraMs": 3.6653749999998126,
+      "beforeFirstLightQueryMs": 191.63329199999998,
+      "runs": 19230
+    }
+  ]
+}

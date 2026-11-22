@@ -1,0 +1,40 @@
+[
+  {
+    "angle": 24,
+    "paper": [
+      0.25,
+      1.94,
+      0.04
+    ],
+    "exterior_wall": [
+      -6.9,
+      3.7,
+      6.4
+    ],
+    "curved_arcs": 4,
+    "straight_terms": 26,
+    "integral": 1.3433411020995502e-06,
+    "independent_area": 1.3433411178062577e-06,
+    "near_limb_intersections": 30,
+    "endpoint_seconds": 1.2409608750604093
+  },
+  {
+    "angle": -46,
+    "paper": [
+      0.25,
+      1.94,
+      0.04
+    ],
+    "exterior_wall": [
+      -6.9,
+      3.7,
+      6.4
+    ],
+    "curved_arcs": 4,
+    "straight_terms": 25,
+    "integral": 1.1908044832144829e-06,
+    "independent_area": 1.1908044832058696e-06,
+    "near_limb_intersections": 28,
+    "endpoint_seconds": 1.156341708265245
+  }
+]

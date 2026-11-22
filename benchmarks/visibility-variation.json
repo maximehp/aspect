@@ -1,0 +1,2708 @@
+{
+  "meaning": "upper bounds for the change of the full globally reflected term across the segment; null means the chosen separation or source bound is unproved",
+  "studies": [
+    {
+      "name": "studio",
+      "sceneHash": "7c87d8b0a392ee75ef17fcd333908e056240d559884e5cf76f353cecea1f95db",
+      "sup": [
+        110.96938775510203,
+        62.6129737609329,
+        25.189504373177826
+      ],
+      "owners": [
+        {
+          "owner": "floor",
+          "redBound": 1.571670008515904e-7,
+          "totalRGBUpper": [
+            1.571670008515904e-7,
+            8.061759192808398e-8,
+            2.540573247979849e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "ceiling",
+          "redBound": 8.970363597299619e-8,
+          "totalRGBUpper": [
+            8.970729374065871e-8,
+            4.753068897301295e-8,
+            1.6391039189323855e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "north-wall",
+          "redBound": 0.00017162798056644175,
+          "totalRGBUpper": [
+            0.00017162798056644175,
+            0.00009093396040154856,
+            0.000031357007373369444
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "south-wall",
+          "redBound": 1.8069672459823822e-7,
+          "totalRGBUpper": [
+            1.8069672459823822e-7,
+            9.573886929785708e-8,
+            3.301389730782949e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "east-wall",
+          "redBound": 1.9538444637812287e-7,
+          "totalRGBUpper": [
+            1.9538444637812287e-7,
+            1.0704757697623061e-7,
+            3.535249096171303e-8
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-below",
+          "redBound": 0.000002505144175379383,
+          "totalRGBUpper": [
+            0.000002505163074758923,
+            0.000001327319756202079,
+            4.5770797396284617e-7
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-above",
+          "redBound": 0.000007775132625895578,
+          "totalRGBUpper": [
+            0.000007775218631627143,
+            0.000004119579479745036,
+            0.0000014205870976541065
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-rear",
+          "redBound": 1.3920536501172337e-7,
+          "totalRGBUpper": [
+            1.3920617613135711e-7,
+            7.37560600983552e-8,
+            2.5433704651363677e-8
+          ],
+          "displacementUpper": 1.0459189070388678e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-front",
+          "redBound": 1.8012311117537125e-7,
+          "totalRGBUpper": [
+            1.8015934954541273e-7,
+            9.546319450250138e-8,
+            3.2927763392514415e-8
+          ],
+          "displacementUpper": 3.410605131648481e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "exterior-wall",
+          "redBound": 2.5777107724656547e-7,
+          "totalRGBUpper": [
+            2.5786755770875773e-7,
+            1.7312328074416928e-7,
+            7.271318758656549e-8
+          ],
+          "displacementUpper": 2.7284841053187847e-11,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-top",
+          "redBound": 8.373886622614556e-7,
+          "totalRGBUpper": [
+            8.373895129908327e-7,
+            2.6137518693903315e-7,
+            4.8531994655195707e-8
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-bottom",
+          "redBound": 9.333975531741608e-7,
+          "totalRGBUpper": [
+            9.333975531741608e-7,
+            2.9134212862957514e-7,
+            5.409616507736964e-8
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-left",
+          "redBound": 0.0000019076363895923652,
+          "totalRGBUpper": [
+            0.000001907636910562299,
+            5.954323190331697e-7,
+            1.1055942041735241e-7
+          ],
+          "displacementUpper": 5.911715561524033e-13,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-right",
+          "redBound": 0.0000019072851263419027,
+          "totalRGBUpper": [
+            0.0000019072851263419027,
+            5.953224397496318e-7,
+            1.1053897740928811e-7
+          ],
+          "displacementUpper": 5.911715561524033e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-front",
+          "redBound": 0.000006426339983410007,
+          "totalRGBUpper": [
+            0.000006426340834139384,
+            0.0000020058590557612975,
+            3.7244631417540337e-7
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-back",
+          "redBound": 0.0000064267711302703154,
+          "totalRGBUpper": [
+            0.0000064267711302703154,
+            0.0000020059932393659158,
+            3.724711627915598e-7
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-left",
+          "redBound": 1.0122605285447035e-7,
+          "totalRGBUpper": [
+            1.0122605285447035e-7,
+            6.613365467122701e-8,
+            2.418717404995588e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-right",
+          "redBound": 1.011681855760116e-7,
+          "totalRGBUpper": [
+            1.011681855760116e-7,
+            6.609584844938552e-8,
+            2.4173347116114144e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-front",
+          "redBound": 3.797143466087108e-8,
+          "totalRGBUpper": [
+            3.797143466087108e-8,
+            2.4807741450151868e-8,
+            9.072977491174169e-9
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-back",
+          "redBound": 3.797371100420314e-8,
+          "totalRGBUpper": [
+            3.797371100420314e-8,
+            2.4809228645390548e-8,
+            9.073521405619288e-9
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-left",
+          "redBound": 1.0112972248319612e-7,
+          "totalRGBUpper": [
+            1.0112972248319612e-7,
+            6.60707194946736e-8,
+            2.4164156660750193e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-right",
+          "redBound": 1.0118111058303495e-7,
+          "totalRGBUpper": [
+            1.0118111058303495e-7,
+            6.610429269794605e-8,
+            2.4176435445508156e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-front",
+          "redBound": 3.796020046913037e-8,
+          "totalRGBUpper": [
+            3.796020686791481e-8,
+            2.480040800545459e-8,
+            9.070297479634954e-9
+          ],
+          "displacementUpper": 1.1823431123048062e-13,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-right-leg-back",
+          "redBound": 3.7964332947990985e-8,
+          "totalRGBUpper": [
+            3.7964332947990985e-8,
+            2.480310171350362e-8,
+            9.071280592395248e-9
+          ],
+          "displacementUpper": 1.1823431123048062e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-paper",
+          "redBound": 0.006056703112349873,
+          "totalRGBUpper": [
+            0.006056703112349873,
+            0.0031945379420655197,
+            0.001031131327895623
+          ],
+          "displacementUpper": 1.5643308870494365e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-clay",
+          "redBound": 0.005904788605492143,
+          "totalRGBUpper": [
+            0.005904788605492143,
+            0.0008606883864148258,
+            0.00016754474072726462
+          ],
+          "displacementUpper": 1.2369127944111825e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-ink",
+          "redBound": 0.000243855480971716,
+          "totalRGBUpper": [
+            0.000243855480971716,
+            0.00034760122529012597,
+            0.00016897534681468672
+          ],
+          "displacementUpper": 5.275069270282983e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-0",
+          "redBound": 4.972928269887952e-7,
+          "totalRGBUpper": [
+            4.973074527380784e-7,
+            1.5522712525842421e-7,
+            2.8823587018120365e-8
+          ],
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        }
+      ],
+      "witnesses": [
+        {
+          "surface": "ceiling",
+          "point": [
+            -1.5047093099788098,
+            3.7,
+            -2.8474133061104765
+          ],
+          "priorJumpLower": 0.0024243951,
+          "redBound": 1.9479270184321128e-7,
+          "totalRGBUpper": [
+            1.9480188033913165e-7,
+            1.0321451980356994e-7,
+            3.559400764713803e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "print-paper",
+          "point": [
+            0.3262942268620772,
+            1.21,
+            -4.36
+          ],
+          "priorJumpLower": 0.0030731374,
+          "redBound": 0.0058940379876196705,
+          "totalRGBUpper": [
+            0.0058940379876196705,
+            0.0031087421050957523,
+            0.001003438191389831
+          ],
+          "displacementUpper": 1.5643308870494365e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "surface": "floor",
+          "point": [
+            -1.8809564113417885,
+            0,
+            -2.9149043666545404
+          ],
+          "priorJumpLower": 0.0158337397,
+          "redBound": 2.420173539452445e-7,
+          "totalRGBUpper": [
+            2.420243839404478e-7,
+            1.2414622572673571e-7,
+            3.9124826938226776e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "north-wall",
+          "point": [
+            -9.079823979772226e-17,
+            0.9600000000000001,
+            -4.4
+          ],
+          "priorJumpLower": 0.0195029024,
+          "redBound": 0.0001251169684370991,
+          "totalRGBUpper": [
+            0.0001251169684370991,
+            0.00006629094752423825,
+            0.000022859289545138807
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rotated",
+      "sceneHash": "fec1aa046213ac4685b6ca82d4752bb3b8c0ffbd62428f1b0d09dc6652deb41b",
+      "sup": [
+        110.96938775510203,
+        62.6129737609329,
+        25.189504373177826
+      ],
+      "owners": [
+        {
+          "owner": "floor",
+          "redBound": 1.5717292337195e-7,
+          "totalRGBUpper": [
+            1.5717292337195e-7,
+            8.062062983888552e-8,
+            2.5406689843412014e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "ceiling",
+          "redBound": 8.971099425586718e-8,
+          "totalRGBUpper": [
+            8.97146520235297e-8,
+            4.7534587625208266e-8,
+            1.63923835722705e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "north-wall",
+          "redBound": 0.00017162798792472463,
+          "totalRGBUpper": [
+            0.00017162798792472463,
+            0.00009093396430020076,
+            0.00003135700871775239
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "south-wall",
+          "redBound": 1.80702242901489e-7,
+          "totalRGBUpper": [
+            1.80702242901489e-7,
+            9.574179307035404e-8,
+            3.301490552033162e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "east-wall",
+          "redBound": 1.9538558632506695e-7,
+          "totalRGBUpper": [
+            1.9538558632506695e-7,
+            1.0704820153238392e-7,
+            3.53526972215499e-8
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-below",
+          "redBound": 0.000002505509322274978,
+          "totalRGBUpper": [
+            0.000002505528221654518,
+            0.0000013275132226359042,
+            4.57774687524701e-7
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-above",
+          "redBound": 0.000007775708922664503,
+          "totalRGBUpper": [
+            0.000007775794928396067,
+            0.000004119884820094505,
+            0.000001420692389005626
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-rear",
+          "redBound": 1.3931173340982036e-7,
+          "totalRGBUpper": [
+            1.393125445294541e-7,
+            7.381241745726954e-8,
+            2.545313851425953e-8
+          ],
+          "displacementUpper": 1.0459189070388678e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-front",
+          "redBound": 1.8014340813971117e-7,
+          "totalRGBUpper": [
+            1.8017964650975266e-7,
+            9.547394847947803e-8,
+            3.293147171593792e-8
+          ],
+          "displacementUpper": 3.410605131648481e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "exterior-wall",
+          "redBound": 2.562164643917318e-7,
+          "totalRGBUpper": [
+            2.563129448539241e-7,
+            1.7207975181677906e-7,
+            7.22751179122617e-8
+          ],
+          "displacementUpper": 2.7284841053187847e-11,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-top",
+          "redBound": 8.373905706888107e-7,
+          "totalRGBUpper": [
+            8.373914214181878e-7,
+            2.6137578261799765e-7,
+            4.853210526037234e-8
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-bottom",
+          "redBound": 9.33399461601516e-7,
+          "totalRGBUpper": [
+            9.33399461601516e-7,
+            2.913427243085397e-7,
+            5.409627568254627e-8
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-left",
+          "redBound": 0.000001907638065801148,
+          "totalRGBUpper": [
+            0.000001907638065801148,
+            5.954326030267737e-7,
+            1.1055943243532148e-7
+          ],
+          "displacementUpper": 5.911715561524033e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-right",
+          "redBound": 0.0000019072853669371121,
+          "totalRGBUpper": [
+            0.0000019072853669371121,
+            5.953225148468079e-7,
+            1.1053899135326957e-7
+          ],
+          "displacementUpper": 5.911715561524033e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-front",
+          "redBound": 0.000006426341891837362,
+          "totalRGBUpper": [
+            0.000006426342742566739,
+            0.000002005859651440262,
+            3.7244642478057996e-7
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-back",
+          "redBound": 0.00000642677303869767,
+          "totalRGBUpper": [
+            0.00000642677303869767,
+            0.00000200599383504488,
+            3.7247127339673643e-7
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-left",
+          "redBound": 1.0122628032636717e-7,
+          "totalRGBUpper": [
+            1.0122628032636717e-7,
+            6.613380328462691e-8,
+            2.4187228402587487e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-right",
+          "redBound": 1.0116838401298601e-7,
+          "totalRGBUpper": [
+            1.0116838401298601e-7,
+            6.60959780935035e-8,
+            2.4173394531078002e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-front",
+          "redBound": 3.797148676387137e-8,
+          "totalRGBUpper": [
+            3.797148676387137e-8,
+            2.480777549041849e-8,
+            9.072989940778801e-9
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-back",
+          "redBound": 3.797376310720342e-8,
+          "totalRGBUpper": [
+            3.797376310720342e-8,
+            2.4809262685657168e-8,
+            9.073533855223919e-9
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-left",
+          "redBound": 1.0112977200132391e-7,
+          "totalRGBUpper": [
+            1.0112977200132391e-7,
+            6.607075184617472e-8,
+            2.4164168492719748e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-right",
+          "redBound": 1.011811556781322e-7,
+          "totalRGBUpper": [
+            1.011811556781322e-7,
+            6.610432215976448e-8,
+            2.4176446220629138e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-front",
+          "redBound": 3.796021205601275e-8,
+          "totalRGBUpper": [
+            3.796021845479719e-8,
+            2.480041557547097e-8,
+            9.070300248229925e-9
+          ],
+          "displacementUpper": 1.1823431123048062e-13,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-right-leg-back",
+          "redBound": 3.7964344534873366e-8,
+          "totalRGBUpper": [
+            3.7964344534873366e-8,
+            2.480310928352e-8,
+            9.071283360990219e-9
+          ],
+          "displacementUpper": 1.1823431123048062e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-paper",
+          "redBound": 0.006056703114070006,
+          "totalRGBUpper": [
+            0.006056703114070006,
+            0.0031945379429727835,
+            0.0010311313281884693
+          ],
+          "displacementUpper": 1.5643308870494365e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-clay",
+          "redBound": 0.005904788606399509,
+          "totalRGBUpper": [
+            0.005904788606399509,
+            0.0008606883865470845,
+            0.0001675447407530106
+          ],
+          "displacementUpper": 1.2369127944111825e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-ink",
+          "redBound": 0.00024385548102690693,
+          "totalRGBUpper": [
+            0.00024385548102690693,
+            0.0003476012253687973,
+            0.0001689753468529303
+          ],
+          "displacementUpper": 5.275069270282983e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-0",
+          "redBound": 5.325915933651221e-7,
+          "totalRGBUpper": [
+            5.326072572771918e-7,
+            1.662454342554478e-7,
+            3.086953863668912e-8
+          ],
+          "displacementUpper": 2.572047689314147e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        }
+      ],
+      "witnesses": [
+        {
+          "surface": "ceiling",
+          "point": [
+            -1.987410071942561,
+            3.7,
+            -2.7938650306749695
+          ],
+          "priorJumpLower": 0.0159847797,
+          "redBound": 2.0958766637607063e-7,
+          "totalRGBUpper": [
+            2.09597219029726e-7,
+            1.1105365398091868e-7,
+            3.829728999919305e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "floor",
+          "point": [
+            -1.8809564113417874,
+            0,
+            -2.914904366654541
+          ],
+          "priorJumpLower": 0.0149171392,
+          "redBound": 2.420992989876122e-7,
+          "totalRGBUpper": [
+            2.4210632898281546e-7,
+            1.2418825879952028e-7,
+            3.913807319102259e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "print-paper",
+          "point": [
+            0.3211923363860977,
+            1.2139814758392597,
+            -4.36
+          ],
+          "priorJumpLower": 0.0138037938,
+          "redBound": 0.005894074288044038,
+          "totalRGBUpper": [
+            0.005894074288044038,
+            0.003108761251334358,
+            0.0010034443714029646
+          ],
+          "displacementUpper": 1.5643308870494365e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "surface": "north-wall",
+          "point": [
+            -9.079823979772226e-17,
+            0.9600000000000001,
+            -4.4
+          ],
+          "priorJumpLower": 0.0171071668,
+          "redBound": 0.00012511697579538198,
+          "totalRGBUpper": [
+            0.00012511697579538198,
+            0.00006629095142289044,
+            0.000022859290889521752
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ceiling",
+      "sceneHash": "3007325df763147cb4edf6e4d9bc899ba246bb710bf97f8ff4f42e5c4a3d66ad",
+      "sup": [
+        10.030093750000006,
+        2.7086428571428574,
+        2.470017857142857
+      ],
+      "owners": [
+        {
+          "owner": "floor",
+          "redBound": 1.4205717313920246e-8,
+          "totalRGBUpper": [
+            1.4205717313920246e-8,
+            3.48752425287792e-9,
+            2.491220627814992e-9
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "ceiling",
+          "redBound": 8.107964698432408e-9,
+          "totalRGBUpper": [
+            8.108552232009753e-9,
+            2.056058538240025e-9,
+            1.60757305043215e-9
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "north-wall",
+          "redBound": 0.000015512789337935614,
+          "totalRGBUpper": [
+            0.000015512789337935614,
+            0.000003933811277736317,
+            0.0000030747873007479744
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "south-wall",
+          "redBound": 1.6332478034735597e-8,
+          "totalRGBUpper": [
+            1.6332478034735597e-8,
+            4.1416720672733366e-9,
+            3.237257656051765e-9
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "east-wall",
+          "redBound": 1.7660044397012718e-8,
+          "totalRGBUpper": [
+            1.7660044397012718e-8,
+            4.630887775083326e-9,
+            3.466574120564821e-9
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-below",
+          "redBound": 2.2643029257558835e-7,
+          "totalRGBUpper": [
+            2.2643029257558835e-7,
+            5.741933440537e-8,
+            4.48807092618405e-8
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-above",
+          "redBound": 7.027641652716141e-7,
+          "totalRGBUpper": [
+            7.027641652716141e-7,
+            1.7821047773619285e-7,
+            1.3929476406371855e-7
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-rear",
+          "redBound": 1.2582234522658803e-8,
+          "totalRGBUpper": [
+            1.2582234522658803e-8,
+            3.1906664227895197e-9,
+            2.49392253594881e-9
+          ],
+          "displacementUpper": 1.0459189070388678e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-front",
+          "redBound": 1.6280631336073878e-8,
+          "totalRGBUpper": [
+            1.6280631336073878e-8,
+            4.128524520209695e-9,
+            3.22698113084679e-9
+          ],
+          "displacementUpper": 3.410605131648481e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "exterior-wall",
+          "redBound": 2.329893066119645e-8,
+          "totalRGBUpper": [
+            2.329893066119645e-8,
+            7.485207420989244e-9,
+            7.122551407298604e-9
+          ],
+          "displacementUpper": 2.7284841053187847e-11,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-top",
+          "redBound": 7.56883223164699e-8,
+          "totalRGBUpper": [
+            7.56883223164699e-8,
+            1.13070971171714e-8,
+            4.758908643102965e-9
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-bottom",
+          "redBound": 8.436619462133609e-8,
+          "totalRGBUpper": [
+            8.436619462133609e-8,
+            1.2603486598646043e-8,
+            5.3045304808112795e-9
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-left",
+          "redBound": 1.7242387486852874e-7,
+          "totalRGBUpper": [
+            1.7242387486852874e-7,
+            2.575844514436046e-8,
+            1.084116338261857e-8
+          ],
+          "displacementUpper": 5.911715561524033e-13,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-right",
+          "redBound": 1.7239212554194108e-7,
+          "totalRGBUpper": [
+            1.7239212554194108e-7,
+            2.5753702104639874e-8,
+            1.0839167141453666e-8
+          ],
+          "displacementUpper": 5.911715561524033e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-front",
+          "redBound": 5.808520151992306e-7,
+          "totalRGBUpper": [
+            5.808520151992306e-7,
+            8.67736256473116e-8,
+            3.6521111723649535e-8
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-back",
+          "redBound": 5.808909848963372e-7,
+          "totalRGBUpper": [
+            5.808909848963372e-7,
+            8.67794473399628e-8,
+            3.6523561946123804e-8
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-left",
+          "redBound": 9.149431393759425e-9,
+          "totalRGBUpper": [
+            9.149431393759425e-9,
+            2.8609478288945337e-9,
+            2.3717319297805773e-9
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-right",
+          "redBound": 9.14420099427953e-9,
+          "totalRGBUpper": [
+            9.14420099427953e-9,
+            2.859312328348952e-9,
+            2.3703760962956208e-9
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-front",
+          "redBound": 3.432091112470123e-9,
+          "totalRGBUpper": [
+            3.432091112470123e-9,
+            1.0731851187481352e-9,
+            8.896727815144451e-10
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-back",
+          "redBound": 3.43229686233943e-9,
+          "totalRGBUpper": [
+            3.43229686233943e-9,
+            1.0732494549474634e-9,
+            8.89726116362654e-10
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-left",
+          "redBound": 9.140724464088106e-9,
+          "totalRGBUpper": [
+            9.140724464088106e-9,
+            2.858225247515708e-9,
+            2.3694749039367742e-9
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-right",
+          "redBound": 9.14536923567282e-9,
+          "totalRGBUpper": [
+            9.14536923567282e-9,
+            2.8596776272985714e-9,
+            2.3706789299138983e-9
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-front",
+          "redBound": 3.4310756973304677e-9,
+          "totalRGBUpper": [
+            3.4310756973304677e-9,
+            1.0728676072423158e-9,
+            8.894095637902983e-10
+          ],
+          "displacementUpper": 1.1823431123048062e-13,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-right-leg-back",
+          "redBound": 3.4314492161110104e-9,
+          "totalRGBUpper": [
+            3.4314492161110104e-9,
+            1.072984403324854e-9,
+            8.895063879950013e-10
+          ],
+          "displacementUpper": 1.1823431123048062e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-paper",
+          "redBound": 0.0005474419681115433,
+          "totalRGBUpper": [
+            0.0005474419681115433,
+            0.00013819599771264224,
+            0.00010111007962799011
+          ],
+          "displacementUpper": 1.5643308870494365e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-clay",
+          "redBound": 0.0005337110034140471,
+          "totalRGBUpper": [
+            0.0005337110034140471,
+            0.00003723345674316035,
+            0.000016429005324430893
+          ],
+          "displacementUpper": 1.2369127944111825e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-ink",
+          "redBound": 0.00002204115373688001,
+          "totalRGBUpper": [
+            0.00002204115373688001,
+            0.0000150372601629036,
+            0.000016569286869082183
+          ],
+          "displacementUpper": 5.275069270282983e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-0",
+          "redBound": 4.4948375194318586e-8,
+          "totalRGBUpper": [
+            4.4948375194318586e-8,
+            6.714848843605895e-9,
+            2.8261322838058405e-9
+          ],
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        }
+      ],
+      "witnesses": [
+        {
+          "surface": "east-wall",
+          "point": [
+            3.4,
+            0.6200000000000003,
+            0.07599999999999994
+          ],
+          "priorJumpLower": 0.0420650648,
+          "redBound": 9.669426926213086e-8,
+          "totalRGBUpper": [
+            9.669426926213086e-8,
+            2.5355559667922547e-8,
+            1.8980578071917512e-8
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "surface": "south-wall",
+          "point": [
+            -1.2548520781033524e-16,
+            0.6200000000000004,
+            4.5
+          ],
+          "priorJumpLower": 0.0011987818,
+          "redBound": 8.809540772344544e-8,
+          "totalRGBUpper": [
+            8.809540772344544e-8,
+            2.2339677337833717e-8,
+            1.7461375579945324e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "surface": "floor",
+          "point": [
+            -5.70455044001218e-17,
+            0,
+            -1.295
+          ],
+          "priorJumpLower": 0.0290769394,
+          "redBound": 5.155876582750272e-8,
+          "totalRGBUpper": [
+            5.155876582750272e-8,
+            1.2657751966926022e-8,
+            9.041730039798441e-9
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "window-front",
+          "point": [
+            -3.4,
+            2.0692586325327724,
+            2.625
+          ],
+          "priorJumpLower": 0.0285064869,
+          "redBound": 1.687132243566498e-8,
+          "totalRGBUpper": [
+            1.687132243566498e-8,
+            4.278314945297693e-9,
+            3.3440619118798984e-9
+          ],
+          "displacementUpper": 3.410605131648481e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "name": "blind",
+      "sceneHash": "a392a128806a9142e69e46b7d9612ab82e47d6bfc56d1652af0949d4aaa5c4ec",
+      "sup": [
+        110.96938775510203,
+        62.6129737609329,
+        25.189504373177826
+      ],
+      "owners": [
+        {
+          "owner": "floor",
+          "redBound": 2.0077706027120397e-7,
+          "totalRGBUpper": [
+            2.0077706027120397e-7,
+            1.0298703306522027e-7,
+            3.2455211677337096e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "ceiling",
+          "redBound": 1.1371671559887993e-7,
+          "totalRGBUpper": [
+            1.1372037336654245e-7,
+            6.025358196873874e-8,
+            2.0778309332577946e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "north-wall",
+          "redBound": 0.00017342945011725118,
+          "totalRGBUpper": [
+            0.00017342945011725118,
+            0.00009188843624084496,
+            0.0000316861418991105
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "south-wall",
+          "redBound": 2.2007799455974507e-7,
+          "totalRGBUpper": [
+            2.2007799455974507e-7,
+            1.1660431811001053e-7,
+            4.020898734198373e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "east-wall",
+          "redBound": 2.3834955873394703e-7,
+          "totalRGBUpper": [
+            2.3834955873394703e-7,
+            1.3058737892802745e-7,
+            4.312651685980689e-8
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-below",
+          "redBound": 0.0000027473610396586685,
+          "totalRGBUpper": [
+            0.0000027473799390382087,
+            0.0000014556539513156377,
+            5.019618070155498e-7
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-above",
+          "redBound": 0.000008201233014877194,
+          "totalRGBUpper": [
+            0.00000820131902060876,
+            0.000004345341012164505,
+            0.0000014984370670763105
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-rear",
+          "redBound": 1.7736121472256604e-7,
+          "totalRGBUpper": [
+            1.773620258421998e-7,
+            9.397224230385524e-8,
+            3.2404906297920904e-8
+          ],
+          "displacementUpper": 1.0459189070388678e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-front",
+          "redBound": 2.1891757632852032e-7,
+          "totalRGBUpper": [
+            2.189538146985618e-7,
+            1.1601773547182797e-7,
+            4.001564222112003e-8
+          ],
+          "displacementUpper": 3.410605131648481e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "exterior-wall",
+          "redBound": 3.2142289511173915e-7,
+          "totalRGBUpper": [
+            3.2151937557393147e-7,
+            2.1584936075615438e-7,
+            9.064944164129274e-8
+          ],
+          "displacementUpper": 2.7284841053187847e-11,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-top",
+          "redBound": 9.488741538666126e-7,
+          "totalRGBUpper": [
+            9.488750045959897e-7,
+            2.961732430568218e-7,
+            5.499326888619744e-8
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-bottom",
+          "redBound": 0.0000010448830447793178,
+          "totalRGBUpper": [
+            0.0000010448830447793178,
+            3.261401847473638e-7,
+            6.055743930837138e-8
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-left",
+          "redBound": 0.000001973591528811051,
+          "totalRGBUpper": [
+            0.0000019735920497809846,
+            6.160189496587659e-7,
+            1.1438192893662336e-7
+          ],
+          "displacementUpper": 5.911715561524033e-13,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-right",
+          "redBound": 0.000001973081273740158,
+          "totalRGBUpper": [
+            0.000001973081273740158,
+            6.158594441305038e-7,
+            1.1435227136855225e-7
+          ],
+          "displacementUpper": 5.911715561524033e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-front",
+          "redBound": 0.000006649140202068409,
+          "totalRGBUpper": [
+            0.000006649141052797786,
+            0.000002075401867120009,
+            3.853589657747483e-7
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-back",
+          "redBound": 0.000006649571348928718,
+          "totalRGBUpper": [
+            0.000006649571348928718,
+            0.0000020755360507246273,
+            3.853838143909047e-7
+          ],
+          "displacementUpper": 2.0008883439004423e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-left",
+          "redBound": 1.0625064621074883e-7,
+          "totalRGBUpper": [
+            1.0625072118195661e-7,
+            6.941642630938947e-8,
+            2.5387811862331442e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-left-leg-right",
+          "redBound": 1.0619016256693087e-7,
+          "totalRGBUpper": [
+            1.0619016256693087e-7,
+            6.937683869565922e-8,
+            2.537330926152021e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-front",
+          "redBound": 4.0430802092721364e-8,
+          "totalRGBUpper": [
+            4.0430819650985866e-8,
+            2.6414528043046493e-8,
+            9.660635942972896e-9
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-left-leg-back",
+          "redBound": 4.043307843605342e-8,
+          "totalRGBUpper": [
+            4.043307843605342e-8,
+            2.641599836386887e-8,
+            9.661168028692459e-9
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-left",
+          "redBound": 1.0613723008684132e-7,
+          "totalRGBUpper": [
+            1.0613723008684132e-7,
+            6.934225650796721e-8,
+            2.5360661459173684e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-right",
+          "redBound": 1.0618821790054193e-7,
+          "totalRGBUpper": [
+            1.0618821790054193e-7,
+            6.93755681937302e-8,
+            2.537284459868794e-8
+          ],
+          "displacementUpper": 4.820321919396522e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-front",
+          "redBound": 4.0415667275058404e-8,
+          "totalRGBUpper": [
+            4.041567367384284e-8,
+            2.640462934196533e-8,
+            9.657012078635024e-9
+          ],
+          "displacementUpper": 1.1823431123048062e-13,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-right-leg-back",
+          "redBound": 4.041979975391902e-8,
+          "totalRGBUpper": [
+            4.041979975391902e-8,
+            2.6407323050014357e-8,
+            9.65799519139532e-9
+          ],
+          "displacementUpper": 1.1823431123048062e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-paper",
+          "redBound": 0.006060110303817908,
+          "totalRGBUpper": [
+            0.006060110303817908,
+            0.0031963350257624775,
+            0.0010317113896549102
+          ],
+          "displacementUpper": 1.5643308870494365e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-clay",
+          "redBound": 0.005906545601974508,
+          "totalRGBUpper": [
+            0.005906545601974508,
+            0.0008609444881262294,
+            0.00016759459442055734
+          ],
+          "displacementUpper": 1.2369127944111825e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-ink",
+          "redBound": 0.00024397412073630788,
+          "totalRGBUpper": [
+            0.00024397412073630788,
+            0.0003477703390921859,
+            0.00016905755614329414
+          ],
+          "displacementUpper": 5.275069270282983e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-0",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-1",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-2",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-3",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-4",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-5",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-6",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-7",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-8",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        }
+      ],
+      "witnesses": [
+        {
+          "surface": "window-above",
+          "point": [
+            -3.4,
+            3.2578210469198887,
+            0.04999999999999994
+          ],
+          "priorJumpLower": 0.73408724,
+          "redBound": 0.000004468256031571675,
+          "totalRGBUpper": [
+            0.0000044683420373032395,
+            0.0000023674911297650284,
+            8.16409658702683e-7
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "window-front",
+          "point": [
+            -3.4,
+            2.7778210469198887,
+            2.625
+          ],
+          "priorJumpLower": 0.5290375137,
+          "redBound": 8.581679385930868e-7,
+          "totalRGBUpper": [
+            8.582041769631282e-7,
+            4.5471290007721797e-7,
+            1.5680882627422468e-7
+          ],
+          "displacementUpper": 3.410605131648481e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "exterior-wall",
+          "point": [
+            -6.9,
+            2.5,
+            0.7500000000001578
+          ],
+          "priorJumpLower": 0.0897617418,
+          "redBound": 3.209935665111781e-7,
+          "totalRGBUpper": [
+            3.216164784591225e-7,
+            2.16080981010588e-7,
+            9.09467031669836e-8
+          ],
+          "displacementUpper": 2.7284841053187847e-11,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "window-below",
+          "point": [
+            -3.4,
+            0.7821789530801115,
+            -2.5235297641981065
+          ],
+          "priorJumpLower": 0.0000132391,
+          "redBound": 0.0000027410904677522323,
+          "totalRGBUpper": [
+            0.000002741105896148656,
+            0.0000014523288977188366,
+            5.008143645287088e-7
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "name": "crowded",
+      "sceneHash": "54faf50930317ae89e4078ffd5c88b5ffaf2933cee8b1d46a2dd0a906c7799b0",
+      "sup": [
+        110.96938775510203,
+        62.6129737609329,
+        27.12715855572997
+      ],
+      "owners": [
+        {
+          "owner": "floor",
+          "redBound": 5.1824547988833006e-8,
+          "totalRGBUpper": [
+            5.1824547988833006e-8,
+            7.628164994612458e-8,
+            2.0380297852390882e-7
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "ceiling",
+          "redBound": 1.4692785124421476e-7,
+          "totalRGBUpper": [
+            1.4693150901187728e-7,
+            7.784989746284434e-8,
+            2.891103444756411e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "north-wall",
+          "redBound": 0.000015027693401824523,
+          "totalRGBUpper": [
+            0.000015027693401824523,
+            0.000007962149716019671,
+            0.0000029568107258265424
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "south-wall",
+          "redBound": 2.6447336837816477e-7,
+          "totalRGBUpper": [
+            2.6447336837816477e-7,
+            1.401263985510449e-7,
+            5.203710718646209e-8
+          ],
+          "displacementUpper": 6.184563972055912e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "east-wall",
+          "redBound": 4.03992037266996e-7,
+          "totalRGBUpper": [
+            4.03992037266996e-7,
+            2.2133987381692253e-7,
+            7.872044126009874e-8
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-below",
+          "redBound": 0.0000030275523923834697,
+          "totalRGBUpper": [
+            0.00000302757129176301,
+            0.000001604108237670594,
+            5.957032426281779e-7
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-above",
+          "redBound": 0.000008717205476068565,
+          "totalRGBUpper": [
+            0.00000871729148180013,
+            0.000004618719625601618,
+            0.0000017152194778115994
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-rear",
+          "redBound": 2.2198298242909974e-7,
+          "totalRGBUpper": [
+            2.219837935487335e-7,
+            1.1761427342419587e-7,
+            4.367722476102509e-8
+          ],
+          "displacementUpper": 1.0459189070388678e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "window-front",
+          "redBound": 2.6277840699868373e-7,
+          "totalRGBUpper": [
+            2.6281464536872517e-7,
+            1.3925659795902966e-7,
+            5.172227807701595e-8
+          ],
+          "displacementUpper": 3.410605131648481e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "exterior-wall",
+          "redBound": 3.9768944269268417e-7,
+          "totalRGBUpper": [
+            3.977859231548765e-7,
+            2.670430379121404e-7,
+            1.207606478003401e-7
+          ],
+          "displacementUpper": 2.7284841053187847e-11,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "owner": "bench-seat-top",
+          "redBound": 0.0000010739759797975669,
+          "totalRGBUpper": [
+            0.0000010739759797975669,
+            3.3522098594239015e-7,
+            6.703152071661632e-8
+          ],
+          "displacementUpper": 2.0008883439004427e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-bottom",
+          "redBound": 0.0000011699848707102723,
+          "totalRGBUpper": [
+            0.0000011699848707102723,
+            3.651883182444206e-7,
+            7.302385395428091e-8
+          ],
+          "displacementUpper": 2.0008883439004427e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-left",
+          "redBound": 0.000002047042670375646,
+          "totalRGBUpper": [
+            0.000002047042670375646,
+            6.389450743198287e-7,
+            1.2776485298390616e-7
+          ],
+          "displacementUpper": 5.911715561524035e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-right",
+          "redBound": 0.00000204878156174342,
+          "totalRGBUpper": [
+            0.00000204878156174342,
+            6.39487835880345e-7,
+            1.2787338477133484e-7
+          ],
+          "displacementUpper": 5.911715561524035e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-front",
+          "redBound": 0.000006899594311597889,
+          "totalRGBUpper": [
+            0.000006899594311597889,
+            0.000002153575919055756,
+            4.30633745757793e-7
+          ],
+          "displacementUpper": 2.0008883439004427e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-seat-back",
+          "redBound": 0.000006899701324104725,
+          "totalRGBUpper": [
+            0.000006899701324104725,
+            0.000002153609320955542,
+            4.3064042487464834e-7
+          ],
+          "displacementUpper": 2.0008883439004427e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-left",
+          "redBound": 1.1180987697570493e-7,
+          "totalRGBUpper": [
+            1.1180987697570493e-7,
+            7.304834658893938e-8,
+            2.8771180405084356e-8
+          ],
+          "displacementUpper": 4.82032191939652e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-right",
+          "redBound": 1.1175817421055607e-7,
+          "totalRGBUpper": [
+            1.1175817421055607e-7,
+            7.301456780650658e-8,
+            2.8757876128004587e-8
+          ],
+          "displacementUpper": 4.82032191939652e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-front",
+          "redBound": 4.317638971095073e-8,
+          "totalRGBUpper": [
+            4.317638971095073e-8,
+            2.8208276096663326e-8,
+            1.1110250106830148e-8
+          ],
+          "displacementUpper": 1.1823431123048067e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-left-leg-back",
+          "redBound": 4.3177421782612705e-8,
+          "totalRGBUpper": [
+            4.3177421782612705e-8,
+            2.820895037634691e-8,
+            1.1110515681936578e-8
+          ],
+          "displacementUpper": 1.1823431123048067e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-left",
+          "redBound": 1.118849125239705e-7,
+          "totalRGBUpper": [
+            1.118849125239705e-7,
+            7.309736929502271e-8,
+            2.8790488728770394e-8
+          ],
+          "displacementUpper": 4.82032191939652e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-right",
+          "redBound": 1.119857274022669e-7,
+          "totalRGBUpper": [
+            1.119857274022669e-7,
+            7.316323431849212e-8,
+            2.8816430650266402e-8
+          ],
+          "displacementUpper": 4.82032191939652e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-front",
+          "redBound": 4.321297492534431e-8,
+          "totalRGBUpper": [
+            4.321297492534431e-8,
+            2.8232178183789614e-8,
+            1.1119664300208653e-8
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "bench-right-leg-back",
+          "redBound": 4.3214006997006286e-8,
+          "totalRGBUpper": [
+            4.3214006997006286e-8,
+            2.8232852463473196e-8,
+            1.1119929875315083e-8
+          ],
+          "displacementUpper": 1.1823431123048057e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-paper",
+          "redBound": 0.006063945183379526,
+          "totalRGBUpper": [
+            0.006063945183379526,
+            0.0031983576885933275,
+            0.001111776899403694
+          ],
+          "displacementUpper": 1.5643308870494367e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-clay",
+          "redBound": 0.005908523200890163,
+          "totalRGBUpper": [
+            0.005908523200890163,
+            0.0008612327450873861,
+            0.0001805469158468293
+          ],
+          "displacementUpper": 1.2369127944111827e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "print-ink",
+          "redBound": 0.00024410764010110366,
+          "totalRGBUpper": [
+            0.00024410764010110366,
+            0.0003479606628635361,
+            0.00018216162033779512
+          ],
+          "displacementUpper": 5.275069270282982e-13,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-0",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-1",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-2",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-3",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-4",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-5",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-6",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-7",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "window-slat-8",
+          "redBound": null,
+          "totalRGBUpper": null,
+          "displacementUpper": 2.4015791508980353e-12,
+          "lampBlocked": [
+            false,
+            true
+          ]
+        },
+        {
+          "owner": "interior-slat-0",
+          "redBound": 0.0000012135930367241698,
+          "totalRGBUpper": [
+            0.0000012135930367241698,
+            3.787997701588979e-7,
+            7.574562961645654e-8
+          ],
+          "displacementUpper": 2.563238893827486e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "interior-slat-1",
+          "redBound": 0.0000014896709141347187,
+          "totalRGBUpper": [
+            0.0000014896709141347187,
+            4.6497217997377166e-7,
+            9.297685294654705e-8
+          ],
+          "displacementUpper": 2.563238893827486e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "interior-slat-2",
+          "redBound": 0.0000014398613747604357,
+          "totalRGBUpper": [
+            0.0000014398613747604357,
+            4.4942508840703966e-7,
+            8.986802255065524e-8
+          ],
+          "displacementUpper": 2.563238893827486e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "interior-slat-3",
+          "redBound": 0.000001430445337527417,
+          "totalRGBUpper": [
+            0.000001430445337527417,
+            4.4648605313595503e-7,
+            8.92803266368486e-8
+          ],
+          "displacementUpper": 2.563238893827486e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "interior-slat-4",
+          "redBound": 0.0000014290266592196958,
+          "totalRGBUpper": [
+            0.0000014290266592196958,
+            4.460432399352919e-7,
+            8.919178074181643e-8
+          ],
+          "displacementUpper": 2.563238893827486e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "interior-slat-5",
+          "redBound": 0.0000014317499456966842,
+          "totalRGBUpper": [
+            0.0000014317499456966842,
+            4.468932615326015e-7,
+            8.93617529174827e-8
+          ],
+          "displacementUpper": 2.563238893827486e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "interior-slat-6",
+          "redBound": 0.0000014415235633728295,
+          "totalRGBUpper": [
+            0.0000014415235633728295,
+            4.4994390867485784e-7,
+            8.997176698489073e-8
+          ],
+          "displacementUpper": 2.563238893827486e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "interior-slat-7",
+          "redBound": 0.0000014790834859623328,
+          "totalRGBUpper": [
+            0.0000014790834859623328,
+            4.616675175071023e-7,
+            9.231604541991434e-8
+          ],
+          "displacementUpper": 2.563238893827486e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        },
+        {
+          "owner": "interior-slat-8",
+          "redBound": 0.000001240835737164358,
+          "totalRGBUpper": [
+            0.000001240835737164358,
+            3.8730305614767247e-7,
+            7.744596526016176e-8
+          ],
+          "displacementUpper": 2.563238893827486e-12,
+          "lampBlocked": [
+            true,
+            true
+          ]
+        }
+      ],
+      "witnesses": [
+        {
+          "surface": "window-above",
+          "point": [
+            -3.4,
+            3.2578210469198887,
+            0.04999999999999994
+          ],
+          "priorJumpLower": 0.7333755265,
+          "redBound": 0.000005208328014548522,
+          "totalRGBUpper": [
+            0.000005208414020280087,
+            0.0000027596047942864115,
+            0.0000010248216744751389
+          ],
+          "displacementUpper": 8.094502845779062e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "window-front",
+          "point": [
+            -3.4,
+            2.7778210469198887,
+            2.625
+          ],
+          "priorJumpLower": 0.5292173429,
+          "redBound": 9.99361008943494e-7,
+          "totalRGBUpper": [
+            9.993972473135356e-7,
+            5.295214774772566e-7,
+            1.9665039709381815e-7
+          ],
+          "displacementUpper": 3.410605131648481e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "exterior-wall",
+          "point": [
+            -6.9,
+            2.5,
+            0.7500000000001578
+          ],
+          "priorJumpLower": 0.0897617418,
+          "redBound": 3.9725801383129374e-7,
+          "totalRGBUpper": [
+            3.978809257792381e-7,
+            2.6727324837318155e-7,
+            1.2104796588143357e-7
+          ],
+          "displacementUpper": 2.7284841053187847e-11,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        },
+        {
+          "surface": "window-rear",
+          "point": [
+            -3.4,
+            2.7778210469198887,
+            -3.825
+          ],
+          "priorJumpLower": 0.0077699889,
+          "redBound": 3.827638083904021e-7,
+          "totalRGBUpper": [
+            3.8276461951003585e-7,
+            2.0280106646947893e-7,
+            7.531205107787762e-8
+          ],
+          "displacementUpper": 1.0459189070388678e-12,
+          "lampBlocked": [
+            false,
+            false
+          ]
+        }
+      ]
+    }
+  ]
+}

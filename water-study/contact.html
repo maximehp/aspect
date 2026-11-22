@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f4f0">
+<title>Liquid contact · Aspect</title>
+<link rel="stylesheet" href="./study.css"><link rel="stylesheet" href="./contact.css">
+<script defer src="./vendor/three.min.js"></script><script type="module" src="./contact.js"></script>
+</head>
+<body>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">≈</span>Aspect</div><span class="slash">/</span><span class="context">Material studies</span><a class="reference" href="./flume.html">Water table ↗</a><a class="reference" style="margin-left:0" href="./index.html">Particle reference ↗</a></header>
+<main>
+<div class="title-row"><div><h1>Liquid contact</h1><p>Bring two sheets of water together and pull on them after they meet.</p></div></div>
+<div class="workbench">
+<section class="view" aria-label="Interactive liquid specimen">
+<div id="scene" tabindex="0" aria-label="Three-dimensional water. Drag to orbit and scroll to zoom."></div>
+<div class="view-label"><i></i><span id="state">Separated</span></div>
+<div class="view-tools"><button id="home" title="Restore view" aria-label="Restore view">⌂</button></div>
+<div class="readings"><div><span id="measure1">Gap</span><b id="value1"></b></div><div><span id="measure2">Cohesive pull</span><b id="value2"></b></div><div><span id="measure3">Contact pressure</span><b id="value3"></b></div></div>
+<div id="renderError" role="status" hidden></div>
+</section>
+<aside>
+<div><label class="kicker" for="experiment">Experiment</label><select id="experiment"><option value="sheets">Two free sheets</option><option value="impact">First contact</option><option value="opening">Opening a gap</option></select></div>
+<section id="sheetControls">
+<h2>Move the water</h2><div class="action-pair"><button id="close" class="primary">Push together</button><button id="pull">Pull apart</button></div>
+<div class="action-pair secondary"><button id="tap">Tap inward</button><button id="stir">Stir dye</button></div>
+<label for="target">Spring setting <output id="targetValue"></output></label><input id="target" type="range" min="-12" max="83" step="0.1">
+<p class="detail">The springs load the outer faces of a vented gap. Stir the dye to see motion that survives contact.</p>
+</section>
+<section id="impactControls" hidden>
+<h2>Approach</h2><label for="profile">Tip profile</label><select id="profile"><option value="2">Round · quadratic</option><option value="4">Flat · quartic</option><option value="6">Flat · sextic</option></select>
+<label for="incident">Closing speed <output id="incidentValue"></output></label><input id="incident" type="range" min="40" max="160" value="85" step="5">
+<p class="detail">Two tips approach at a prescribed speed. Color on the cut face shows the pressure at the interface.</p>
+</section>
+<section id="openingControls" hidden><h2>Unload the center</h2>
+<label for="rate">Unloading rate <output id="rateValue"></output></label><input id="rate" type="range" min="50" max="140" value="90" step="5">
+<p class="detail">A prescribed pull opens the center while the surrounding liquid stays in contact.</p>
+</section>
+<section class="transport"><div id="timeline" hidden><label for="time">Experiment time <output id="timeValue"></output></label><input type="range" id="time" min="0" max="1000" value="0"></div>
+<div class="action-pair"><button id="play">Pause</button><button id="restart">Restart</button></div>
+<label class="check"><input type="checkbox" id="section" checked> Cutaway view</label>
+</section>
+</aside>
+</div>
+<div class="foot"><span><i class="water-dot"></i>Water <i class="pressure-dot"></i>Normal pressure</span><span>Drag to orbit <em>·</em> Scroll to zoom <em>·</em> Space to play or pause</span></div>
+</main>
+</body></html>

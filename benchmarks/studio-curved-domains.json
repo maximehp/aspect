@@ -1,0 +1,3879 @@
+{
+  "scope": "Finite physical aperture moments for the supplied lamp at fixed receivers. The coupled field remains open.",
+  "studies": [
+    {
+      "name": "studio",
+      "sceneHash": "7c87d8b0a392ee75ef17fcd333908e056240d559884e5cf76f353cecea1f95db",
+      "measurements": [
+        {
+          "source": "north-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 5.341899522066167,
+          "sumOfMomentRadiiTimesJacobian": 5.675803021223912e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3507,
+            "visibleArea": 5.38550537109375,
+            "sheetArea": 25.16,
+            "mean": 0.00012102523001380413,
+            "se": 2.6982000780619756e-06
+          },
+          "triangles": 22,
+          "bands": 43,
+          "visibleIntervals": 46,
+          "classificationChecks": 648,
+          "additionalPointChecks": 66,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 33.12238574136299,
+          "sumOfMomentRadiiTimesJacobian": 1.3549968059345453e-45,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1327,
+            "visibleArea": 34.017333984375,
+            "sheetArea": 420,
+            "mean": 0.0042498192352247366,
+            "se": 0.00021992186466175738
+          },
+          "triangles": 21,
+          "bands": 43,
+          "visibleIntervals": 53,
+          "classificationChecks": 5153,
+          "additionalPointChecks": 63,
+          "maxMomentDifference": 5.7218119131619e-14
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.26400000000000023,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.264,
+            "sheetArea": 0.264,
+            "mean": 8.265552097933156e-05,
+            "se": 1.6053299468207815e-07
+          },
+          "triangles": 10,
+          "bands": 10,
+          "visibleIntervals": 10,
+          "classificationChecks": 6,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-left-leg-front",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.018752560890648796,
+          "sumOfMomentRadiiTimesJacobian": 3.763177626856219e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4717,
+            "visibleArea": 0.01871368408203125,
+            "sheetArea": 0.065,
+            "mean": 2.382776862870757e-06,
+            "se": 2.962390990072031e-08
+          },
+          "triangles": 4,
+          "bands": 7,
+          "visibleIntervals": 6,
+          "classificationChecks": 36,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "bench-right-leg-front",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.05421442885771544,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 13591,
+            "visibleArea": 0.053919372558593755,
+            "sheetArea": 0.065,
+            "mean": 6.063556631963073e-06,
+            "se": 3.634770864544582e-08
+          },
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 2,
+          "classificationChecks": 2,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "finiteArea": 21.442069069925807,
+          "sumOfMomentRadiiTimesJacobian": 4.146285592878504e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5802,
+            "visibleArea": 21.431704101562502,
+            "sheetArea": 60.52,
+            "mean": 0.002328051022328688,
+            "se": 3.836776851101081e-05
+          },
+          "triangles": 108,
+          "bands": 140,
+          "visibleIntervals": 128,
+          "classificationChecks": 1403,
+          "additionalPointChecks": 324,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "finiteArea": 8.254232288977756,
+          "sumOfMomentRadiiTimesJacobian": 1.0851236335389746e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5463,
+            "visibleArea": 8.38922607421875,
+            "sheetArea": 25.16,
+            "mean": 0.000376015613342662,
+            "se": 4.4738851424347805e-06
+          },
+          "triangles": 19,
+          "bands": 34,
+          "visibleIntervals": 42,
+          "classificationChecks": 2937,
+          "additionalPointChecks": 57,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "finiteArea": 30.76955239568948,
+          "sumOfMomentRadiiTimesJacobian": 1.9083123581794378e-45,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1204,
+            "visibleArea": 30.8642578125,
+            "sheetArea": 420,
+            "mean": 0.0007685917252689562,
+            "se": 3.6639439228282054e-05
+          },
+          "triangles": 12,
+          "bands": 34,
+          "visibleIntervals": 37,
+          "classificationChecks": 3168,
+          "additionalPointChecks": 36,
+          "maxMomentDifference": 3.4458547126803296e-14
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "finiteArea": 1.43,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 1.4300000000000002,
+            "sheetArea": 1.4300000000000002,
+            "mean": 0.0002937469566617287,
+            "se": 4.4037632065119927e-07
+          },
+          "triangles": 52,
+          "bands": 52,
+          "visibleIntervals": 52,
+          "classificationChecks": 9,
+          "additionalPointChecks": 156,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "finiteArea": 0.26400000000000023,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.264,
+            "sheetArea": 0.264,
+            "mean": 2.0788924937921225e-05,
+            "se": 2.3433807697371762e-08
+          },
+          "triangles": 10,
+          "bands": 10,
+          "visibleIntervals": 10,
+          "classificationChecks": 6,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-left-leg-front",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "finiteArea": 0.010980511215089526,
+          "sumOfMomentRadiiTimesJacobian": 3.763177626856219e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2799,
+            "visibleArea": 0.01110443115234375,
+            "sheetArea": 0.065,
+            "mean": 8.173500194470057e-07,
+            "se": 1.4075378443861722e-08
+          },
+          "triangles": 4,
+          "bands": 7,
+          "visibleIntervals": 6,
+          "classificationChecks": 36,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "bench-right-leg-front",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "finiteArea": 0.04644237918215617,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 11717,
+            "visibleArea": 0.04648468017578125,
+            "sheetArea": 0.065,
+            "mean": 2.0998445631972572e-06,
+            "se": 1.0509537059660493e-08
+          },
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 2,
+          "classificationChecks": 2,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "north-wall",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 0.5574539390149468,
+          "sumOfMomentRadiiTimesJacobian": 2.0971328219882344e-49,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 148,
+            "visibleArea": 0.5466894531250001,
+            "sheetArea": 60.52,
+            "mean": 3.2234344889187517e-06,
+            "se": 3.7423873499430165e-07
+          },
+          "triangles": 43,
+          "bands": 53,
+          "visibleIntervals": 46,
+          "classificationChecks": 60,
+          "additionalPointChecks": 129,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "floor",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 18.95741437971178,
+          "sumOfMomentRadiiTimesJacobian": 3.288372504490017e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5159,
+            "visibleArea": 19.05656005859375,
+            "sheetArea": 60.52,
+            "mean": 0.0004532859100212699,
+            "se": 8.398396486031732e-06
+          },
+          "triangles": 104,
+          "bands": 136,
+          "visibleIntervals": 123,
+          "classificationChecks": 1364,
+          "additionalPointChecks": 312,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 7.863208939956528,
+          "sumOfMomentRadiiTimesJacobian": 9.71549131413642e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5105,
+            "visibleArea": 7.83946533203125,
+            "sheetArea": 25.16,
+            "mean": 0.0003325937404986892,
+            "se": 4.255422644845572e-06
+          },
+          "triangles": 52,
+          "bands": 70,
+          "visibleIntervals": 69,
+          "classificationChecks": 2511,
+          "additionalPointChecks": 156,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 32.68867769030759,
+          "sumOfMomentRadiiTimesJacobian": 4.939337354877435e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1247,
+            "visibleArea": 31.966552734375,
+            "sheetArea": 420,
+            "mean": 0.00010518593548497985,
+            "se": 4.6773008394276714e-06
+          },
+          "triangles": 8,
+          "bands": 23,
+          "visibleIntervals": 27,
+          "classificationChecks": 3378,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 1.43,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 1.4300000000000002,
+            "sheetArea": 1.4300000000000002,
+            "mean": 2.480267511398757e-05,
+            "se": 4.3077701421013125e-08
+          },
+          "triangles": 44,
+          "bands": 44,
+          "visibleIntervals": 44,
+          "classificationChecks": 9,
+          "additionalPointChecks": 132,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.26400000000000023,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.264,
+            "sheetArea": 0.264,
+            "mean": 1.9393207413070126e-05,
+            "se": 2.862247169222124e-08
+          },
+          "triangles": 10,
+          "bands": 10,
+          "visibleIntervals": 10,
+          "classificationChecks": 6,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-left-leg-front",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.018752560890648796,
+          "sumOfMomentRadiiTimesJacobian": 3.763177626856219e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4706,
+            "visibleArea": 0.0186700439453125,
+            "sheetArea": 0.065,
+            "mean": 1.550677267382545e-06,
+            "se": 1.9092515158088444e-08
+          },
+          "triangles": 4,
+          "bands": 7,
+          "visibleIntervals": 6,
+          "classificationChecks": 36,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "bench-right-leg-front",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.05421442885771544,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 13643,
+            "visibleArea": 0.054125671386718754,
+            "sheetArea": 0.065,
+            "mean": 2.6124241378005994e-06,
+            "se": 9.210224166753179e-09
+          },
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 2,
+          "classificationChecks": 2,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 19.841405090219,
+          "sumOfMomentRadiiTimesJacobian": 9.734341830752738e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5405,
+            "visibleArea": 19.965246582031252,
+            "sheetArea": 60.52,
+            "mean": 0.0009226627672755709,
+            "se": 1.4735070638955914e-05
+          },
+          "triangles": 64,
+          "bands": 89,
+          "visibleIntervals": 87,
+          "classificationChecks": 1552,
+          "additionalPointChecks": 192,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 8.228899548487943,
+          "sumOfMomentRadiiTimesJacobian": 1.0663423675564177e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5356,
+            "visibleArea": 8.224912109375,
+            "sheetArea": 25.16,
+            "mean": 0.0003222290991111794,
+            "se": 3.928437725335581e-06
+          },
+          "triangles": 13,
+          "bands": 28,
+          "visibleIntervals": 36,
+          "classificationChecks": 2931,
+          "additionalPointChecks": 39,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 18.235562261024256,
+          "sumOfMomentRadiiTimesJacobian": 3.2036031700388548e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 723,
+            "visibleArea": 18.533935546875,
+            "sheetArea": 420,
+            "mean": 0.002678554891073034,
+            "se": 0.00017531047260799901
+          },
+          "triangles": 14,
+          "bands": 40,
+          "visibleIntervals": 53,
+          "classificationChecks": 6187,
+          "additionalPointChecks": 42,
+          "maxMomentDifference": 8.70692407062279e-14
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 1.4299999999999997,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 1.4300000000000002,
+            "sheetArea": 1.4300000000000002,
+            "mean": 6.816991697438345e-05,
+            "se": 9.225133056004164e-08
+          },
+          "triangles": 32,
+          "bands": 32,
+          "visibleIntervals": 32,
+          "classificationChecks": 7,
+          "additionalPointChecks": 96,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 0.26400000000000023,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.264,
+            "sheetArea": 0.264,
+            "mean": 1.1846251556216646e-05,
+            "se": 1.4247220883309139e-08
+          },
+          "triangles": 10,
+          "bands": 10,
+          "visibleIntervals": 10,
+          "classificationChecks": 6,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-left-leg-front",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 0.018752560890648796,
+          "sumOfMomentRadiiTimesJacobian": 3.763177626856219e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4708,
+            "visibleArea": 0.018677978515625002,
+            "sheetArea": 0.065,
+            "mean": 6.439956779464574e-07,
+            "se": 7.926428771807008e-09
+          },
+          "triangles": 4,
+          "bands": 7,
+          "visibleIntervals": 6,
+          "classificationChecks": 36,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "bench-right-leg-front",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 0.05421442885771544,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 13643,
+            "visibleArea": 0.054125671386718754,
+            "sheetArea": 0.065,
+            "mean": 2.4451670884558748e-06,
+            "se": 8.739264283684365e-09
+          },
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 2,
+          "classificationChecks": 2,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 17.181853723576218,
+          "sumOfMomentRadiiTimesJacobian": 1.1956349276300568e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4700,
+            "visibleArea": 17.361083984375,
+            "sheetArea": 60.52,
+            "mean": 0.0037909185925017984,
+            "se": 0.00018603643944613458
+          },
+          "triangles": 56,
+          "bands": 87,
+          "visibleIntervals": 79,
+          "classificationChecks": 1602,
+          "additionalPointChecks": 168,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 6.719846237512739,
+          "sumOfMomentRadiiTimesJacobian": 1.1492667531491981e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4329,
+            "visibleArea": 6.64780517578125,
+            "sheetArea": 25.16,
+            "mean": 0.0003264877836438772,
+            "se": 4.422289552041031e-06
+          },
+          "triangles": 43,
+          "bands": 66,
+          "visibleIntervals": 70,
+          "classificationChecks": 2675,
+          "additionalPointChecks": 129,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.26400000000000023,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.264,
+            "sheetArea": 0.264,
+            "mean": 3.30093222470132e-05,
+            "se": 1.810588868419737e-07
+          },
+          "triangles": 8,
+          "bands": 8,
+          "visibleIntervals": 8,
+          "classificationChecks": 6,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-left-leg-left",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.008170969180606693,
+          "sumOfMomentRadiiTimesJacobian": 1.6431805029070424e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 518,
+            "visibleArea": 0.0083782958984375,
+            "sheetArea": 0.265,
+            "mean": 4.368523128724745e-06,
+            "se": 1.9223674594356636e-07
+          },
+          "triangles": 5,
+          "bands": 9,
+          "visibleIntervals": 7,
+          "classificationChecks": 54,
+          "additionalPointChecks": 15,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "bench-left-leg-front",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.018752560890648796,
+          "sumOfMomentRadiiTimesJacobian": 3.763177626856219e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4842,
+            "visibleArea": 0.0192095947265625,
+            "sheetArea": 0.065,
+            "mean": 4.637870850205988e-06,
+            "se": 5.605044950818989e-08
+          },
+          "triangles": 4,
+          "bands": 7,
+          "visibleIntervals": 6,
+          "classificationChecks": 36,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "bench-right-leg-front",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.05421442885771544,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 13652,
+            "visibleArea": 0.054161376953125,
+            "sheetArea": 0.065,
+            "mean": 2.001336887549622e-06,
+            "se": 7.0440807404675145e-09
+          },
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 2,
+          "classificationChecks": 2,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 21.672642483366232,
+          "sumOfMomentRadiiTimesJacobian": 7.131752149103536e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5772,
+            "visibleArea": 21.320888671875,
+            "sheetArea": 60.52,
+            "mean": 0.0010347834777950837,
+            "se": 1.868072837977685e-05
+          },
+          "triangles": 75,
+          "bands": 106,
+          "visibleIntervals": 94,
+          "classificationChecks": 1524,
+          "additionalPointChecks": 225,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 8.290664394738197,
+          "sumOfMomentRadiiTimesJacobian": 1.0919787301981964e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5395,
+            "visibleArea": 8.28480224609375,
+            "sheetArea": 25.16,
+            "mean": 0.00026929309724765935,
+            "se": 3.5459864478275902e-06
+          },
+          "triangles": 15,
+          "bands": 30,
+          "visibleIntervals": 38,
+          "classificationChecks": 3036,
+          "additionalPointChecks": 45,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 1.43,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 1.4300000000000002,
+            "sheetArea": 1.4300000000000002,
+            "mean": 0.00011497582334229219,
+            "se": 3.471537866713446e-07
+          },
+          "triangles": 40,
+          "bands": 40,
+          "visibleIntervals": 40,
+          "classificationChecks": 20,
+          "additionalPointChecks": 120,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.26400000000000023,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.264,
+            "sheetArea": 0.264,
+            "mean": 8.653588403084457e-06,
+            "se": 2.6068636537378484e-08
+          },
+          "triangles": 8,
+          "bands": 8,
+          "visibleIntervals": 8,
+          "classificationChecks": 12,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-left-leg-left",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.00040147665264077205,
+          "sumOfMomentRadiiTimesJacobian": 1.893399921338568e-50,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 20,
+            "visibleArea": 0.00032348632812500004,
+            "sheetArea": 0.265,
+            "mean": 3.3744649047823116e-08,
+            "se": 7.541508920158064e-09
+          },
+          "triangles": 4,
+          "bands": 6,
+          "visibleIntervals": 4,
+          "classificationChecks": 7,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 1.3877787807814457e-17
+        },
+        {
+          "source": "bench-left-leg-front",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.01272028816676238,
+          "sumOfMomentRadiiTimesJacobian": 3.763177626856219e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3248,
+            "visibleArea": 0.0128857421875,
+            "sheetArea": 0.065,
+            "mean": 5.234432289824193e-07,
+            "se": 8.234861742773133e-09
+          },
+          "triangles": 4,
+          "bands": 7,
+          "visibleIntervals": 6,
+          "classificationChecks": 40,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "bench-right-leg-front",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.04818215613382902,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 12120,
+            "visibleArea": 0.048083496093750004,
+            "sheetArea": 0.065,
+            "mean": 6.854886905618031e-07,
+            "se": 3.2115270749832313e-09
+          },
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 2,
+          "classificationChecks": 4,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 18.09784778833387,
+          "sumOfMomentRadiiTimesJacobian": 7.749819480417711e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4966,
+            "visibleArea": 18.3436474609375,
+            "sheetArea": 60.52,
+            "mean": 0.0013624305966190911,
+            "se": 2.6181728275214242e-05
+          },
+          "triangles": 84,
+          "bands": 120,
+          "visibleIntervals": 106,
+          "classificationChecks": 1580,
+          "additionalPointChecks": 252,
+          "maxMomentDifference": 4.135580766728708e-14
+        },
+        {
+          "source": "north-wall",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 8.120295352291832,
+          "sumOfMomentRadiiTimesJacobian": 1.1586038322660215e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5305,
+            "visibleArea": 8.14659423828125,
+            "sheetArea": 25.16,
+            "mean": 0.0030615536313987487,
+            "se": 8.764766089630109e-05
+          },
+          "triangles": 17,
+          "bands": 34,
+          "visibleIntervals": 38,
+          "classificationChecks": 2580,
+          "additionalPointChecks": 51,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 1.43,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 1.4300000000000002,
+            "sheetArea": 1.4300000000000002,
+            "mean": 9.255077340177043e-05,
+            "se": 3.3736508319876154e-07
+          },
+          "triangles": 30,
+          "bands": 30,
+          "visibleIntervals": 30,
+          "classificationChecks": 12,
+          "additionalPointChecks": 90,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-left-leg-left",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.006641631804405,
+          "sumOfMomentRadiiTimesJacobian": 1.6431805029070424e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 439,
+            "visibleArea": 0.0071005249023437505,
+            "sheetArea": 0.265,
+            "mean": 1.171058224916774e-06,
+            "se": 5.5335691446216464e-08
+          },
+          "triangles": 8,
+          "bands": 14,
+          "visibleIntervals": 11,
+          "classificationChecks": 81,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "floor",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 17.273749728297958,
+          "sumOfMomentRadiiTimesJacobian": 1.000587086208255e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4558,
+            "visibleArea": 16.836557617187502,
+            "sheetArea": 60.52,
+            "mean": 0.0004468092119879491,
+            "se": 1.0943485229022947e-05
+          },
+          "triangles": 89,
+          "bands": 121,
+          "visibleIntervals": 112,
+          "classificationChecks": 1618,
+          "additionalPointChecks": 267,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 8.282486519716302,
+          "sumOfMomentRadiiTimesJacobian": 1.0863905322332157e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5300,
+            "visibleArea": 8.138916015625,
+            "sheetArea": 25.16,
+            "mean": 0.00012635879318063215,
+            "se": 1.5175787820359555e-06
+          },
+          "triangles": 21,
+          "bands": 36,
+          "visibleIntervals": 44,
+          "classificationChecks": 2935,
+          "additionalPointChecks": 63,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 1.4299999999999997,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 1.4300000000000002,
+            "sheetArea": 1.4300000000000002,
+            "mean": 2.5386394392909143e-05,
+            "se": 5.8947258101024e-08
+          },
+          "triangles": 24,
+          "bands": 24,
+          "visibleIntervals": 24,
+          "classificationChecks": 6,
+          "additionalPointChecks": 72,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.26400000000000023,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.264,
+            "sheetArea": 0.264,
+            "mean": 1.2232303081399332e-05,
+            "se": 2.656431604215617e-08
+          },
+          "triangles": 10,
+          "bands": 10,
+          "visibleIntervals": 10,
+          "classificationChecks": 6,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-left-leg-left",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.008170969180606693,
+          "sumOfMomentRadiiTimesJacobian": 1.6431805029070424e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 460,
+            "visibleArea": 0.007440185546875,
+            "sheetArea": 0.265,
+            "mean": 3.025220552636233e-07,
+            "se": 1.4081999451070121e-08
+          },
+          "triangles": 7,
+          "bands": 13,
+          "visibleIntervals": 10,
+          "classificationChecks": 81,
+          "additionalPointChecks": 21,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "bench-left-leg-front",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.018752560890648796,
+          "sumOfMomentRadiiTimesJacobian": 3.763177626856219e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4695,
+            "visibleArea": 0.01862640380859375,
+            "sheetArea": 0.065,
+            "mean": 1.0349740392858192e-06,
+            "se": 1.2767201950180612e-08
+          },
+          "triangles": 4,
+          "bands": 7,
+          "visibleIntervals": 6,
+          "classificationChecks": 36,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "bench-right-leg-front",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.05421442885771544,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 13643,
+            "visibleArea": 0.054125671386718754,
+            "sheetArea": 0.065,
+            "mean": 1.3991978183492425e-06,
+            "se": 4.9414498459763905e-09
+          },
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 2,
+          "classificationChecks": 2,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 13.484857374214881,
+          "sumOfMomentRadiiTimesJacobian": 1.8196541997493167e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3632,
+            "visibleArea": 13.4160546875,
+            "sheetArea": 60.52,
+            "mean": 0.00013720411022062907,
+            "se": 2.8821395675710852e-06
+          },
+          "triangles": 82,
+          "bands": 101,
+          "visibleIntervals": 91,
+          "classificationChecks": 774,
+          "additionalPointChecks": 246,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 4.472635274901085,
+          "sumOfMomentRadiiTimesJacobian": 1.1478433943599607e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2908,
+            "visibleArea": 4.465654296875,
+            "sheetArea": 25.16,
+            "mean": 6.39687817522957e-05,
+            "se": 1.3527027980064973e-06
+          },
+          "triangles": 12,
+          "bands": 16,
+          "visibleIntervals": 15,
+          "classificationChecks": 36,
+          "additionalPointChecks": 36,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "window-rear",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 2.477675709626837,
+          "sumOfMomentRadiiTimesJacobian": 1.7704941535372753e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16340,
+            "visibleArea": 2.4773291015625007,
+            "sheetArea": 2.484000000000001,
+            "mean": 0.00032967602135711637,
+            "se": 9.577384910818525e-07
+          },
+          "triangles": 2,
+          "bands": 6,
+          "visibleIntervals": 6,
+          "classificationChecks": 376,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 1.4300000000000002,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 1.4300000000000002,
+            "sheetArea": 1.4300000000000002,
+            "mean": 3.295492402463954e-05,
+            "se": 1.2266537677521473e-07
+          },
+          "triangles": 35,
+          "bands": 35,
+          "visibleIntervals": 35,
+          "classificationChecks": 16,
+          "additionalPointChecks": 105,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "bench-left-leg-left",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.008170969180606691,
+          "sumOfMomentRadiiTimesJacobian": 1.3107971837113776e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 533,
+            "visibleArea": 0.00862091064453125,
+            "sheetArea": 0.265,
+            "mean": 1.1866494514794417e-06,
+            "se": 5.0607416143227274e-08
+          },
+          "triangles": 5,
+          "bands": 9,
+          "visibleIntervals": 7,
+          "classificationChecks": 84,
+          "additionalPointChecks": 15,
+          "maxMomentDifference": 3.469446951953614e-18
+        },
+        {
+          "source": "print-paper",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.5394922067802913,
+          "sumOfMomentRadiiTimesJacobian": 2.0508332522968849e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2569,
+            "visibleArea": 0.52860185546875,
+            "sheetArea": 3.3712,
+            "mean": 9.759942138602572e-06,
+            "se": 1.8773735983029837e-07
+          },
+          "triangles": 8,
+          "bands": 18,
+          "visibleIntervals": 17,
+          "classificationChecks": 256,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 6.256106743762757e-14
+        },
+        {
+          "source": "print-clay",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.2537662998677171,
+          "sumOfMomentRadiiTimesJacobian": 2.833360597834957e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2164,
+            "visibleArea": 0.25148046874999996,
+            "sheetArea": 1.904,
+            "mean": 5.114431741760063e-06,
+            "se": 1.048578530930986e-07
+          },
+          "triangles": 8,
+          "bands": 24,
+          "visibleIntervals": 19,
+          "classificationChecks": 861,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 3.2959746043559335e-16
+        },
+        {
+          "source": "print-ink",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.015694477602398553,
+          "sumOfMomentRadiiTimesJacobian": 3.2972314016057285e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 597,
+            "visibleArea": 0.016061865234375,
+            "sheetArea": 0.44079999999999997,
+            "mean": 2.702894056632241e-07,
+            "se": 1.0880712712168432e-08
+          },
+          "triangles": 2,
+          "bands": 5,
+          "visibleIntervals": 3,
+          "classificationChecks": 698,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 6.938893903907228e-18
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-seat-top",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 4.793840530707859,
+          "sumOfMomentRadiiTimesJacobian": 7.895089014780164e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3069,
+            "visibleArea": 4.71289306640625,
+            "sheetArea": 25.16,
+            "mean": 0.00038863407560251156,
+            "se": 7.92094635312235e-06
+          },
+          "triangles": 11,
+          "bands": 18,
+          "visibleIntervals": 20,
+          "classificationChecks": 2356,
+          "additionalPointChecks": 33,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-seat-top",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 38.7558777580262,
+          "sumOfMomentRadiiTimesJacobian": 1.4335637751978258e-45,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1548,
+            "visibleArea": 39.6826171875,
+            "sheetArea": 420,
+            "mean": 0.0063647229143058365,
+            "se": 0.00025442681714173636
+          },
+          "triangles": 14,
+          "bands": 36,
+          "visibleIntervals": 35,
+          "classificationChecks": 2219,
+          "additionalPointChecks": 42,
+          "maxMomentDifference": 2.528463549644755e-13
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-seat-bottom",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "finiteArea": 16.723154553367188,
+          "sumOfMomentRadiiTimesJacobian": 7.862363439809283e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4520,
+            "visibleArea": 16.69619140625,
+            "sheetArea": 60.52,
+            "mean": 0.0053205149142024665,
+            "se": 0.00031959515824715924
+          },
+          "triangles": 50,
+          "bands": 77,
+          "visibleIntervals": 68,
+          "classificationChecks": 1463,
+          "additionalPointChecks": 150,
+          "maxMomentDifference": 1.8693380177126073e-14
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-seat-bottom",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "finiteArea": 2.837534283998849,
+          "sumOfMomentRadiiTimesJacobian": 2.8558108192951234e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1853,
+            "visibleArea": 2.84554931640625,
+            "sheetArea": 25.16,
+            "mean": 5.267949465772482e-05,
+            "se": 1.5532951526746963e-06
+          },
+          "triangles": 12,
+          "bands": 22,
+          "visibleIntervals": 24,
+          "classificationChecks": 201,
+          "additionalPointChecks": 36,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-seat-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 3.0334151039137023,
+          "sumOfMomentRadiiTimesJacobian": 9.220886837389489e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2042,
+            "visibleArea": 3.1357861328125,
+            "sheetArea": 25.16,
+            "mean": 0.0003421898192097559,
+            "se": 8.08322000813195e-06
+          },
+          "triangles": 3,
+          "bands": 14,
+          "visibleIntervals": 20,
+          "classificationChecks": 2817,
+          "additionalPointChecks": 9,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-seat-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 63.98983637515869,
+          "sumOfMomentRadiiTimesJacobian": 9.983347310037211e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2529,
+            "visibleArea": 64.830322265625,
+            "sheetArea": 420,
+            "mean": 0.015217204188320824,
+            "se": 0.0005656624397284318
+          },
+          "triangles": 16,
+          "bands": 43,
+          "visibleIntervals": 56,
+          "classificationChecks": 4480,
+          "additionalPointChecks": 48,
+          "maxMomentDifference": 5.134781488891349e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-seat-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 2.2266120320598612,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1477,
+            "visibleArea": 2.26814697265625,
+            "sheetArea": 25.16,
+            "mean": 0.00012071565832424921,
+            "se": 3.193560733302706e-06
+          },
+          "triangles": 6,
+          "bands": 6,
+          "visibleIntervals": 6,
+          "classificationChecks": 9,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-seat-front",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 7.073217900384422,
+          "sumOfMomentRadiiTimesJacobian": 4.578144671680051e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1933,
+            "visibleArea": 7.14020751953125,
+            "sheetArea": 60.52,
+            "mean": 0.0037688055217641923,
+            "se": 0.0001553444363025584
+          },
+          "triangles": 18,
+          "bands": 33,
+          "visibleIntervals": 34,
+          "classificationChecks": 1427,
+          "additionalPointChecks": 54,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-seat-front",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 19.76130496126043,
+          "sumOfMomentRadiiTimesJacobian": 1.2552280116488736e-45,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 748,
+            "visibleArea": 19.1748046875,
+            "sheetArea": 420,
+            "mean": 0.003703347772889793,
+            "se": 0.00017729064124801303
+          },
+          "triangles": 4,
+          "bands": 12,
+          "visibleIntervals": 14,
+          "classificationChecks": 1037,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 1.4488410471358293e-14
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-seat-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 12.139171070628308,
+          "sumOfMomentRadiiTimesJacobian": 7.024199041572971e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3272,
+            "visibleArea": 12.08626953125,
+            "sheetArea": 60.52,
+            "mean": 0.0017437913644484074,
+            "se": 6.514299879350986e-05
+          },
+          "triangles": 25,
+          "bands": 33,
+          "visibleIntervals": 31,
+          "classificationChecks": 145,
+          "additionalPointChecks": 75,
+          "maxMomentDifference": 2.7755575615628914e-17
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-seat-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 8.26324461134949,
+          "sumOfMomentRadiiTimesJacobian": 1.092766972473425e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5346,
+            "visibleArea": 8.209555664062501,
+            "sheetArea": 25.16,
+            "mean": 0.002417099406933975,
+            "se": 3.181849321167722e-05
+          },
+          "triangles": 13,
+          "bands": 28,
+          "visibleIntervals": 36,
+          "classificationChecks": 2931,
+          "additionalPointChecks": 39,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-seat-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 12.66119107069579,
+          "sumOfMomentRadiiTimesJacobian": 7.062690040031459e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 493,
+            "visibleArea": 12.637939453125,
+            "sheetArea": 420,
+            "mean": 0.00011713940275540238,
+            "se": 5.593097498329129e-06
+          },
+          "triangles": 8,
+          "bands": 19,
+          "visibleIntervals": 20,
+          "classificationChecks": 1015,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 1.0519363158323358e-14
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-left-leg-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 6.275022693620256,
+          "sumOfMomentRadiiTimesJacobian": 4.94377564980147e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1702,
+            "visibleArea": 6.2869287109375005,
+            "sheetArea": 60.52,
+            "mean": 0.005804510679780967,
+            "se": 0.0003868600834855445
+          },
+          "triangles": 15,
+          "bands": 32,
+          "visibleIntervals": 26,
+          "classificationChecks": 639,
+          "additionalPointChecks": 45,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-left-leg-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 3.0834653910767664,
+          "sumOfMomentRadiiTimesJacobian": 7.93615033658516e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2021,
+            "visibleArea": 3.10353759765625,
+            "sheetArea": 25.16,
+            "mean": 0.00033219271346060926,
+            "se": 8.023848642201447e-06
+          },
+          "triangles": 9,
+          "bands": 27,
+          "visibleIntervals": 29,
+          "classificationChecks": 2525,
+          "additionalPointChecks": 27,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-left-leg-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 55.315330954626376,
+          "sumOfMomentRadiiTimesJacobian": 1.1130434707125711e-45,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2070,
+            "visibleArea": 53.06396484375,
+            "sheetArea": 420,
+            "mean": 0.011226912884483927,
+            "se": 0.00047785934001847775
+          },
+          "triangles": 16,
+          "bands": 38,
+          "visibleIntervals": 51,
+          "classificationChecks": 4399,
+          "additionalPointChecks": 48,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-left-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 13.07636373135686,
+          "sumOfMomentRadiiTimesJacobian": 1.3584820796191804e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3596,
+            "visibleArea": 13.283076171875,
+            "sheetArea": 60.52,
+            "mean": 0.0020124955405241,
+            "se": 0.00015197256050179109
+          },
+          "triangles": 41,
+          "bands": 54,
+          "visibleIntervals": 50,
+          "classificationChecks": 547,
+          "additionalPointChecks": 123,
+          "maxMomentDifference": 1.3877787807814457e-17
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-left-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 4.638512397759368,
+          "sumOfMomentRadiiTimesJacobian": 6.796999639441965e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2943,
+            "visibleArea": 4.51940185546875,
+            "sheetArea": 25.16,
+            "mean": 0.0002913977803223982,
+            "se": 5.483011750939946e-06
+          },
+          "triangles": 10,
+          "bands": 12,
+          "visibleIntervals": 12,
+          "classificationChecks": 39,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-left-leg-front",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 7.409423917051948,
+          "sumOfMomentRadiiTimesJacobian": 4.6071185059494e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2090,
+            "visibleArea": 7.7201416015625,
+            "sheetArea": 60.52,
+            "mean": 0.003119736742584,
+            "se": 0.00015497932167838184
+          },
+          "triangles": 26,
+          "bands": 46,
+          "visibleIntervals": 43,
+          "classificationChecks": 1451,
+          "additionalPointChecks": 78,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-left-leg-front",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 25.673262793951427,
+          "sumOfMomentRadiiTimesJacobian": 3.4273542361204253e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1006,
+            "visibleArea": 25.78857421875,
+            "sheetArea": 420,
+            "mean": 0.004783114734977309,
+            "se": 0.0002244911494196773
+          },
+          "triangles": 14,
+          "bands": 30,
+          "visibleIntervals": 35,
+          "classificationChecks": 922,
+          "additionalPointChecks": 42,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-left-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 12.30803225910895,
+          "sumOfMomentRadiiTimesJacobian": 1.6172002726647729e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3365,
+            "visibleArea": 12.429797363281251,
+            "sheetArea": 60.52,
+            "mean": 0.0017347969573678164,
+            "se": 0.00011104971474295567
+          },
+          "triangles": 31,
+          "bands": 41,
+          "visibleIntervals": 37,
+          "classificationChecks": 150,
+          "additionalPointChecks": 93,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-left-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 8.277224064200675,
+          "sumOfMomentRadiiTimesJacobian": 1.0991568560269935e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5433,
+            "visibleArea": 8.34315673828125,
+            "sheetArea": 25.16,
+            "mean": 0.002533835188197317,
+            "se": 3.4576306470581954e-05
+          },
+          "triangles": 13,
+          "bands": 28,
+          "visibleIntervals": 36,
+          "classificationChecks": 2931,
+          "additionalPointChecks": 39,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-left-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 15.768473256973,
+          "sumOfMomentRadiiTimesJacobian": 1.2414515337409443e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 606,
+            "visibleArea": 15.53466796875,
+            "sheetArea": 420,
+            "mean": 0.00015203749042743387,
+            "se": 6.94280079247776e-06
+          },
+          "triangles": 18,
+          "bands": 36,
+          "visibleIntervals": 38,
+          "classificationChecks": 1271,
+          "additionalPointChecks": 54,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-right-leg-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 10.13809351543599,
+          "sumOfMomentRadiiTimesJacobian": 7.366961831221135e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2780,
+            "visibleArea": 10.268896484375,
+            "sheetArea": 60.52,
+            "mean": 0.002687898260057013,
+            "se": 0.00020190926935952414
+          },
+          "triangles": 39,
+          "bands": 70,
+          "visibleIntervals": 61,
+          "classificationChecks": 1590,
+          "additionalPointChecks": 117,
+          "maxMomentDifference": 6.188105583504466e-14
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-right-leg-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "finiteArea": 5.431192680802944,
+          "sumOfMomentRadiiTimesJacobian": 9.609021444257355e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3453,
+            "visibleArea": 5.30258056640625,
+            "sheetArea": 25.16,
+            "mean": 0.0006560421564463558,
+            "se": 1.043815175309201e-05
+          },
+          "triangles": 13,
+          "bands": 32,
+          "visibleIntervals": 37,
+          "classificationChecks": 2527,
+          "additionalPointChecks": 39,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-right-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 10.281221024782912,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2806,
+            "visibleArea": 10.3649365234375,
+            "sheetArea": 60.52,
+            "mean": 0.0011498861334974064,
+            "se": 7.736944287190946e-05
+          },
+          "triangles": 29,
+          "bands": 29,
+          "visibleIntervals": 29,
+          "classificationChecks": 2,
+          "additionalPointChecks": 87,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-right-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 2.400232535656983,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1553,
+            "visibleArea": 2.38485595703125,
+            "sheetArea": 25.16,
+            "mean": 0.00013592228798559402,
+            "se": 3.4561587007608687e-06
+          },
+          "triangles": 6,
+          "bands": 6,
+          "visibleIntervals": 6,
+          "classificationChecks": 9,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-right-leg-front",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 7.409423917051948,
+          "sumOfMomentRadiiTimesJacobian": 4.6071185059494e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2021,
+            "visibleArea": 7.465266113281251,
+            "sheetArea": 60.52,
+            "mean": 0.004066495215275182,
+            "se": 0.00025032496137814773
+          },
+          "triangles": 26,
+          "bands": 46,
+          "visibleIntervals": 43,
+          "classificationChecks": 1451,
+          "additionalPointChecks": 78,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-right-leg-front",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 12.667001306968205,
+          "sumOfMomentRadiiTimesJacobian": 8.660742020940295e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 454,
+            "visibleArea": 11.63818359375,
+            "sheetArea": 420,
+            "mean": 0.0023605728427838007,
+            "se": 0.00013122817081414305
+          },
+          "triangles": 6,
+          "bands": 13,
+          "visibleIntervals": 13,
+          "classificationChecks": 792,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 5.545564008002657e-13
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-right-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 12.30803225910895,
+          "sumOfMomentRadiiTimesJacobian": 7.069607998364347e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3270,
+            "visibleArea": 12.078881835937501,
+            "sheetArea": 60.52,
+            "mean": 0.0008460970877657523,
+            "se": 3.426144165234363e-05
+          },
+          "triangles": 29,
+          "bands": 39,
+          "visibleIntervals": 35,
+          "classificationChecks": 150,
+          "additionalPointChecks": 87,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "north-wall",
+          "receiver": "bench-right-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 8.249732467133322,
+          "sumOfMomentRadiiTimesJacobian": 1.0851798184019911e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5418,
+            "visibleArea": 8.3201220703125,
+            "sheetArea": 25.16,
+            "mean": 0.0018181188797801544,
+            "se": 2.3327535038197316e-05
+          },
+          "triangles": 13,
+          "bands": 28,
+          "visibleIntervals": 36,
+          "classificationChecks": 2931,
+          "additionalPointChecks": 39,
+          "maxMomentDifference": 5.551115123125783e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-right-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 7.129380414590958,
+          "sumOfMomentRadiiTimesJacobian": 7.695251956777374e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 248,
+            "visibleArea": 6.357421875,
+            "sheetArea": 420,
+            "mean": 5.384025942844238e-05,
+            "se": 3.446178704139937e-06
+          },
+          "triangles": 10,
+          "bands": 20,
+          "visibleIntervals": 19,
+          "classificationChecks": 844,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 6.153133558228774e-13
+        },
+        {
+          "source": "floor",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.22413734444501793,
+          "sumOfMomentRadiiTimesJacobian": 1.3844446132027643e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 70,
+            "visibleArea": 0.25856933593750003,
+            "sheetArea": 60.52,
+            "mean": 5.917415423617262e-07,
+            "se": 1.0239893656645042e-07
+          },
+          "triangles": 12,
+          "bands": 16,
+          "visibleIntervals": 18,
+          "classificationChecks": 90,
+          "additionalPointChecks": 36,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 8.30181277970525,
+          "sumOfMomentRadiiTimesJacobian": 1.2029128391025e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5381,
+            "visibleArea": 8.26330322265625,
+            "sheetArea": 25.16,
+            "mean": 5.757334574967458e-06,
+            "se": 1.4356845195385063e-07
+          },
+          "triangles": 20,
+          "bands": 41,
+          "visibleIntervals": 44,
+          "classificationChecks": 2604,
+          "additionalPointChecks": 60,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "floor",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 0.10386961313477085,
+          "sumOfMomentRadiiTimesJacobian": 3.809774573431459e-51,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 27,
+            "visibleArea": 0.09973388671875001,
+            "sheetArea": 60.52,
+            "mean": 9.349353050193134e-08,
+            "se": 2.4364663202154037e-08
+          },
+          "triangles": 46,
+          "bands": 58,
+          "visibleIntervals": 46,
+          "classificationChecks": 97,
+          "additionalPointChecks": 138,
+          "maxMomentDifference": 1.3877787807814457e-17
+        },
+        {
+          "source": "floor",
+          "receiver": "print-clay",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.08017687807816384,
+          "sumOfMomentRadiiTimesJacobian": 1.5908563349906085e-49,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 17,
+            "visibleArea": 0.06279541015625001,
+            "sheetArea": 60.52,
+            "mean": 3.9819916123346e-08,
+            "se": 1.3449226575339868e-08
+          },
+          "triangles": 32,
+          "bands": 41,
+          "visibleIntervals": 40,
+          "classificationChecks": 117,
+          "additionalPointChecks": 96,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "floor",
+          "receiver": "print-clay",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 0.233086987314634,
+          "sumOfMomentRadiiTimesJacobian": 1.4520280565319494e-50,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 57,
+            "visibleArea": 0.21054931640625002,
+            "sheetArea": 60.52,
+            "mean": 5.372546496687317e-07,
+            "se": 9.284876553424112e-08
+          },
+          "triangles": 40,
+          "bands": 48,
+          "visibleIntervals": 40,
+          "classificationChecks": 67,
+          "additionalPointChecks": 120,
+          "maxMomentDifference": 1.3877787807814457e-17
+        },
+        {
+          "source": "floor",
+          "receiver": "print-ink",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.12574915033860334,
+          "sumOfMomentRadiiTimesJacobian": 2.126226664598761e-49,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 37,
+            "visibleArea": 0.13667236328125001,
+            "sheetArea": 60.52,
+            "mean": 1.9842855696154202e-07,
+            "se": 5.1760418316178575e-08
+          },
+          "triangles": 38,
+          "bands": 50,
+          "visibleIntervals": 47,
+          "classificationChecks": 177,
+          "additionalPointChecks": 114,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "floor",
+          "receiver": "print-ink",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 17.88805083747627,
+          "sumOfMomentRadiiTimesJacobian": 3.7093742933067766e-48,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4812,
+            "visibleArea": 17.774794921875,
+            "sheetArea": 60.52,
+            "mean": 0.0014437642876048123,
+            "se": 2.404113510382116e-05
+          },
+          "triangles": 92,
+          "bands": 106,
+          "visibleIntervals": 94,
+          "classificationChecks": 94,
+          "additionalPointChecks": 276,
+          "maxMomentDifference": 1.3877787807814457e-17
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "print-ink",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 29.77176077705527,
+          "sumOfMomentRadiiTimesJacobian": 3.4878331801739676e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1233,
+            "visibleArea": 31.607666015625,
+            "sheetArea": 420,
+            "mean": 0.004466911309513974,
+            "se": 0.0002027245310806006
+          },
+          "triangles": 12,
+          "bands": 34,
+          "visibleIntervals": 41,
+          "classificationChecks": 3903,
+          "additionalPointChecks": 36,
+          "maxMomentDifference": 2.5646151868841116e-14
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "print-ink",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 1.4300000000000002,
+          "sumOfMomentRadiiTimesJacobian": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 1.4300000000000002,
+            "sheetArea": 1.4300000000000002,
+            "mean": 0.00016364189979942018,
+            "se": 1.688804375007838e-07
+          },
+          "triangles": 46,
+          "bands": 46,
+          "visibleIntervals": 46,
+          "classificationChecks": 8,
+          "additionalPointChecks": 138,
+          "maxMomentDifference": 0.0
+        },
+        {
+          "source": "floor",
+          "receiver": "window-slat-0",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 7.844807055575621,
+          "sumOfMomentRadiiTimesJacobian": 4.845556146209672e-47,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2205,
+            "visibleArea": 8.14493408203125,
+            "sheetArea": 60.52,
+            "mean": 0.0002466125614781923,
+            "se": 1.0447808361419115e-05
+          },
+          "triangles": 16,
+          "bands": 20,
+          "visibleIntervals": 22,
+          "classificationChecks": 92,
+          "additionalPointChecks": 48,
+          "maxMomentDifference": 1.1102230246251565e-16
+        },
+        {
+          "source": "north-wall",
+          "receiver": "window-slat-0",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 8.259207897103774,
+          "sumOfMomentRadiiTimesJacobian": 1.0893917656619171e-46,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5358,
+            "visibleArea": 8.2279833984375,
+            "sheetArea": 25.16,
+            "mean": 0.002483110196012385,
+            "se": 6.04254034562564e-05
+          },
+          "triangles": 15,
+          "bands": 30,
+          "visibleIntervals": 38,
+          "classificationChecks": 2933,
+          "additionalPointChecks": 45,
+          "maxMomentDifference": 5.551115123125783e-17
+        }
+      ]
+    },
+    {
+      "name": "rotated",
+      "sceneHash": "fec1aa046213ac4685b6ca82d4752bb3b8c0ffbd62428f1b0d09dc6652deb41b",
+      "measurements": [
+        {
+          "source": "north-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 4.865295181383604,
+          "triangles": 22,
+          "bands": 34,
+          "visibleIntervals": 27,
+          "classificationChecks": 219,
+          "additionalPointChecks": 66,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3168,
+            "visibleArea": 4.864921875,
+            "sheetArea": 25.16,
+            "mean": 0.00010650128899167682,
+            "se": 2.5799872339954298e-06
+          }
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 29.493533324248755,
+          "triangles": 21,
+          "bands": 43,
+          "visibleIntervals": 55,
+          "classificationChecks": 3980,
+          "additionalPointChecks": 63,
+          "maxMomentDifference": 5.022371407648052e-14,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1119,
+            "visibleArea": 28.685302734375,
+            "sheetArea": 420,
+            "mean": 0.0032087415903574684,
+            "se": 0.00018600425228992263
+          }
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.2443016642935631,
+          "triangles": 10,
+          "bands": 15,
+          "visibleIntervals": 13,
+          "classificationChecks": 41,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 1.1102230246251565e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 15148,
+            "visibleArea": 0.244083984375,
+            "sheetArea": 0.264,
+            "mean": 7.882627724866311e-05,
+            "se": 2.2371434744767997e-07
+          }
+        },
+        {
+          "source": "bench-right-leg-front",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.05421442885771544,
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 2,
+          "classificationChecks": 2,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 13625,
+            "visibleArea": 0.05405426025390625,
+            "sheetArea": 0.065,
+            "mean": 6.1142534269035295e-06,
+            "se": 3.635660721654445e-08
+          }
+        },
+        {
+          "source": "print-paper",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.21607050183598542,
+          "triangles": 6,
+          "bands": 6,
+          "visibleIntervals": 6,
+          "classificationChecks": 6,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1000,
+            "visibleArea": 0.20576171875,
+            "sheetArea": 3.3712,
+            "mean": 6.430671576906382e-06,
+            "se": 1.9854649526962655e-07
+          }
+        },
+        {
+          "source": "floor",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 12.648484226227811,
+          "triangles": 66,
+          "bands": 88,
+          "visibleIntervals": 82,
+          "classificationChecks": 714,
+          "additionalPointChecks": 198,
+          "maxMomentDifference": 1.5515366769136563e-14,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3412,
+            "visibleArea": 12.603408203125001,
+            "sheetArea": 60.52,
+            "mean": 0.00011910286716752126,
+            "se": 2.6018020232676434e-06
+          }
+        },
+        {
+          "source": "north-wall",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 4.304293403698042,
+          "triangles": 12,
+          "bands": 19,
+          "visibleIntervals": 16,
+          "classificationChecks": 83,
+          "additionalPointChecks": 36,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2797,
+            "visibleArea": 4.29519775390625,
+            "sheetArea": 25.16,
+            "mean": 6.224394885237657e-05,
+            "se": 1.338488786175606e-06
+          }
+        },
+        {
+          "source": "window-rear",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 2.4831759006870575,
+          "triangles": 2,
+          "bands": 5,
+          "visibleIntervals": 5,
+          "classificationChecks": 189,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 2.516042929556761e-13,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16381,
+            "visibleArea": 2.483545166015626,
+            "sheetArea": 2.484000000000001,
+            "mean": 0.0003305042595997331,
+            "se": 9.531555520547109e-07
+          }
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 1.3712068642168556,
+          "triangles": 35,
+          "bands": 41,
+          "visibleIntervals": 36,
+          "classificationChecks": 55,
+          "additionalPointChecks": 105,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 15717,
+            "visibleArea": 1.3717840576171876,
+            "sheetArea": 1.4300000000000002,
+            "mean": 3.048423412544286e-05,
+            "se": 1.2105514971245136e-07
+          }
+        },
+        {
+          "source": "print-paper",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.4617506388938115,
+          "triangles": 8,
+          "bands": 17,
+          "visibleIntervals": 12,
+          "classificationChecks": 85,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 1.1102230246251565e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2197,
+            "visibleArea": 0.45205849609375,
+            "sheetArea": 3.3712,
+            "mean": 9.056539601259987e-06,
+            "se": 1.880523669029828e-07
+          }
+        },
+        {
+          "source": "print-clay",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.12201117473855873,
+          "triangles": 4,
+          "bands": 15,
+          "visibleIntervals": 11,
+          "classificationChecks": 823,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 1.6653345369377348e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1036,
+            "visibleArea": 0.12039453124999999,
+            "sheetArea": 1.904,
+            "mean": 2.9013557597408434e-06,
+            "se": 8.758533173999653e-08
+          }
+        },
+        {
+          "source": "floor",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.20420193957244587,
+          "triangles": 10,
+          "bands": 14,
+          "visibleIntervals": 12,
+          "classificationChecks": 54,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 1.6653345369377348e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 71,
+            "visibleArea": 0.26226318359375,
+            "sheetArea": 60.52,
+            "mean": 5.935706624938735e-07,
+            "se": 9.876164068875563e-08
+          }
+        },
+        {
+          "source": "north-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 7.730665096332893,
+          "triangles": 20,
+          "bands": 35,
+          "visibleIntervals": 32,
+          "classificationChecks": 1898,
+          "additionalPointChecks": 60,
+          "maxMomentDifference": 2.914335439641036e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 5044,
+            "visibleArea": 7.745791015625,
+            "sheetArea": 25.16,
+            "mean": 5.7413472097727905e-06,
+            "se": 1.484078961663628e-07
+          }
+        },
+        {
+          "source": "floor",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 0.09591208991843267,
+          "triangles": 27,
+          "bands": 37,
+          "visibleIntervals": 30,
+          "classificationChecks": 69,
+          "additionalPointChecks": 81,
+          "maxMomentDifference": 1.6653345369377348e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 26,
+            "visibleArea": 0.0960400390625,
+            "sheetArea": 60.52,
+            "mean": 9.221132263196635e-08,
+            "se": 2.4979869745038127e-08
+          }
+        }
+      ]
+    },
+    {
+      "name": "ceiling",
+      "sceneHash": "3007325df763147cb4edf6e4d9bc899ba246bb710bf97f8ff4f42e5c4a3d66ad",
+      "measurements": []
+    },
+    {
+      "name": "blind",
+      "sceneHash": "a392a128806a9142e69e46b7d9612ab82e47d6bfc56d1652af0949d4aaa5c4ec",
+      "measurements": [
+        {
+          "source": "north-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 4.049693580705872,
+          "triangles": 22,
+          "bands": 143,
+          "visibleIntervals": 215,
+          "classificationChecks": 7200,
+          "additionalPointChecks": 66,
+          "maxMomentDifference": 1.824929096727601e-14,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2593,
+            "visibleArea": 3.98192626953125,
+            "sheetArea": 25.16,
+            "mean": 9.397093840495656e-05,
+            "se": 2.470491077836052e-06
+          }
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 25.68851623260273,
+          "triangles": 21,
+          "bands": 172,
+          "visibleIntervals": 402,
+          "classificationChecks": 29672,
+          "additionalPointChecks": 63,
+          "maxMomentDifference": 8.874845303097345e-15,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1069,
+            "visibleArea": 27.403564453125,
+            "sheetArea": 420,
+            "mean": 0.0035533720722652814,
+            "se": 0.0002044223106289091
+          }
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.17251482924858333,
+          "triangles": 10,
+          "bands": 28,
+          "visibleIntervals": 26,
+          "classificationChecks": 438,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 10683,
+            "visibleArea": 0.17213818359375002,
+            "sheetArea": 0.264,
+            "mean": 5.581274455475325e-05,
+            "se": 3.446241188302122e-07
+          }
+        },
+        {
+          "source": "bench-left-leg-front",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.031741856317570434,
+          "triangles": 4,
+          "bands": 8,
+          "visibleIntervals": 7,
+          "classificationChecks": 73,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 8012,
+            "visibleArea": 0.031785888671875,
+            "sheetArea": 0.065,
+            "mean": 3.335502879657162e-06,
+            "se": 2.8307857908434e-08
+          }
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.06288752868054957,
+          "triangles": 1,
+          "bands": 1,
+          "visibleIntervals": 1,
+          "classificationChecks": 2,
+          "additionalPointChecks": 3,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3925,
+            "visibleArea": 0.06348419189453125,
+            "sheetArea": 0.265,
+            "mean": 2.7407226731770136e-06,
+            "se": 5.149827578356005e-08
+          }
+        },
+        {
+          "source": "bench-right-leg-front",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.05408732344733003,
+          "triangles": 2,
+          "bands": 5,
+          "visibleIntervals": 4,
+          "classificationChecks": 17,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 13735,
+            "visibleArea": 0.05449066162109375,
+            "sheetArea": 0.065,
+            "mean": 6.143805181247657e-06,
+            "se": 3.62111438551359e-08
+          }
+        },
+        {
+          "source": "print-paper",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.16544120121905342,
+          "triangles": 6,
+          "bands": 21,
+          "visibleIntervals": 24,
+          "classificationChecks": 317,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 842,
+            "visibleArea": 0.1732513671875,
+            "sheetArea": 3.3712,
+            "mean": 5.386300404181277e-06,
+            "se": 1.8181491092013666e-07
+          }
+        },
+        {
+          "source": "floor",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 7.683716105101459,
+          "triangles": 78,
+          "bands": 201,
+          "visibleIntervals": 243,
+          "classificationChecks": 6977,
+          "additionalPointChecks": 234,
+          "maxMomentDifference": 1.1102230246251565e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2093,
+            "visibleArea": 7.73122314453125,
+            "sheetArea": 60.52,
+            "mean": 8.034557293987427e-05,
+            "se": 2.280933929288446e-06
+          }
+        },
+        {
+          "source": "north-wall",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 2.6595949395632896,
+          "triangles": 12,
+          "bands": 165,
+          "visibleIntervals": 321,
+          "classificationChecks": 11629,
+          "additionalPointChecks": 36,
+          "maxMomentDifference": 1.1102230246251565e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1721,
+            "visibleArea": 2.64284423828125,
+            "sheetArea": 25.16,
+            "mean": 3.664747708068826e-05,
+            "se": 1.0362979110280098e-06
+          }
+        },
+        {
+          "source": "east-wall",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 1.0355620610090488,
+          "triangles": 28,
+          "bands": 56,
+          "visibleIntervals": 28,
+          "classificationChecks": 196,
+          "additionalPointChecks": 84,
+          "maxMomentDifference": 2.7755575615628914e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 514,
+            "visibleArea": 1.033082275390625,
+            "sheetArea": 32.93,
+            "mean": 2.143472897499442e-05,
+            "se": 9.399515628641675e-07
+          }
+        },
+        {
+          "source": "window-rear",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 2.366565341834251,
+          "triangles": 2,
+          "bands": 91,
+          "visibleIntervals": 120,
+          "classificationChecks": 12768,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 4.321543123353422e-14,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 15601,
+            "visibleArea": 2.365288330078126,
+            "sheetArea": 2.484000000000001,
+            "mean": 0.00030867172562774756,
+            "se": 1.0493526444062641e-06
+          }
+        },
+        {
+          "source": "window-front",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 8.078197248562486,
+          "triangles": 2,
+          "bands": 61,
+          "visibleIntervals": 80,
+          "classificationChecks": 15936,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 1.0344503031944896e-13,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16337,
+            "visibleArea": 8.076763916015626,
+            "sheetArea": 8.100000000000001,
+            "mean": 0.00348600538067388,
+            "se": 2.7346064343030445e-05
+          }
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.6806018283587654,
+          "triangles": 29,
+          "bands": 80,
+          "visibleIntervals": 63,
+          "classificationChecks": 1017,
+          "additionalPointChecks": 87,
+          "maxMomentDifference": 1.1102230246251565e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 7923,
+            "visibleArea": 0.6915216064453126,
+            "sheetArea": 1.4300000000000002,
+            "mean": 1.5886904597545386e-05,
+            "se": 1.496334430359526e-07
+          }
+        },
+        {
+          "source": "bench-seat-left",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.07459400886694091,
+          "triangles": 6,
+          "bands": 12,
+          "visibleIntervals": 6,
+          "classificationChecks": 15,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 15633,
+            "visibleArea": 0.0744246826171875,
+            "sheetArea": 0.078,
+            "mean": 1.2035227044696687e-05,
+            "se": 2.117841601960096e-08
+          }
+        },
+        {
+          "source": "bench-left-leg-left",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.061320652282691616,
+          "triangles": 5,
+          "bands": 9,
+          "visibleIntervals": 7,
+          "classificationChecks": 309,
+          "additionalPointChecks": 15,
+          "maxMomentDifference": 1.3877787807814457e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 3878,
+            "visibleArea": 0.0627239990234375,
+            "sheetArea": 0.265,
+            "mean": 8.254647707962303e-06,
+            "se": 1.1595590355439327e-07
+          }
+        },
+        {
+          "source": "print-paper",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.29063707862104216,
+          "triangles": 8,
+          "bands": 45,
+          "visibleIntervals": 56,
+          "classificationChecks": 1160,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1376,
+            "visibleArea": 0.283128125,
+            "sheetArea": 3.3712,
+            "mean": 5.129267340018326e-06,
+            "se": 1.424710364346094e-07
+          }
+        },
+        {
+          "source": "print-clay",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.2817173838136379,
+          "triangles": 8,
+          "bands": 27,
+          "visibleIntervals": 30,
+          "classificationChecks": 468,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2378,
+            "visibleArea": 0.27634960937499997,
+            "sheetArea": 1.904,
+            "mean": 5.595089355301014e-06,
+            "se": 1.090860145739337e-07
+          }
+        },
+        {
+          "source": "print-ink",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.06064515020610986,
+          "triangles": 2,
+          "bands": 11,
+          "visibleIntervals": 11,
+          "classificationChecks": 190,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 1.3877787807814457e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 2319,
+            "visibleArea": 0.062391064453125,
+            "sheetArea": 0.44079999999999997,
+            "mean": 9.995760343747473e-07,
+            "se": 1.9352055381601923e-08
+          }
+        },
+        {
+          "source": "floor",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.15096480425061487,
+          "triangles": 12,
+          "bands": 48,
+          "visibleIntervals": 110,
+          "classificationChecks": 830,
+          "additionalPointChecks": 36,
+          "maxMomentDifference": 5.551115123125783e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 39,
+            "visibleArea": 0.14406005859375,
+            "sheetArea": 60.52,
+            "mean": 3.6028742736394347e-07,
+            "se": 7.829026821677034e-08
+          }
+        },
+        {
+          "source": "north-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 6.303548150865754,
+          "triangles": 20,
+          "bands": 179,
+          "visibleIntervals": 314,
+          "classificationChecks": 16709,
+          "additionalPointChecks": 60,
+          "maxMomentDifference": 1.6653345369377348e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 4119,
+            "visibleArea": 6.32531982421875,
+            "sheetArea": 25.16,
+            "mean": 4.473319906449e-06,
+            "se": 1.3196823158347576e-07
+          }
+        },
+        {
+          "source": "floor",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 0.06788726355368281,
+          "triangles": 46,
+          "bands": 134,
+          "visibleIntervals": 150,
+          "classificationChecks": 1169,
+          "additionalPointChecks": 138,
+          "maxMomentDifference": 1.1102230246251565e-16,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 29,
+            "visibleArea": 0.10712158203125001,
+            "sheetArea": 60.52,
+            "mean": 9.044709246467631e-08,
+            "se": 2.2364986804905235e-08
+          }
+        }
+      ]
+    },
+    {
+      "name": "crowded",
+      "sceneHash": "54faf50930317ae89e4078ffd5c88b5ffaf2933cee8b1d46a2dd0a906c7799b0",
+      "measurements": [
+        {
+          "source": "north-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.6664748752353546,
+          "triangles": 17,
+          "bands": 127,
+          "visibleIntervals": 502,
+          "classificationChecks": 43696,
+          "additionalPointChecks": 51,
+          "maxMomentDifference": 1.0474954237338352e-13,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 412,
+            "visibleArea": 0.632685546875,
+            "sheetArea": 25.16,
+            "mean": 3.252484483013383e-05,
+            "se": 1.6751674800747763e-06
+          }
+        },
+        {
+          "source": "east-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 0,
+          "classificationChecks": 14,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 32.93,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 1.6736836570059737,
+          "triangles": 12,
+          "bands": 30,
+          "visibleIntervals": 24,
+          "classificationChecks": 33781,
+          "additionalPointChecks": 36,
+          "maxMomentDifference": 1.5612511283791264e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 54,
+            "visibleArea": 1.38427734375,
+            "sheetArea": 420,
+            "mean": 8.93391452301559e-05,
+            "se": 1.7839783120358562e-05
+          }
+        },
+        {
+          "source": "bench-seat-front",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 0,
+          "classificationChecks": 390,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 0.264,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "print-paper",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 10,
+          "bands": 10,
+          "visibleIntervals": 0,
+          "classificationChecks": 1970,
+          "additionalPointChecks": 30,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 3.3712,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "print-clay",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 6,
+          "bands": 6,
+          "visibleIntervals": 0,
+          "classificationChecks": 1092,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 1.904,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "print-ink",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 3,
+          "bands": 3,
+          "visibleIntervals": 0,
+          "classificationChecks": 612,
+          "additionalPointChecks": 9,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 0.44079999999999997,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "floor",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 18,
+          "bands": 18,
+          "visibleIntervals": 0,
+          "classificationChecks": 7875,
+          "additionalPointChecks": 54,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 60.52,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "north-wall",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 6,
+          "bands": 6,
+          "visibleIntervals": 0,
+          "classificationChecks": 12385,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 25.16,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "window-rear",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 2.366565341834251,
+          "triangles": 6,
+          "bands": 95,
+          "visibleIntervals": 124,
+          "classificationChecks": 12871,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 5.806466418789569e-14,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 15636,
+            "visibleArea": 2.370594726562501,
+            "sheetArea": 2.484000000000001,
+            "mean": 0.0003089692481978912,
+            "se": 1.0363612392160004e-06
+          }
+        },
+        {
+          "source": "window-front",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 8.078197248562486,
+          "triangles": 2,
+          "bands": 61,
+          "visibleIntervals": 80,
+          "classificationChecks": 15936,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 1.0344503031944896e-13,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 16345,
+            "visibleArea": 8.080718994140627,
+            "sheetArea": 8.100000000000001,
+            "mean": 0.003445289891749187,
+            "se": 2.7032982017414666e-05
+          }
+        },
+        {
+          "source": "bench-seat-top",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 8,
+          "bands": 8,
+          "visibleIntervals": 0,
+          "classificationChecks": 2353,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 1.4300000000000002,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "print-paper",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 6,
+          "bands": 6,
+          "visibleIntervals": 0,
+          "classificationChecks": 3423,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 3.3712,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "print-clay",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 6,
+          "bands": 6,
+          "visibleIntervals": 0,
+          "classificationChecks": 5154,
+          "additionalPointChecks": 18,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 1.904,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "print-ink",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "finiteArea": 0.0,
+          "triangles": 3,
+          "bands": 3,
+          "visibleIntervals": 0,
+          "classificationChecks": 4924,
+          "additionalPointChecks": 9,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 0.44079999999999997,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "floor",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.0016895995424068366,
+          "triangles": 4,
+          "bands": 10,
+          "visibleIntervals": 10,
+          "classificationChecks": 1716,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 3.469446951953614e-18,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 60.52,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "north-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.6664748752353546,
+          "triangles": 7,
+          "bands": 117,
+          "visibleIntervals": 491,
+          "classificationChecks": 41754,
+          "additionalPointChecks": 21,
+          "maxMomentDifference": 6.752237657892124e-14,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 413,
+            "visibleArea": 0.63422119140625,
+            "sheetArea": 25.16,
+            "mean": 5.833520460236442e-07,
+            "se": 3.153500988997458e-08
+          }
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "finiteArea": 0.0,
+          "triangles": 2,
+          "bands": 2,
+          "visibleIntervals": 0,
+          "classificationChecks": 14,
+          "additionalPointChecks": 6,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 32.93,
+            "mean": 0,
+            "se": 0
+          }
+        },
+        {
+          "source": "floor",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 0.0006735252970416544,
+          "triangles": 8,
+          "bands": 29,
+          "visibleIntervals": 22,
+          "classificationChecks": 3178,
+          "additionalPointChecks": 24,
+          "maxMomentDifference": 1.3877787807814457e-17,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 1,
+            "visibleArea": 0.00369384765625,
+            "sheetArea": 60.52,
+            "mean": 6.347965585146332e-09,
+            "se": 6.347965585146332e-09
+          }
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "finiteArea": 0.0,
+          "triangles": 4,
+          "bands": 4,
+          "visibleIntervals": 0,
+          "classificationChecks": 28,
+          "additionalPointChecks": 12,
+          "maxMomentDifference": 0.0,
+          "independentFullSheet": {
+            "samples": 16384,
+            "hits": 0,
+            "visibleArea": 0,
+            "sheetArea": 32.93,
+            "mean": 0,
+            "se": 0
+          }
+        }
+      ]
+    }
+  ]
+}

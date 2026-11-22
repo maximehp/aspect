@@ -12,14 +12,27 @@
 <main>
   <section class="stage">
     <div class="stage-head"><h1>Room study</h1><output id="dimensions" aria-label="Frame resolution"></output></div>
-    <div class="frame"><canvas id="room" tabindex="0" aria-label="Walkable studio. Drag to look and use W A S D to move."></canvas></div>
+    <div class="room-view">
+      <div class="frame">
+        <div id="room" role="region" tabindex="0" aria-label="Walkable studio. Drag to look and use W A S D to move."></div>
+        <dl class="room-stats" aria-label="Room performance">
+          <dt>FPS avg</dt><dd id="fps-avg">—</dd>
+          <dt>1% low</dt><dd id="fps-low">—</dd>
+          <dt>Scene</dt><dd id="update-time">—</dd>
+          <dt>Build</dt><dd id="frame-time">—</dd>
+        </dl>
+      </div>
+      <p id="field-status" role="status">Preparing the scene illumination.</p>
+    </div>
     <p id="problem" role="alert" hidden></p>
     <div class="navigation"><span>Drag to look · WASD to walk</span><button id="reset-camera" type="button">Reset view</button></div>
     <div class="touch-controls" aria-label="Walk"><button data-move="KeyA" aria-label="Step left">←</button><button data-move="KeyW" aria-label="Step forward">↑</button><button data-move="KeyS" aria-label="Step back">↓</button><button data-move="KeyD" aria-label="Step right">→</button></div>
   </section>
   <aside>
     <h2>Room controls</h2>
-    <label for="lamp">Lamp intensity <output id="lamp-value" for="lamp">100%</output></label>
+    <label for="illumination">Light source</label>
+    <select id="illumination"><option value="lamp">Point lamp</option><option value="ceiling">Spatial RGB ceiling</option></select>
+    <label for="lamp">Source intensity <output id="lamp-value" for="lamp">100%</output></label>
     <input type="range" id="lamp" min="0" max="160" value="100">
     <label for="slats">Window geometry</label>
     <select id="slats"><option value="1">Single slat</option><option value="9">Full blind</option></select>
@@ -40,15 +53,11 @@
     <label for="floor">Floor material</label>
     <select id="floor"><option value="limestone">Limestone</option><option value="red">Red tile</option><option value="blue">Cobalt tile</option></select>
     <h2>Rendering</h2>
+    <label class="check"><input type="checkbox" id="cap-fps" checked> Cap FPS to display refresh</label>
     <a href="./motion.html">Continuous motion benchmark at 4K</a>
-    <label for="lighting">Lighting</label>
-    <select id="lighting"><option value="total">Direct + reflected</option><option value="direct">Direct only</option><option value="indirect">Reflected only</option></select>
+    <a id="reference-image" href="./benchmarks/studio-response.png">Compare the research field and path reference</a>
     <label for="resolution">Output</label>
-    <select id="resolution"><option value="native">Fit viewport</option><option value="1080">1920 × 1080</option><option value="2160">3840 × 2160</option></select>
-    <dl><div><dt>Scene revisions shown</dt><dd id="builds">—</dd></div><div><dt>Equilibrium iterations</dt><dd id="samples">—</dd></div><div><dt>Scene update</dt><dd id="update-time">—</dd></div><div><dt>Finished frame</dt><dd id="frame-time">—</dd></div><div><dt>Last edit to frame</dt><dd id="edit-time">—</dd></div></dl>
-    <details><summary>Last scene update profile</summary><small id="phases">—</small><small>Camera visibility can run concurrently with lighting.</small></details>
-    <label class="check"><input type="checkbox" id="measure"> Time GPU completion</label>
-    <small>GPU timing includes synchronous readback. Edit time starts at the input event and excludes display refresh.</small>
+    <select id="resolution"><option value="90">160 × 90</option><option value="native">Fit viewport</option><option value="1080">1920 × 1080</option><option value="2160">3840 × 2160</option></select>
   </aside>
 </main>
 <script type="module" src="./src/app.js"></script>

@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-20",
+  "url": "http://localhost:8736/",
+  "browser": "firefox",
+  "version": "160.0.1",
+  "headless": false,
+  "profile": "temporary, default graphics settings",
+  "method": "WebDriver BiDi recorded network requests and counted canvas contexts before page scripts ran. The positive control loaded the same WebAssembly module on the first published frame.",
+  "events": [
+    {
+      "action": "cold/reload 0",
+      "requestedSize": "160 \u00d7 90",
+      "published": false,
+      "attachedCanvases": 0,
+      "canvasContextRequestsSinceNavigation": 0,
+      "cumulativeWasmRequests": 0,
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      }
+    },
+    {
+      "action": "cold/reload 1",
+      "requestedSize": "160 \u00d7 90",
+      "published": false,
+      "attachedCanvases": 0,
+      "canvasContextRequestsSinceNavigation": 0,
+      "cumulativeWasmRequests": 0,
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      }
+    },
+    {
+      "action": "cold/reload 2",
+      "requestedSize": "160 \u00d7 90",
+      "published": false,
+      "attachedCanvases": 0,
+      "canvasContextRequestsSinceNavigation": 0,
+      "cumulativeWasmRequests": 0,
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      }
+    },
+    {
+      "action": "unresolved 4K",
+      "requestedSize": "3840 \u00d7 2160",
+      "published": false,
+      "attachedCanvases": 0,
+      "canvasContextRequestsSinceNavigation": 0,
+      "cumulativeWasmRequests": 0,
+      "work": {
+        "sceneCompilations": 0,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      }
+    },
+    {
+      "action": "published scene",
+      "requestedSize": "160 \u00d7 90",
+      "published": true,
+      "attachedCanvases": 1,
+      "canvasContextRequestsSinceNavigation": 1,
+      "cumulativeWasmRequests": 1,
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 1
+      }
+    },
+    {
+      "action": "withdraw frame",
+      "requestedSize": "160 \u00d7 90",
+      "published": false,
+      "attachedCanvases": 0,
+      "canvasContextRequestsSinceNavigation": 1,
+      "cumulativeWasmRequests": 1,
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      }
+    },
+    {
+      "action": "publish again",
+      "requestedSize": "160 \u00d7 90",
+      "published": true,
+      "attachedCanvases": 1,
+      "canvasContextRequestsSinceNavigation": 2,
+      "cumulativeWasmRequests": 1,
+      "work": {
+        "sceneCompilations": 1,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 1
+      }
+    }
+  ],
+  "finiteEmitter160x90": {
+    "published": true,
+    "nonblack": 12711,
+    "covered": 13135
+  },
+  "firefoxPageErrors": [],
+  "chromiumRegression": {
+    "command": "node scripts/check-physical-display.mjs",
+    "contextRequestsAfterColdLoadWalkAndResize": [
+      0,
+      0,
+      0
+    ],
+    "finiteEmitter4k": {
+      "size": [
+        3840,
+        2160
+      ],
+      "work": {
+        "sceneCompilations": 0,
+        "transferIntegrations": 0,
+        "equilibriumSolves": 0
+      },
+      "published": true,
+      "nonblack": 7355830,
+      "hash": -229153493,
+      "covered": 7566668
+    },
+    "pageErrors": []
+  }
+}

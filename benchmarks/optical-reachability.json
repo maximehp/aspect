@@ -1,0 +1,401 @@
+{
+  "scope": "Regular oriented open patches. Contacts and values on unresolved illuminated regions require separate proofs.",
+  "studies": [
+    {
+      "name": "studio",
+      "sceneHash": "7c87d8b0a392ee75ef17fcd333908e056240d559884e5cf76f353cecea1f95db",
+      "compileMs": 290.81404200000003,
+      "patches": 661,
+      "positiveRGB": 529,
+      "darkRGB": 132,
+      "positiveClasses": [
+        1,
+        1,
+        1
+      ],
+      "chordTests": 2532,
+      "openProducts": 583,
+      "supportBytes": 149642,
+      "unresolvedSides": 39,
+      "published": false
+    },
+    {
+      "name": "rotated",
+      "sceneHash": "fec1aa046213ac4685b6ca82d4752bb3b8c0ffbd62428f1b0d09dc6652deb41b",
+      "compileMs": 263.572042,
+      "patches": 661,
+      "positiveRGB": 529,
+      "darkRGB": 132,
+      "positiveClasses": [
+        1,
+        1,
+        1
+      ],
+      "chordTests": 2480,
+      "openProducts": 583,
+      "supportBytes": 149642,
+      "unresolvedSides": 39,
+      "published": false
+    },
+    {
+      "name": "ceiling",
+      "sceneHash": "3007325df763147cb4edf6e4d9bc899ba246bb710bf97f8ff4f42e5c4a3d66ad",
+      "compileMs": 261.148917,
+      "patches": 661,
+      "positiveRGB": 529,
+      "darkRGB": 132,
+      "positiveClasses": [
+        1,
+        1,
+        1
+      ],
+      "chordTests": 2532,
+      "openProducts": 583,
+      "supportBytes": 150027,
+      "unresolvedSides": 39,
+      "published": false
+    },
+    {
+      "name": "blind",
+      "sceneHash": "a392a128806a9142e69e46b7d9612ab82e47d6bfc56d1652af0949d4aaa5c4ec",
+      "compileMs": 986.673916,
+      "patches": 669,
+      "positiveRGB": 528,
+      "darkRGB": 132,
+      "positiveClasses": [
+        1,
+        1,
+        1
+      ],
+      "chordTests": 2594,
+      "openProducts": 582,
+      "supportBytes": 166007,
+      "unresolvedSides": 47,
+      "published": false
+    },
+    {
+      "name": "crowded",
+      "sceneHash": "54faf50930317ae89e4078ffd5c88b5ffaf2933cee8b1d46a2dd0a906c7799b0",
+      "compileMs": 2158.9660409999997,
+      "patches": 662,
+      "positiveRGB": 521,
+      "darkRGB": 132,
+      "positiveClasses": [
+        1,
+        1,
+        1
+      ],
+      "chordTests": 6496,
+      "openProducts": 575,
+      "supportBytes": 181058,
+      "unresolvedSides": 56,
+      "published": false
+    }
+  ],
+  "permutation": {
+    "patches": 661,
+    "positiveRGB": 529,
+    "darkRGB": 132,
+    "positiveClasses": [
+      1,
+      1,
+      1
+    ],
+    "chordTests": 1112,
+    "openProducts": 583,
+    "supportBytes": 168826,
+    "unresolvedSides": 39,
+    "published": false
+  },
+  "stack": {
+    "front": [
+      0.125,
+      0.125,
+      0.125
+    ],
+    "inside": [
+      0,
+      0,
+      0
+    ]
+  },
+  "balancedChamber": {
+    "radiance": [
+      0.125,
+      0.5,
+      0.75
+    ],
+    "density": [
+      0.009947183943243459,
+      0.039788735772973836,
+      0.05968310365946075
+    ]
+  },
+  "gates": [
+    {
+      "width": 0.015625,
+      "redReturned": true,
+      "greenBlueDark": true,
+      "openProducts": 0
+    },
+    {
+      "width": 0.00390625,
+      "redReturned": true,
+      "greenBlueDark": true,
+      "openProducts": 0
+    },
+    {
+      "width": 0.0009765625,
+      "redReturned": true,
+      "greenBlueDark": true,
+      "openProducts": 0
+    },
+    {
+      "width": 9.313225746154785e-10,
+      "redReturned": true,
+      "greenBlueDark": true,
+      "openProducts": 0
+    },
+    {
+      "width": 0,
+      "upper": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "delayed": [
+    {
+      "halfWidth": 0.015625,
+      "firstPositiveOrder": 32,
+      "query": {
+        "positiveReturn": 1,
+        "dark": 6,
+        "connected": [
+          20,
+          20,
+          20
+        ],
+        "zeroReturn": 6
+      },
+      "projectedPieces": 6
+    },
+    {
+      "halfWidth": 0.00390625,
+      "firstPositiveOrder": 122,
+      "query": {
+        "positiveReturn": 1,
+        "dark": 6,
+        "connected": [
+          20,
+          20,
+          20
+        ],
+        "zeroReturn": 6
+      },
+      "projectedPieces": 6
+    },
+    {
+      "halfWidth": 0.0009765625,
+      "firstPositiveOrder": 482,
+      "query": {
+        "positiveReturn": 1,
+        "dark": 6,
+        "connected": [
+          20,
+          20,
+          20
+        ],
+        "zeroReturn": 6
+      },
+      "projectedPieces": 6
+    }
+  ],
+  "windows": [
+    {
+      "motion": 0,
+      "threeQueries": [
+        {
+          "positiveReturn": 1,
+          "dark": 6,
+          "connected": [
+            18,
+            18,
+            18
+          ],
+          "zeroReturn": 6
+        },
+        {
+          "positiveReturn": 0,
+          "dark": 7,
+          "connected": [
+            -1,
+            -1,
+            -1
+          ],
+          "zeroReturn": 7
+        },
+        {
+          "positiveReturn": 0,
+          "dark": 7,
+          "connected": [
+            20,
+            20,
+            20
+          ],
+          "zeroReturn": 7
+        }
+      ],
+      "cut": -0.875,
+      "boundary": [
+        {
+          "positiveReturn": 1,
+          "dark": 6,
+          "connected": [
+            18,
+            18,
+            18
+          ],
+          "zeroReturn": 6
+        },
+        {
+          "positiveReturn": 0,
+          "dark": 7,
+          "connected": [
+            -1,
+            -1,
+            -1
+          ],
+          "zeroReturn": 7
+        },
+        {
+          "positiveReturn": 0,
+          "dark": 7,
+          "connected": [
+            -1,
+            -1,
+            -1
+          ],
+          "zeroReturn": 7
+        }
+      ],
+      "connects": {
+        "positive": 0,
+        "zero": 7
+      },
+      "darkReturns": {
+        "positive": 7,
+        "zero": 0
+      },
+      "projectedPieces": 4
+    },
+    {
+      "motion": 0.0625,
+      "threeQueries": [
+        {
+          "positiveReturn": 1,
+          "dark": 6,
+          "connected": [
+            18,
+            18,
+            18
+          ],
+          "zeroReturn": 6
+        },
+        {
+          "positiveReturn": 0,
+          "dark": 7,
+          "connected": [
+            -1,
+            -1,
+            -1
+          ],
+          "zeroReturn": 7
+        },
+        {
+          "positiveReturn": 0,
+          "dark": 7,
+          "connected": [
+            20,
+            20,
+            20
+          ],
+          "zeroReturn": 7
+        }
+      ],
+      "cut": -0.78125,
+      "boundary": [
+        {
+          "positiveReturn": 1,
+          "dark": 6,
+          "connected": [
+            18,
+            18,
+            18
+          ],
+          "zeroReturn": 6
+        },
+        {
+          "positiveReturn": 0,
+          "dark": 7,
+          "connected": [
+            -1,
+            -1,
+            -1
+          ],
+          "zeroReturn": 7
+        },
+        {
+          "positiveReturn": 0,
+          "dark": 7,
+          "connected": [
+            -1,
+            -1,
+            -1
+          ],
+          "zeroReturn": 7
+        }
+      ],
+      "connects": {
+        "positive": 0,
+        "zero": 7
+      },
+      "darkReturns": {
+        "positive": 7,
+        "zero": 0
+      },
+      "projectedPieces": 4
+    }
+  ],
+  "bench": [
+    {
+      "gap": 0,
+      "positiveRGB": [
+        0,
+        7,
+        0
+      ],
+      "darkRGB": [
+        7,
+        0,
+        7
+      ],
+      "contact": "exceptional"
+    },
+    {
+      "gap": 1e-8,
+      "positiveRGB": [
+        7,
+        7,
+        0
+      ],
+      "darkRGB": [
+        0,
+        0,
+        7
+      ],
+      "contact": "exceptional"
+    }
+  ]
+}

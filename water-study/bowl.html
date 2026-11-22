@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f4ef">
+<title>Sloshing bowl · Aspect</title>
+<link rel="stylesheet" href="./study.css"><link rel="stylesheet" href="./flume.css">
+<script defer src="./vendor/three.min.js"></script><script type="module" src="./bowl.js"></script>
+</head><body>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">≈</span>Aspect</div><span class="slash">/</span><span class="context">Material studies</span><a class="ref" href="./flume.html">Water table ↗</a></header>
+<main><div class="title-row"><div><h1>Sloshing bowl</h1><p>Swipe the water off-center. Follow the blue dye as the shoreline climbs the bowl and the bowl slides back.</p></div></div>
+<div class="workbench">
+<section class="view" aria-label="Sliding ceramic bowl"><div id="scene" tabindex="0" aria-label="Swipe across the water to push it. Right-drag to orbit and scroll to zoom."></div>
+<div class="view-tools"><button id="home" title="Restore view" aria-label="Restore view">⌂</button></div>
+<div id="notice" role="status"></div>
+<div class="readings"><div><span>Water</span><b id="volume">—</b></div><div><span>Wet span</span><b id="diameter">—</b></div><div><span>Bowl travel</span><b id="travel">—</b></div><div><span>Water force</span><b id="force">—</b></div></div>
+</section><aside>
+<section><h2>Move the water</h2>
+<button class="action" id="push"><span class="paddle-icon" aria-hidden="true"></span><span><b>Slosh sideways</b><small>Push the water and watch the bowl recoil</small></span><kbd>P</kbd></button>
+<button class="action" id="spin"><span class="icon whirl" aria-hidden="true">↻</span><span><b>Stir clockwise</b><small>Put the water into rotation</small></span><kbd>S</kbd></button>
+<button class="action" id="reverse"><span class="icon whirl" aria-hidden="true">↺</span><span><b>Stir the other way</b><small>Apply the opposite torque</small></span></button>
+<button class="action" id="spread"><span class="icon whirl" aria-hidden="true">↔</span><span><b>Push outward</b><small>Spread the water up the sides</small></span><kbd>E</kbd></button>
+<button class="action" id="stretch"><span class="icon whirl" aria-hidden="true">⤢</span><span><b>Stretch the water</b><small>Draw it out along one axis</small></span><kbd>X</kbd></button>
+</section><div class="footer-tools"><button id="play">Pause</button><button id="restart">Reset water</button></div></aside>
+</div><div class="foot"><span>Blue dye travels with the water. The rings are fixed to the bowl.</span><span>Right-drag to orbit <em>·</em> Scroll to zoom <em>·</em> Space to pause</span></div></main>
+</body></html>

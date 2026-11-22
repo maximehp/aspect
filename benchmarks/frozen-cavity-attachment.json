@@ -1,0 +1,746 @@
+{
+  "freeze": {
+    "sha256": "db4b56bd7155e1d3f7fac6986bce523a39b903ac1eae8731b2918696ea3ce488",
+    "bytes": 302586494,
+    "seconds": 1.7812896249815822,
+    "peak_rss_bytes": 705052672,
+    "p_nodes": 2107,
+    "w_nodes": 15810,
+    "reads": [
+      "authored one-slat room",
+      "paper and wall only"
+    ],
+    "contents": "red midpoint model, weighted A, explicit G, lamp and three baseline traces",
+    "precision": "binary64; nodes and lamp quadrature fixed before attachment"
+  },
+  "frozen_join": {
+    "checksum": "db4b56bd7155e1d3f7fac6986bce523a39b903ac1eae8731b2918696ea3ce488",
+    "fields_read": [
+      "p,w,pa,wa,A,G,p0,w0,front,rp,rw,h"
+    ],
+    "front_lit_witness": 0.2997117254789947,
+    "load_s": 0.1331643331795931,
+    "interface_build_s": 0.1109047089703381,
+    "camera_and_point_rows_s": 0.011433749925345182,
+    "changed_drive_apply_s": 0.022705249954015017,
+    "interface_matrix_bytes": 165888,
+    "recovery_bytes": 20640384,
+    "peak_rss_bytes": 453476352,
+    "isolated_solve_count_after_load": 0,
+    "rho_cases": {
+      "0.0": {
+        "values": [
+          0.24595196553549534,
+          0.0165105751191607,
+          0.0008787781019984688,
+          0.00044173371603475583,
+          0.0,
+          0.0,
+          0.0025182803319261475,
+          0.0002693960001421523,
+          0.0
+        ],
+        "join_s": 0.0005231667309999466,
+        "observe_s": 0.00019070785492658615,
+        "interface_dimension": 0,
+        "interior_solves": 0,
+        "original_weighted_residual": 0.0,
+        "collector_oneway": [
+          0.0,
+          0.0
+        ],
+        "collector_after_return": [
+          0.0,
+          0.0
+        ],
+        "delta_from_black": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.03118956421823068,
+        "lit_wall_change": 0.0,
+        "reciprocal_lit_wall_change": 0.0
+      },
+      "0.35": {
+        "values": [
+          0.2459520805718927,
+          0.017140562256408767,
+          0.0008795425384370466,
+          0.0035579471586149147,
+          0.016075350155122726,
+          0.0017276855159694276,
+          0.0025182827374425586,
+          0.00027372565828373075,
+          0.0
+        ],
+        "join_s": 0.0015762080438435078,
+        "observe_s": 0.00012804195284843445,
+        "interface_dimension": 144,
+        "interior_solves": 0,
+        "original_weighted_residual": 1.7344430358997575e-18,
+        "collector_oneway": [
+          0.014808696754107164,
+          0.001378218219931533
+        ],
+        "collector_after_return": [
+          0.0012666534010155597,
+          0.00034946729603789527
+        ],
+        "delta_from_black": [
+          1.1503639735233051e-07,
+          0.0006299871372480656,
+          7.644364385777638e-07,
+          0.0031162134425801588,
+          0.016075350155122726,
+          0.0017276855159694276,
+          2.4055164110636795e-09,
+          4.329658141578473e-06,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.031189684014351512,
+        "lit_wall_change": 1.197961208375023e-07,
+        "reciprocal_lit_wall_change": 1.1979612083748716e-07
+      },
+      "0.7": {
+        "values": [
+          0.24595223660701424,
+          0.018001515535569505,
+          0.0008806025011361774,
+          0.00833616978992727,
+          0.03534869560232987,
+          0.004545183205826657,
+          0.0025182860003359416,
+          0.00027968061242093203,
+          0.0
+        ],
+        "join_s": 0.0015092501416802406,
+        "observe_s": 0.00010683294385671616,
+        "interface_dimension": 144,
+        "interior_solves": 0,
+        "original_weighted_residual": 1.7322386254166978e-18,
+        "collector_oneway": [
+          0.029617393508214327,
+          0.002756436439863066
+        ],
+        "collector_after_return": [
+          0.00573130209411555,
+          0.001788746765963592
+        ],
+        "delta_from_black": [
+          2.7107151889804726e-07,
+          0.001490940416408803,
+          1.8243991377086578e-06,
+          0.007894436073892515,
+          0.03534869560232987,
+          0.004545183205826657,
+          5.668409794063606e-09,
+          1.0284612278779759e-05,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.031189832693493378,
+        "lit_wall_change": 2.684752626994759e-07,
+        "reciprocal_lit_wall_change": 2.684752626994129e-07
+      },
+      "illumination_edit": {
+        "values": [
+          0.2663243373106121,
+          0.049649028227729174,
+          0.07097353848490512,
+          0.01906762947753068,
+          0.0,
+          0.0,
+          0.002887569363253272,
+          0.0008101854095387275,
+          0.0
+        ],
+        "join_s": 0.0004391246475279331,
+        "observe_s": 0.00011879066005349159,
+        "interface_dimension": 0,
+        "interior_solves": 0,
+        "original_weighted_residual": 8.239936510889834e-18,
+        "collector_oneway": [
+          0.0,
+          0.0
+        ],
+        "collector_after_return": [
+          0.0,
+          0.0
+        ],
+        "delta_from_black": [
+          0.020372371775116777,
+          0.03313845310856847,
+          0.07009476038290666,
+          0.018625895761495925,
+          0.0,
+          0.0,
+          0.00036928903132712456,
+          0.0005407894093965753,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.03265302669834539,
+        "lit_wall_change": 0.001463462480114701,
+        "reciprocal_lit_wall_change": null
+      }
+    },
+    "relative_reciprocity_defect": 5.7969833995404514e-15,
+    "numerical_interface_eigenmax": 0.41824281437433075,
+    "observations": [
+      "hidden_lower_corner",
+      "hidden_adjacent",
+      "hidden_center",
+      "wall",
+      "collector_A",
+      "collector_B",
+      "old_projected_region",
+      "adjacent_projected_region",
+      "paper_front_near"
+    ],
+    "third_bounds": [
+      [
+        -0.81,
+        -0.65
+      ],
+      [
+        2.07,
+        2.23
+      ]
+    ],
+    "channel": "linear red"
+  },
+  "physical_10mm": {
+    "step": 0.01,
+    "setup_s": 1.9928736663423479,
+    "rho_cases": {
+      "0.0": {
+        "values": [
+          0.25085003420956475,
+          0.016231529097206248,
+          0.0008633555727369536,
+          0.00043894812406083754,
+          0.0,
+          0.0,
+          0.002411992301314568,
+          0.0002608668070076963,
+          0.0
+        ],
+        "full_wall_updates": 69,
+        "final_update": 1.9502325102060958e-12,
+        "seconds": 1.3222237909212708,
+        "collector_oneway": [
+          0.0,
+          0.0
+        ],
+        "collector_after_return": [
+          0.0,
+          0.0
+        ],
+        "delta_from_black": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.031673327921490343,
+        "lit_wall_change": 0.0,
+        "reciprocal_lit_wall_change": 0.0
+      },
+      "0.35": {
+        "values": [
+          0.25085014333243694,
+          0.016840559302637045,
+          0.000864104605390217,
+          0.0034598145412408346,
+          0.014684576247122839,
+          0.0017102337458107097,
+          0.0024119945372232995,
+          0.00026509602304896403,
+          0.0
+        ],
+        "full_wall_updates": 69,
+        "final_update": 1.953124727921418e-12,
+        "seconds": 1.2981043341569602,
+        "collector_oneway": [
+          0.013570720738663838,
+          0.001367616832204959
+        ],
+        "collector_after_return": [
+          0.001113855508459001,
+          0.00034261691360575075
+        ],
+        "delta_from_black": [
+          1.0912287218278749e-07,
+          0.0006090302054307974,
+          7.490326532634236e-07,
+          0.003020866417179997,
+          0.014684576247122839,
+          0.0017102337458107097,
+          2.2359087316001225e-09,
+          4.229216041267737e-06,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.031673434872794295,
+        "lit_wall_change": 1.0695130395898038e-07,
+        "reciprocal_lit_wall_change": 1.0695130396000874e-07
+      },
+      "0.7": {
+        "values": [
+          0.25085029118749497,
+          0.017670507401664093,
+          0.000865141329204887,
+          0.008077121461542467,
+          0.032196449430406,
+          0.004483600052844577,
+          0.0024119975666801598,
+          0.00027089133495651667,
+          0.0
+        ],
+        "full_wall_updates": 69,
+        "final_update": 1.9576976758445275e-12,
+        "seconds": 1.3533077081665397,
+        "collector_oneway": [
+          0.027141441477327676,
+          0.002735233664409918
+        ],
+        "collector_after_return": [
+          0.005055007953078321,
+          0.001748366388434659
+        ],
+        "delta_from_black": [
+          2.569779302130648e-07,
+          0.0014389783044578448,
+          1.785756467933457e-06,
+          0.007638173337481629,
+          0.032196449430406,
+          0.004483600052844577,
+          5.26536559188398e-09,
+          1.0024527948820374e-05,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.031673568029988663,
+        "lit_wall_change": 2.401084983177877e-07,
+        "reciprocal_lit_wall_change": 2.4010849832057116e-07
+      },
+      "illumination_edit": {
+        "values": [
+          0.27110047471883963,
+          0.04957450325096103,
+          0.07144104853432216,
+          0.019084743927538516,
+          0.0,
+          0.0,
+          0.0027699214985552447,
+          0.0008040256630190293,
+          0.0
+        ],
+        "full_wall_updates": 78,
+        "final_update": 1.5104861805781411e-12,
+        "seconds": 1.5002386667765677,
+        "collector_oneway": [
+          0.0,
+          0.0
+        ],
+        "collector_after_return": [
+          0.0,
+          0.0
+        ],
+        "delta_from_black": [
+          0.02025044050927488,
+          0.033342974153754784,
+          0.07057769296158521,
+          0.01864579580347768,
+          0.0,
+          0.0,
+          0.0003579291972406768,
+          0.000543158856011333,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.03313642081624949,
+        "lit_wall_change": 0.001463092894759145,
+        "reciprocal_lit_wall_change": null
+      }
+    },
+    "front_lit_witness": 0.2997117254789947,
+    "peak_rss_bytes": 164102144,
+    "observations": [
+      "hidden_lower_corner",
+      "hidden_adjacent",
+      "hidden_center",
+      "wall",
+      "collector_A",
+      "collector_B",
+      "old_projected_region",
+      "adjacent_projected_region",
+      "paper_front_near"
+    ],
+    "third_bounds": [
+      [
+        -0.81,
+        -0.65
+      ],
+      [
+        2.07,
+        2.23
+      ]
+    ],
+    "channel": "linear red",
+    "injected_profile_check": {
+      "gains": [
+        0.35,
+        0.7
+      ],
+      "wall_max_abs_error": 4.800132425602285e-13,
+      "patch_max_abs_error": 2.8397423301740332e-14,
+      "hidden_probe_errors": [
+        -5.531639078793579e-15,
+        -4.368544906770981e-14,
+        -3.8338339305372745e-13
+      ],
+      "projected_region_errors": [
+        -1.750390191688204e-16,
+        -1.1382597227899966e-15
+      ],
+      "hidden_probe_changes": [
+        4.224430170894469e-07,
+        0.002371280282890549,
+        2.962067658532606e-06
+      ],
+      "projected_changes": [
+        8.655590834357738e-09,
+        1.655803402044093e-05
+      ],
+      "gram_from_lamp_camera": 1.1413473802972848e-05,
+      "gram_from_patch": 1.141347380233455e-05,
+      "original_wall_updates": 59
+    },
+    "material_check": {
+      "background": 0.7,
+      "split_x": -0.73,
+      "red_energy_first_left_first_right_mixed": [
+        9.596816648506685e-06,
+        3.3381887795259432e-06,
+        1.5174083422502869e-06
+      ],
+      "from_separate_plate_products": [
+        9.596816648493979e-06,
+        3.3381887795011014e-06,
+        1.5174083422503015e-06
+      ],
+      "mixed_reverse_pairing": 1.5174083422502788e-06,
+      "max_abs_discrepancy": 2.484178227707412e-17,
+      "hidden_mixed_response": [
+        8.722561051823295e-08,
+        0.0005240638049525193,
+        6.753121597160212e-07
+      ],
+      "image_integral_mixed_response": [
+        1.7897136100237764e-09,
+        3.7322903999074504e-06
+      ],
+      "additional_seconds": 4.172950791195035
+    }
+  },
+  "physical_5mm": {
+    "step": 0.005,
+    "setup_s": 6.769931458868086,
+    "rho_cases": {
+      "0.0": {
+        "values": [
+          0.2516892365051661,
+          0.01620703281710929,
+          0.0008646404533127607,
+          0.0004386835730471842,
+          0.0,
+          0.0,
+          0.0024182546926859168,
+          0.0002603639470099001,
+          0.0
+        ],
+        "full_wall_updates": 69,
+        "final_update": 1.9548700765786853e-12,
+        "seconds": 7.287392250262201,
+        "collector_oneway": [
+          0.0,
+          0.0
+        ],
+        "collector_after_return": [
+          0.0,
+          0.0
+        ],
+        "delta_from_black": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.031739147243182206,
+        "lit_wall_change": 0.0,
+        "reciprocal_lit_wall_change": 0.0
+      },
+      "0.35": {
+        "values": [
+          0.25168934565104184,
+          0.016816695813096253,
+          0.000865389630339635,
+          0.0034540754703238216,
+          0.014652698758489076,
+          0.0017088676584631952,
+          0.0024182569286043845,
+          0.00026459803372994343,
+          0.0
+        ],
+        "full_wall_updates": 69,
+        "final_update": 1.9577575238044487e-12,
+        "seconds": 7.40875504212454,
+        "collector_oneway": [
+          0.013540310974480153,
+          0.0013668730819658473
+        ],
+        "collector_after_return": [
+          0.0011123877840089232,
+          0.0003419945764973479
+        ],
+        "delta_from_black": [
+          1.0914587572630197e-07,
+          0.0006096629959869634,
+          7.491770268743632e-07,
+          0.0030153918972766376,
+          0.014652698758489076,
+          0.0017088676584631952,
+          2.2359184677356314e-09,
+          4.234086720043351e-06,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.03173925472860681,
+        "lit_wall_change": 1.0748542460258457e-07,
+        "reciprocal_lit_wall_change": 1.0748542460363744e-07
+      },
+      "0.7": {
+        "values": [
+          0.2516894934068865,
+          0.017646801439733507,
+          0.000866425698460008,
+          0.008061568183532286,
+          0.032127617512364294,
+          0.004478306547870936,
+          0.0024182599553991537,
+          0.0002703947324483771,
+          0.0
+        ],
+        "full_wall_updates": 69,
+        "final_update": 1.9623185455036607e-12,
+        "seconds": 7.269396750256419,
+        "collector_oneway": [
+          0.027080621948960305,
+          0.0027337461639316946
+        ],
+        "collector_after_return": [
+          0.005046995563403989,
+          0.0017445603839392411
+        ],
+        "delta_from_black": [
+          2.5690172039682935e-07,
+          0.001439768622624217,
+          1.7852451472473614e-06,
+          0.0076228846104851025,
+          0.032127617512364294,
+          0.004478306547870936,
+          5.2627132369857665e-09,
+          1.0030785438477018e-05,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.03173938833924376,
+        "lit_wall_change": 2.4109606154972095e-07,
+        "reciprocal_lit_wall_change": 2.410960615524971e-07
+      },
+      "illumination_edit": {
+        "values": [
+          0.2719344534071337,
+          0.04953996342305168,
+          0.07144217308926862,
+          0.019084729362481106,
+          0.0,
+          0.0,
+          0.002775999511944547,
+          0.0008033301180940288,
+          0.0
+        ],
+        "full_wall_updates": 78,
+        "final_update": 1.5103196471244473e-12,
+        "seconds": 8.205600458197296,
+        "collector_oneway": [
+          0.0,
+          0.0
+        ],
+        "collector_after_return": [
+          0.0,
+          0.0
+        ],
+        "delta_from_black": [
+          0.020245216901967567,
+          0.03333293060594239,
+          0.07057753263595586,
+          0.01864604578943392,
+          0.0,
+          0.0,
+          0.00035774481925863024,
+          0.0005429661710841287,
+          0.0
+        ],
+        "lit_wall_solid_angle_integral": 0.03320268029482808,
+        "lit_wall_change": 0.0014635330516458752,
+        "reciprocal_lit_wall_change": null
+      }
+    },
+    "front_lit_witness": 0.2997117254789947,
+    "peak_rss_bytes": 428523520,
+    "observations": [
+      "hidden_lower_corner",
+      "hidden_adjacent",
+      "hidden_center",
+      "wall",
+      "collector_A",
+      "collector_B",
+      "old_projected_region",
+      "adjacent_projected_region",
+      "paper_front_near"
+    ],
+    "third_bounds": [
+      [
+        -0.81,
+        -0.65
+      ],
+      [
+        2.07,
+        2.23
+      ]
+    ],
+    "channel": "linear red"
+  },
+  "matched_scalar": {
+    "solid_angle": 0.0960636367784661,
+    "area_oracle": 0.0960636367784661,
+    "corner_subarcs": 3,
+    "checked_circle_residual": 2.220446049250313e-16,
+    "baseline_readout": 2.881909103353983,
+    "self_readout": 27.62661565876172,
+    "gain": 0.01,
+    "left_paper_and_wall_increment": 0.039820012972806,
+    "right_paper_increment": 0.041811013621446305,
+    "midpoint_oracle": {
+      "b": 2.878988481376292,
+      "m": 27.63213019442594,
+      "max_unit_profile_error": 5.204170427930421e-15,
+      "dual_abs_error": 2.6645352591003757e-15
+    }
+  },
+  "matched_continuum": {
+    "b": 2.881909103353983,
+    "m": 27.60731626094859,
+    "sigma": 0.007043478260869564,
+    "gamma": 0.02,
+    "delta": 0.06,
+    "source_and_exchange_with_geometry_check_seconds": 0.19605204230174422,
+    "cases": {
+      "0.0": {
+        "label_0": 0.0,
+        "label_1": 0.0,
+        "wall_change": 0.0,
+        "paper_plus_stripe_mid": 0.0,
+        "paper_minus_stripe_mid": 0.0,
+        "paper_front_change": 0.0,
+        "camera_integral_change": 0.0,
+        "readouts_seconds": 0.00035062525421380997,
+        "reduced_kernel_quadrature_residual": 0.0,
+        "region_quadrature_abs_error": 0.0,
+        "finite_three_equations_residual": 0.0,
+        "finite_label_max_difference": 0.0,
+        "finite_wall_mean_change": 0.0,
+        "finite_paper_probe_change": 0.0,
+        "finite_probe_xy": [
+          0.2899999999999999,
+          1.18
+        ]
+      },
+      "0.35": {
+        "label_0": 0.02025164680208525,
+        "label_1": 0.020251636817143693,
+        "wall_change": 0.00040503286947542573,
+        "paper_plus_stripe_mid": 0.00041718385705742975,
+        "paper_minus_stripe_mid": 0.0003928818818934217,
+        "paper_front_change": 0.0,
+        "camera_integral_change": 2.5031031412662047e-05,
+        "readouts_seconds": 1.9750092178583145e-05,
+        "reduced_kernel_quadrature_residual": 3.469446951953614e-18,
+        "region_quadrature_abs_error": 3.3881317890172014e-21,
+        "finite_three_equations_residual": 6.938893903907228e-17,
+        "finite_label_max_difference": 2.3484637355068727e-05,
+        "finite_wall_mean_change": 0.0004043837870537187,
+        "finite_paper_probe_change": 0.0004331967720437574,
+        "finite_probe_xy": [
+          0.2899999999999999,
+          1.18
+        ]
+      },
+      "0.7": {
+        "label_0": 0.0406610795582013,
+        "label_1": 0.0406610394628477,
+        "wall_change": 0.0008132213238616511,
+        "paper_plus_stripe_mid": 0.0008376179695918039,
+        "paper_minus_stripe_mid": 0.0007888246781314983,
+        "paper_front_change": 0.0,
+        "camera_integral_change": 5.025707813220525e-05,
+        "readouts_seconds": 1.89170241355896e-05,
+        "reduced_kernel_quadrature_residual": 0.0,
+        "region_quadrature_abs_error": 1.3552527156068805e-20,
+        "finite_three_equations_residual": 9.020562075079397e-17,
+        "finite_label_max_difference": 4.721024612214242e-05,
+        "finite_wall_mean_change": 0.0008119170474646679,
+        "finite_paper_probe_change": 0.0008697674264118751,
+        "finite_probe_xy": [
+          0.2899999999999999,
+          1.18
+        ]
+      }
+    },
+    "folded_control": {
+      "canonical_bytes": 904,
+      "labels": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          83,
+          47
+        ]
+      ],
+      "gains": [
+        0,
+        0.35,
+        0.7
+      ],
+      "unit_input_max_abs_error": 2.220446049250313e-16
+    }
+  }
+}

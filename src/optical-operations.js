@@ -1,7 +1,7 @@
 // Operations on radiance. Directions here point along the travel of light.
 // An angular field integrates a scalar weight against an RGB radiance measure.
 // A collimated emitter can thus contribute at a single direction without bins.
-import { roundedBoxDistance } from './rounded-box.js';
+import { roundedBoxDistance } from './rounded-intersection.js';
 
 const channels = [0, 1, 2];
 const dot = (a, b) => a.reduce((s, v, i) => s + v * b[i], 0);
@@ -145,9 +145,7 @@ function refineSegment(evaluate, begin, end, whole, tolerance) {
   return integrate(begin, end, whole, tolerance, 22);
 }
 
-// Geometric support of a medium is independent of its material. This uses the
-// same exact rounded solids as the room. Positive thickness separates a true
-// crossing from a tangent. Either endpoint may already be inside.
+// A rounded solid has one convex span. Either endpoint may already be inside.
 function inside(box, p) {
   const q = p.map((v, i) => v - box.center[i]);
   return (
@@ -167,6 +165,12 @@ export function transportBetween(regions, origin, destination, incident, incomin
     reverse = direction.map((v) => -v);
   const spans = [];
   for (const { geometry, material } of regions) {
+    if (geometry.occupiedIntervals) {
+      // The support returns the union at its current pose in segment coordinates.
+      for (const { lo, hi } of geometry.occupiedIntervals(origin, destination))
+        spans.push({ lo: lo * length, hi: hi * length, material });
+      continue;
+    }
     const lo = inside(geometry, origin) ? 0 : roundedBoxDistance(geometry, origin, direction, 0, length);
     const hi = inside(geometry, destination)
       ? length
@@ -275,7 +279,15 @@ export function emitterField({
               Math.abs(dot(d, s.axisU)) +
               Math.abs(dot(d, s.axisV)),
           );
-        for (const s of [...roundedBoxes, ...media.map((m) => m.geometry)])
+        for (const s of [...roundedBoxes, ...media.map((m) => m.geometry)]) {
+          if (s.occupiedIntervals) {
+            // Read the moving support at query time. Project its farthest
+            // upstream bound to start the ray outside every occupied span.
+            const { min, max } = s.bounds;
+            extent = Math.max(extent, d.reduce((sum, v, i) =>
+              sum + v * (p[i] - (v >= 0 ? min[i] : max[i])), 0));
+            continue;
+          }
           extent = Math.max(
             extent,
             dot(
@@ -285,6 +297,7 @@ export function emitterField({
               s.radius +
               s.axes.reduce((sum, a, i) => sum + Math.abs(dot(d, a)) * (s.halfSize[i] - s.radius), 0),
           );
+        }
         distance = Math.max(0, extent) + 1;
         start = at(p, d, -distance);
       }

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f4ef">
+<title>Water table · Aspect</title>
+<link rel="stylesheet" href="./study.css"><link rel="stylesheet" href="./flume.css">
+<script defer src="./vendor/three.min.js"></script><script type="module" src="./flume.js"></script>
+</head><body>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">≈</span>Aspect</div><span class="slash">/</span><span class="context">Material studies</span><nav class="study-links"><a class="ref" href="./bowl.html">Sloshing bowl ↗</a><a class="ref" href="./contact.html">Contact study ↗</a></nav></header>
+<main><div class="title-row"><div><h1>Water table</h1><p>Pour into the flume, push water around the island, and tip the tray to spill into the basin below.</p></div></div>
+<div class="workbench">
+<section class="view" aria-label="Interactive glass flume"><div id="scene" tabindex="0" aria-label="Water table. Click the spout to pour, the paddle to push, or the gate to open and close it. Swipe water to push it. Right-drag to orbit."></div>
+<div class="view-tools"><button id="home" title="Restore view" aria-label="Restore view">⌂</button></div>
+<div id="notice" role="status"></div>
+<div class="readings"><div><span>Water in trays</span><b id="volume">—</b></div><div><span>Caught below</span><b id="catch">—</b></div><div><span>Gate load</span><b id="load">—</b></div><div><span>Paddle travel</span><b id="position">—</b></div></div>
+</section>
+<aside><section><h2>Interact</h2>
+<button class="action" id="pour"><span class="icon pour-icon" aria-hidden="true"></span><span><b>Pour 450 mL</b><small id="jug">1.80 L available</small></span><kbd>W</kbd></button>
+<button class="action" id="push"><span class="paddle-icon" aria-hidden="true"></span><span><b>Push the paddle</b><small>Release a wave from the right</small></span><kbd>P</kbd></button>
+<button class="action" id="dip"><span class="icon cork-icon" aria-hidden="true"></span><span><b>Dip the cork</b><small>Press it under and release</small></span><kbd>C</kbd></button>
+</section><section class="settings"><h2>Flume</h2>
+<label for="gate">Far sluice <output id="gateValue">Open</output></label><input type="range" id="gate" min="0" max="100" step="5" value="100">
+<label for="tilt">Tray tilt <output id="tiltValue">Level</output></label><input type="range" id="tilt" min="-2" max="2" value="0" step="0.25"><button class="level" id="tip">Tip right</button> <button class="level" id="level">Level</button>
+</section>
+<div class="footer-tools"><button id="play">Pause</button><button id="restart">Reset water</button></div></aside>
+</div><div class="foot"><span>Swipe the water to push it. Click a fixture to use it.</span><span>Right-drag to orbit <em>·</em> Scroll to zoom <em>·</em> Space to pause</span></div>
+<details class="channel" id="open-channel"><summary>Open channel · split or collide two currents</summary>
+<div class="channel-body"><div><canvas id="channel-view" aria-label="Cutaway of two currents released in a long straight channel"></canvas><div class="channel-read"><span id="channel-time"></span><span id="channel-depth"></span></div></div>
+<section><h2>Release the currents</h2><p>Choose the speeds on either side, then release. The water starts 6 cm deep on both sides.</p>
+<label for="left-current">Left current <output id="left-speed"></output></label><input id="left-current" type="range" min="-2.5" max="2.5" step=".05" value="-2">
+<label for="right-current">Right current <output id="right-speed"></output></label><input id="right-current" type="range" min="-2.5" max="2.5" step=".05" value="2">
+<button class="level" id="release-currents">Release</button> <button class="level" id="reverse-currents">Reverse &amp; release</button>
+<p class="detail">Positive speeds point right. The cutaway enlarges the vertical scale.</p></section></div></details>
+<script type="module" src="./channel.js"></script></main></body></html>

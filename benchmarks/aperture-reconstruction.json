@@ -1,0 +1,510 @@
+{
+  "width": 256,
+  "height": 144,
+  "reference_paths": 1024,
+  "reference": "aperture-reference.f32.gz",
+  "trials": [
+    {
+      "method": "uncorrected aperture profiles",
+      "mean_reflected": [
+        0.16374292324065765,
+        0.10846068021367855,
+        0.04787622403535141
+      ],
+      "unknowns": 684,
+      "negative_pixels": 0,
+      "lowest": 0,
+      "display_rms_levels": {
+        "total": [
+          21.03399522387806,
+          20.642064042694674,
+          18.70401043921909
+        ],
+        "reflected": [
+          25.897525567361697,
+          25.751409498235887,
+          23.567376839289295
+        ]
+      }
+    },
+    {
+      "method": "unfiltered global cubic",
+      "mean_reflected": [
+        0.13287376076435553,
+        0.09078915511287648,
+        0.04175987099505647
+      ],
+      "unknowns": 620,
+      "negative_pixels": 538,
+      "lowest": -0.07844073473287698,
+      "display_rms_levels": {
+        "total": [
+          17.569357381344453,
+          17.03973810526971,
+          14.663176150105672
+        ],
+        "reflected": [
+          24.258856240964693,
+          23.809086770542507,
+          20.377513478232704
+        ]
+      }
+    },
+    {
+      "method": "positive low-order projection",
+      "mean_reflected": [
+        0.1058454891548581,
+        0.07320848253208842,
+        0.03412417423966342
+      ],
+      "unknowns": 620,
+      "negative_pixels": 0,
+      "lowest": 0,
+      "display_rms_levels": {
+        "total": [
+          14.994295971313466,
+          13.66664582537791,
+          10.835357633387224
+        ],
+        "reflected": [
+          20.614697816340353,
+          19.637568958079648,
+          16.370413904018704
+        ]
+      }
+    },
+    {
+      "method": "positive tensor cubic",
+      "mean_reflected": [
+        0.11429996338443885,
+        0.078722061907295,
+        0.03654217011542296
+      ],
+      "unknowns": 980,
+      "negative_pixels": 0,
+      "lowest": 0,
+      "display_rms_levels": {
+        "total": [
+          14.662408383961195,
+          13.648660847326642,
+          11.223107566364165
+        ],
+        "reflected": [
+          20.4041229536323,
+          19.685510950007043,
+          16.730100638104695
+        ]
+      }
+    },
+    {
+      "method": "receiver-edge flux moments",
+      "mean_reflected": [
+        0.11304133628650898,
+        0.07879025863772424,
+        0.03697050427898671
+      ],
+      "unknowns": 948,
+      "negative_pixels": 0,
+      "lowest": 0,
+      "display_rms_levels": {
+        "total": [
+          15.128090786988787,
+          13.806735654591344,
+          11.215758557376363
+        ],
+        "reflected": [
+          20.27146629921326,
+          19.04651823223429,
+          15.935373121971708
+        ]
+      }
+    },
+    {
+      "method": "area and spatial passivity",
+      "mean_reflected": [
+        0.10271816979703402,
+        0.07256719096845994,
+        0.03454684903768393
+      ],
+      "unknowns": 567,
+      "negative_pixels": 0,
+      "lowest": 0,
+      "display_rms_levels": {
+        "total": [
+          15.608949221197772,
+          13.740996894684251,
+          10.607659205063287
+        ],
+        "reflected": [
+          20.231131094542967,
+          18.572485068129758,
+          15.119691195555495
+        ]
+      }
+    }
+  ],
+  "prior_violations": [
+    {
+      "surface": "print-clay",
+      "slot": 0,
+      "value": 1.8665505503653337,
+      "bound": 1.8665505503653337,
+      "uv": [
+        -1,
+        1
+      ]
+    },
+    {
+      "surface": "north-wall",
+      "slot": 0,
+      "value": 1.4028075051091593,
+      "bound": 1.4028075051091593,
+      "uv": [
+        -1,
+        1
+      ]
+    },
+    {
+      "surface": "window-above",
+      "slot": 1,
+      "value": 1.3006044562787753,
+      "bound": 1.3006044804014651,
+      "uv": [
+        0.224609375,
+        -1
+      ]
+    },
+    {
+      "surface": "floor",
+      "slot": 1,
+      "value": 1.261662626851539,
+      "bound": 1.261662720981393,
+      "uv": [
+        0.9697265625,
+        0.7900390625
+      ]
+    },
+    {
+      "surface": "window-below",
+      "slot": 1,
+      "value": 1.2181572408848873,
+      "bound": 1.21815729261872,
+      "uv": [
+        1,
+        0.369140625
+      ]
+    },
+    {
+      "surface": "window-rear",
+      "slot": 1,
+      "value": 1.1926932788433247,
+      "bound": 1.1926933218621536,
+      "uv": [
+        1,
+        0.466796875
+      ]
+    },
+    {
+      "surface": "ceiling",
+      "slot": 0,
+      "value": 1.1559498397339452,
+      "bound": 1.1559498984163277,
+      "uv": [
+        -0.10546875,
+        0.8955078125
+      ]
+    },
+    {
+      "surface": "print-paper",
+      "slot": 0,
+      "value": 1.138990256764801,
+      "bound": 1.1389903391130258,
+      "uv": [
+        -0.220703125,
+        1
+      ]
+    },
+    {
+      "surface": "print-ink",
+      "slot": 1,
+      "value": 1.063717123326326,
+      "bound": 1.0637171511832022,
+      "uv": [
+        -0.96484375,
+        1
+      ]
+    },
+    {
+      "surface": "bench-seat-bottom",
+      "slot": 0,
+      "value": 1.0490313932217266,
+      "bound": 1.049031397395813,
+      "uv": [
+        -0.04931640625,
+        1
+      ]
+    },
+    {
+      "surface": "window-front",
+      "slot": 1,
+      "value": 1.0420463723802942,
+      "bound": 1.0420464494854733,
+      "uv": [
+        -0.650390625,
+        0.30078125
+      ]
+    },
+    {
+      "surface": "bench-seat-bottom",
+      "slot": 1,
+      "value": 1.0419307472389074,
+      "bound": 1.0419307472389074,
+      "uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "surface": "bench-right-leg-back",
+      "slot": 0,
+      "value": 1.0402803021863543,
+      "bound": 1.0402803623330656,
+      "uv": [
+        -0.95703125,
+        0.177734375
+      ]
+    },
+    {
+      "surface": "south-wall",
+      "slot": 1,
+      "value": 1.038505116080104,
+      "bound": 1.0385052030274893,
+      "uv": [
+        -0.080078125,
+        0.517578125
+      ]
+    },
+    {
+      "surface": "bench-right-leg-front",
+      "slot": 0,
+      "value": 1.0378246064836738,
+      "bound": 1.0378246260403714,
+      "uv": [
+        -1,
+        0.8603515625
+      ]
+    },
+    {
+      "surface": "bench-seat-front",
+      "slot": 1,
+      "value": 1.033314933438443,
+      "bound": 1.0333149334384433,
+      "uv": [
+        0,
+        -1
+      ]
+    },
+    {
+      "surface": "bench-seat-right",
+      "slot": 1,
+      "value": 1.0329288001931822,
+      "bound": 1.0329288001931822,
+      "uv": [
+        1,
+        1
+      ]
+    },
+    {
+      "surface": "bench-left-leg-front",
+      "slot": 0,
+      "value": 1.032800928195155,
+      "bound": 1.0328009388693855,
+      "uv": [
+        -1,
+        0.8701171875
+      ]
+    },
+    {
+      "surface": "print-clay",
+      "slot": 1,
+      "value": 1.0327470450795657,
+      "bound": 1.0327471243528474,
+      "uv": [
+        0.087890625,
+        0.0859375
+      ]
+    },
+    {
+      "surface": "bench-seat-top",
+      "slot": 1,
+      "value": 1.0303290828446294,
+      "bound": 1.0303291677544295,
+      "uv": [
+        0.8984375,
+        1
+      ]
+    },
+    {
+      "surface": "bench-right-leg-right",
+      "slot": 0,
+      "value": 1.0264939517261564,
+      "bound": 1.0264939517261569,
+      "uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "surface": "bench-left-leg-right",
+      "slot": 0,
+      "value": 1.0264939517261553,
+      "bound": 1.0264939517261555,
+      "uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "surface": "window-slat-0",
+      "slot": 2,
+      "value": 1.022100015053282,
+      "bound": 1.022100015053282,
+      "uv": [
+        1,
+        1
+      ]
+    },
+    {
+      "surface": "bench-seat-back",
+      "slot": 1,
+      "value": 1.0218739084087773,
+      "bound": 1.0218739084087773,
+      "uv": [
+        1,
+        1
+      ]
+    },
+    {
+      "surface": "bench-seat-left",
+      "slot": 0,
+      "value": 1.0211116453221873,
+      "bound": 1.0211116453221873,
+      "uv": [
+        1,
+        1
+      ]
+    },
+    {
+      "surface": "bench-left-leg-back",
+      "slot": 0,
+      "value": 1.0209270580688707,
+      "bound": 1.0209270580688707,
+      "uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "surface": "bench-left-leg-front",
+      "slot": 1,
+      "value": 1.019529436768718,
+      "bound": 1.019529436768718,
+      "uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "surface": "bench-right-leg-front",
+      "slot": 1,
+      "value": 1.019529436768718,
+      "bound": 1.0195294367687182,
+      "uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "surface": "east-wall",
+      "slot": 0,
+      "value": 1.017830951212309,
+      "bound": 1.0178310039282439,
+      "uv": [
+        -0.052734375,
+        0.2197265625
+      ]
+    },
+    {
+      "surface": "bench-seat-front",
+      "slot": 0,
+      "value": 1.0166588991657048,
+      "bound": 1.0166588991657048,
+      "uv": [
+        1,
+        1
+      ]
+    },
+    {
+      "surface": "window-front",
+      "slot": 0,
+      "value": 1.008486614664495,
+      "bound": 1.0084866912011774,
+      "uv": [
+        -0.2265625,
+        1
+      ]
+    },
+    {
+      "surface": "bench-seat-back",
+      "slot": 0,
+      "value": 1.007541365873268,
+      "bound": 1.007541365873268,
+      "uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "surface": "bench-seat-right",
+      "slot": 0,
+      "value": 1.0040148003017735,
+      "bound": 1.0040148003017735,
+      "uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "surface": "bench-seat-left",
+      "slot": 1,
+      "value": 1.0039917181992692,
+      "bound": 1.0039917181992692,
+      "uv": [
+        0,
+        0
+      ]
+    },
+    {
+      "surface": "bench-seat-top",
+      "slot": 0,
+      "value": 1.0038693877022444,
+      "bound": 1.003869467078805,
+      "uv": [
+        0,
+        -0.0703125
+      ]
+    },
+    {
+      "surface": "print-paper",
+      "slot": 1,
+      "value": 1.0000242157500432,
+      "bound": 1.0000242157500432,
+      "uv": [
+        -1,
+        -1
+      ]
+    }
+  ],
+  "final_violations": [],
+  "current_maximum_unit_response_bound": 1.0000000000000002
+}

@@ -1,72 +1,90 @@
 // Separation witnesses for convex objects. Any ray hitting both objects must
 // cross their separating plane. Opposite orderings on two axes prove that the
 // objects occupy disjoint directions. Cycles use the clipped visibility path.
-import { dot, cross, sub } from './cpu-geometry.js';
-function radius(s, n) {
-  return s.axes
-    ? s.axes.reduce(
-        (a, x, i) => a + Math.abs(dot(x, n)) * (s.halfSize[i] - s.radius),
-        s.radius * Math.sqrt(dot(n, n)),
-      )
-    : Math.abs(dot(s.axisU, n)) + Math.abs(dot(s.axisV, n));
+import { point, dot, primitive } from './projective-geometry.js';
+import {planeExtrema} from './shape-support.js';
+// Store certified separating planes with the scene. Numeric proximity cannot
+// order two objects. An undecided pair enters the same depth-comparison group.
+export function cameraSeparators(geometry){
+  const planes=new Map();
+  function insert(l) {
+    const k = primitive(l, l.find((x) => x) < 0n ? -1n : 1n);
+    planes.set(k.join('/'), k);
+  }
+  for(const g of geometry){
+    if(g.sheet){[g.sheet.support,...g.sheet.sides].forEach(insert);continue;}
+    for(const [i,row] of g.solid.rows.entries())for(const side of [-1n,1n])
+      insert([...row.slice(0,3),row[3]+side*(g.solid.core[i]+g.solid.radius)]);
+  }
+  const cuts=[...planes.values()].map(l=>({l,range:geometry.map(g=>{
+    if(!g.sheet)return planeExtrema(g.support,l);
+    const v=g.vertices.map(p=>dot(l,p)).map(x=>x<0n?-1:x>0n?1:0);
+    return [Math.min(...v),Math.max(...v)];
+  })}));
+  return geometry.map((_, i) =>
+    geometry.slice(0, i).map((_, j) =>
+      cuts.flatMap(({ l, range }) => {
+        const [a, b] = range[i],
+          [c, d] = range[j];
+        if (!a && !b && !c && !d) return [];
+        if (b <= 0 && c >= 0) return [{ l, negative: i, strict: b < 0 || c > 0 }];
+        if (d <= 0 && a >= 0) return [{ l, negative: j, strict: d < 0 || a > 0 }];
+        return [];
+      }),
+    ),
+  );
 }
-export function painter(shapes, eye) {
-  const edges = shapes.map(() => []),
-    incoming = new Int32Array(shapes.length);
-  for (let i = 0; i < shapes.length; i++)
-    for (let j = 0; j < i; j++) {
-      const a = shapes[i],
-        b = shapes[j],
-        delta = sub(b.center, a.center),
-        view = sub(eye, a.center);
-      const axes = (s) => s.axes || [s.axisU, s.axisV, cross(s.axisU, s.axisV)];
-      let order = 0,
-        separate = false,
-        irrelevant = false;
-      for (const n of [...axes(a), ...axes(b)]) {
-        const d = dot(delta, n),
-          ra = radius(a, n),
-          rb = radius(b, n);
-        if (Math.abs(d) < 1e-10 || Math.abs(d) < ra + rb - 1e-9) continue;
-        separate = true;
-        const v = dot(view, n) * Math.sign(d),
-          rate = v <= ra ? 1 : v >= Math.abs(d) - rb ? -1 : 0;
-        if (!rate || (order && order !== rate)) {
-          irrelevant = true;
+export function painter(separators, eye) {
+  const e = point(eye),
+    heights = new Map();
+  const edges = separators.map(() => []),
+    incoming = new Int32Array(edges.length);
+  for (const [i, row] of separators.entries())
+    for (const [j, witnesses] of row.entries()) {
+      let front = null,
+        disjoint = false;
+      for (const { l, negative, strict } of witnesses) {
+        let h = heights.get(l);
+        if (h === undefined) {
+          h = dot(l, e);
+          heights.set(l, h);
+        }
+        if (!h) {
+          if (strict) {
+            disjoint = true;
+            break;
+          }
+          continue;
+        }
+        const owner = h < 0n ? negative : negative === i ? j : i;
+        if (front !== null && owner !== front) {
+          disjoint = true;
           break;
         }
-        order = rate;
+        front = owner;
       }
-      if (irrelevant) continue;
-      if (!separate) {
-        const n = a.axes ? null : cross(a.axisU, a.axisV);
-        if (
-          n &&
-          !b.axes &&
-          Math.abs(dot(n, delta)) < 1e-9 &&
-          Math.abs(dot(n, b.axisU)) + Math.abs(dot(n, b.axisV)) < 1e-9
-        )
-          continue;
-        // No separating witness. Both directions belong to the unresolved
-        // group, but certified relations to other objects still apply.
-        edges[i].push(j);
+      const apart=witnesses.some(w=>w.strict);
+      if(disjoint && apart)continue;
+      // A touching pair can have equal depth. Its stable owner at equality
+      // must agree with the proposed ordering, or depth must decide.
+      if(disjoint || (!apart && front!==Math.min(i,j)))front=null;
+      if (front !== j) {
         edges[j].push(i);
         incoming[i]++;
-        incoming[j]++;
-        continue;
       }
-      const [far, near] = order === 1 ? [j, i] : [i, j];
-      edges[far].push(near);
-      incoming[near]++;
+      if (front !== i) {
+        edges[i].push(j);
+        incoming[j]++;
+      }
     }
   const out = [];
   for (let i = 0; i < incoming.length; i++) if (!incoming[i]) out.push(i);
   for (let h = 0; h < out.length; h++) for (const i of edges[out[h]]) if (--incoming[i] === 0) out.push(i);
-  if (out.length === shapes.length) return out;
+  if (out.length === edges.length) return out;
   // A cycle needs exact clipping only among its own members. The strongly
   // connected components themselves admit a far-to-near order. Keep the
   // ordinary acyclic path above allocation-light.
-  const reverse = shapes.map(() => []);
+  const reverse = edges.map(() => []);
   for (let i = 0; i < edges.length; i++) for (const j of edges[i]) reverse[j].push(i);
   const visited = new Uint8Array(edges.length),
     next = new Int32Array(edges.length);

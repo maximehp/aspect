@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f3ef"><title>Water study · Aspect</title><link rel="stylesheet" href="./study.css"><script defer src="./vendor/three.min.js"></script><script type="module" src="./study.js"></script></head>
+<body>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">≈</span>Aspect</div><span class="slash">/</span><span class="context">Material studies</span><a href="./contact.html" style="margin-left:auto;color:var(--green);font-size:12px">Liquid contact ↗</a></header>
+<main>
+<div class="title-row"><div><h1>Water study</h1><p>Move a paddle through a cohesive liquid, or add something to the basin.</p></div><div class="live"><i></i><span id="status">Live</span></div></div>
+<div class="workbench">
+<section class="view" aria-label="Interactive three-dimensional basin">
+<div id="scene" tabindex="0" aria-label="3D water. Drag to move the paddle. Right-drag to orbit and scroll to zoom."></div>
+<div class="view-label"><span class="axis-mark" aria-hidden="true">⌖</span><span>Perspective</span></div>
+<div class="view-tools"><button id="pause" title="Pause or resume (Space)" aria-label="Pause"><span class="pause-icon"></span></button><button id="home" title="Restore camera" aria-label="Restore camera"><span aria-hidden="true">⌂</span></button></div>
+<div id="feedback" role="status"></div>
+<div class="view-bottom"><div class="modes" aria-label="Drag mode"><button id="paddleMode" aria-pressed="true">Paddle</button><button id="orbitMode" aria-pressed="false">Orbit</button></div><span id="hint">Drag in the basin to paddle</span></div>
+</section>
+<aside><section><h2>Interact</h2>
+<button class="action" id="pour"><span class="icon pour-icon" aria-hidden="true"></span><span><b>Pour water</b><small>Add a short stream</small></span><kbd>W</kbd></button>
+<button class="action" id="cork"><span class="icon cork-icon" aria-hidden="true"></span><span><b>Drop a cork</b><small>Release a floating ball</small></span><kbd>C</kbd></button>
+</section><section class="material"><h2>Material</h2>
+<label for="shape">Starting shape</label><select id="shape"><option value="basin">Filled basin</option><option value="drop">Suspended drop</option></select>
+<label for="cohesion">Surface tension <output id="cohesionValue">27%</output></label><input id="cohesion" type="range" min="0" max="100" step="1" value="27">
+<label for="gravity">Gravity <output id="gravityValue">1.00 g</output></label><input id="gravity" type="range" min="0" max="150" step="5" value="100">
+</section><div class="reset-row"><button id="reset"><span aria-hidden="true">↺</span> Restart</button></div></aside></div>
+<div class="foot"><span><i class="water-dot"></i>Water <i class="cork-dot"></i>Cork</span><span>Right-drag to orbit <em>·</em> Scroll to zoom</span></div>
+</main></body></html>

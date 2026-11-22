@@ -1,0 +1,2875 @@
+{
+  "scope": "Fixed lamp through the entire finite planar source area. Certified series tails and independent 2D quadrature are research evidence. Each incomplete native curved aperture or source remains open. No spatial field is published.",
+  "studies": [
+    {
+      "name": "studio",
+      "sceneHash": "7c87d8b0a392ee75ef17fcd333908e056240d559884e5cf76f353cecea1f95db",
+      "rows": {
+        "zero": 1322,
+        "missing curved aperture": 101,
+        "clear": 108,
+        "missing curved source": 37
+      },
+      "verifiedFullAreas": 88,
+      "slowAreaEvaluations": [
+        {
+          "source": "exterior-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "estimatedDegree": 169
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "estimatedDegree": 521
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "north-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "estimatedDegree": 217
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "estimatedDegree": 293
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "window-below",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "estimatedDegree": 521
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "window-above",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "estimatedDegree": 521
+        },
+        {
+          "source": "print-paper",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 34
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "window-rear",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "estimatedDegree": 521
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "window-front",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "estimatedDegree": 521
+        },
+        {
+          "source": "window-below",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 67
+        },
+        {
+          "source": "window-above",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 78
+        },
+        {
+          "source": "window-front",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 59
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-seat-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "estimatedDegree": 537
+        },
+        {
+          "source": "floor",
+          "receiver": "bench-seat-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 176
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "bench-right-leg-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "estimatedDegree": 54
+        },
+        {
+          "source": "print-paper",
+          "receiver": "print-clay",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "estimatedDegree": 68
+        },
+        {
+          "source": "print-clay",
+          "receiver": "print-ink",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "estimatedDegree": 247
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "window-slat-0",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "estimatedDegree": 315
+        },
+        {
+          "source": "print-paper",
+          "receiver": "window-slat-0",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "estimatedDegree": 31
+        },
+        {
+          "source": "exterior-wall",
+          "receiver": "window-slat-0",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "estimatedDegree": 521
+        }
+      ],
+      "maxNormalizedDifference": 1.0842021724855044e-19,
+      "measurements": [
+        {
+          "source": "east-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 19,
+          "redInterval": [
+            9.21680423526269e-05,
+            9.216804235263441e-05
+          ],
+          "independentQuadratureRed": 9.216804235263067e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 648,
+            "visibleArea": 1.3024072265625,
+            "sheetArea": 32.93,
+            "mean": 6.885238723396066e-06,
+            "se": 3.6090385283079655e-07
+          },
+          "normalizedAreaDifference": 8.470329472543003e-22
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 21,
+          "redInterval": [
+            5.0626896196837965e-06,
+            5.0626896196842065e-06
+          ],
+          "independentQuadratureRed": 5.0626896196840015e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3774,
+            "visibleArea": 0.0610418701171875,
+            "sheetArea": 0.265,
+            "mean": 2.6150520445410193e-06,
+            "se": 5.0031575915580956e-08
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-paper",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "nativeCells": 3,
+          "triangles": 6,
+          "maxDegree": 13,
+          "redInterval": [
+            0.00012383131373412416,
+            0.0001238313137341311
+          ],
+          "independentQuadratureRed": 0.00012383131373412763,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 1086,
+            "visibleArea": 0.2234572265625,
+            "sheetArea": 3.3712,
+            "mean": 7.011092773054943e-06,
+            "se": 2.0710311181022106e-07
+          },
+          "normalizedAreaDifference": 8.470329472543003e-22
+        },
+        {
+          "source": "east-wall",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 18,
+          "redInterval": [
+            0.0007323675573254597,
+            0.0007323675573255279
+          ],
+          "independentQuadratureRed": 0.000732367557325494,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 656,
+            "visibleArea": 1.3184863281249999,
+            "sheetArea": 32.93,
+            "mean": 4.4074660585157096e-05,
+            "se": 1.8447030486993872e-06
+          },
+          "normalizedAreaDifference": 1.3552527156068805e-20
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 15,
+          "redInterval": [
+            1.6994192069661806e-06,
+            1.6994192069663456e-06
+          ],
+          "independentQuadratureRed": 1.6994192069662632e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 1717,
+            "visibleArea": 0.02777130126953125,
+            "sheetArea": 0.265,
+            "mean": 7.512415392834546e-07,
+            "se": 1.7226306858990528e-08
+          },
+          "normalizedAreaDifference": 1.0587911840678754e-22
+        },
+        {
+          "source": "print-paper",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "nativeCells": 7,
+          "triangles": 14,
+          "maxDegree": 14,
+          "redInterval": [
+            0.0006193735122242396,
+            0.0006193735122242942
+          ],
+          "independentQuadratureRed": 0.000619373512224267,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2718,
+            "visibleArea": 0.5592603515625,
+            "sheetArea": 3.3712,
+            "mean": 2.7629080979241334e-05,
+            "se": 4.907397911916513e-07
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "print-clay",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 12,
+          "redInterval": [
+            0.00032585193203273386,
+            0.00032585193203275983
+          ],
+          "independentQuadratureRed": 0.0003258519320327469,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3583,
+            "visibleArea": 0.41638378906249995,
+            "sheetArea": 1.904,
+            "mean": 2.1915402412232035e-05,
+            "se": 3.2560850287641036e-07
+          },
+          "normalizedAreaDifference": 3.3881317890172014e-21
+        },
+        {
+          "source": "print-ink",
+          "receiver": "ceiling",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 12,
+          "redInterval": [
+            1.7685342657250407e-05,
+            1.768534265725102e-05
+          ],
+          "independentQuadratureRed": 1.7685342657250716e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5779,
+            "visibleArea": 0.15547993164062499,
+            "sheetArea": 0.44079999999999997,
+            "mean": 7.562967667064181e-06,
+            "se": 8.019083901124547e-08
+          },
+          "normalizedAreaDifference": 1.6940658945086007e-21
+        },
+        {
+          "source": "east-wall",
+          "receiver": "north-wall",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 10,
+          "redInterval": [
+            1.4969677196254167e-06,
+            1.4969677196256746e-06
+          ],
+          "independentQuadratureRed": 1.4969677196255518e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 23,
+            "visibleArea": 0.0462274169921875,
+            "sheetArea": 32.93,
+            "mean": 9.843897037377507e-08,
+            "se": 2.3148363759784742e-08
+          },
+          "normalizedAreaDifference": 3.705769144237564e-22
+        },
+        {
+          "source": "east-wall",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 18,
+          "redInterval": [
+            0.00035129715072567763,
+            0.00035129715072569623
+          ],
+          "independentQuadratureRed": 0.00035129715072568696,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 632,
+            "visibleArea": 1.2702490234375,
+            "sheetArea": 32.93,
+            "mean": 2.06053034842641e-05,
+            "se": 8.737290891288573e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 12,
+          "redInterval": [
+            1.010397590039757e-06,
+            1.010397590039921e-06
+          ],
+          "independentQuadratureRed": 1.0103975900398392e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3841,
+            "visibleArea": 0.06212554931640625,
+            "sheetArea": 0.265,
+            "mean": 4.272212082644545e-07,
+            "se": 6.0498109224569284e-09
+          },
+          "normalizedAreaDifference": 5.293955920339377e-23
+        },
+        {
+          "source": "print-paper",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 7,
+          "triangles": 14,
+          "maxDegree": 13,
+          "redInterval": [
+            0.00047885872513120175,
+            0.00047885872513121975
+          ],
+          "independentQuadratureRed": 0.00047885872513121086,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2699,
+            "visibleArea": 0.55535087890625,
+            "sheetArea": 3.3712,
+            "mean": 2.1193477411656007e-05,
+            "se": 3.781293137357328e-07
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "print-clay",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 7,
+          "triangles": 14,
+          "maxDegree": 11,
+          "redInterval": [
+            0.00025323151726213826,
+            0.00025323151726216005
+          ],
+          "independentQuadratureRed": 0.0002532315172621491,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3648,
+            "visibleArea": 0.42393749999999997,
+            "sheetArea": 1.904,
+            "mean": 1.7319278180859195e-05,
+            "se": 2.545528988534805e-07
+          },
+          "normalizedAreaDifference": 3.3881317890172014e-21
+        },
+        {
+          "source": "print-ink",
+          "receiver": "south-wall",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 10,
+          "redInterval": [
+            1.3654103977672445e-05,
+            1.3654103977672818e-05
+          ],
+          "independentQuadratureRed": 1.3654103977672628e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5919,
+            "visibleArea": 0.15924653320312498,
+            "sheetArea": 0.44079999999999997,
+            "mean": 5.983400292804739e-06,
+            "se": 6.226659369811604e-08
+          },
+          "normalizedAreaDifference": 8.470329472543003e-22
+        },
+        {
+          "source": "print-paper",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 19,
+          "redInterval": [
+            0.00047786689633942415,
+            0.00047786689633944545
+          ],
+          "independentQuadratureRed": 0.000477866896339435,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2705,
+            "visibleArea": 0.55658544921875,
+            "sheetArea": 3.3712,
+            "mean": 2.5280441448301544e-05,
+            "se": 4.4669352919067884e-07
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "print-clay",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 12,
+          "redInterval": [
+            0.0002548084312680391,
+            0.0002548084312680761
+          ],
+          "independentQuadratureRed": 0.00025480843126805765,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3520,
+            "visibleArea": 0.4090625,
+            "sheetArea": 1.904,
+            "mean": 2.008982302677879e-05,
+            "se": 3.0089129215231634e-07
+          },
+          "normalizedAreaDifference": 3.3881317890172014e-21
+        },
+        {
+          "source": "print-ink",
+          "receiver": "east-wall",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 12,
+          "redInterval": [
+            1.4558638405181225e-05,
+            1.4558638405183368e-05
+          ],
+          "independentQuadratureRed": 1.4558638405182297e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5826,
+            "visibleArea": 0.15674443359374998,
+            "sheetArea": 0.44079999999999997,
+            "mean": 7.463518284429673e-06,
+            "se": 7.855873039217239e-08
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "east-wall",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 12,
+          "redInterval": [
+            0.0006647955561430643,
+            0.0006647955561430867
+          ],
+          "independentQuadratureRed": 0.0006647955561430757,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 439,
+            "visibleArea": 0.8823406982421875,
+            "sheetArea": 32.93,
+            "mean": 3.92790253746315e-05,
+            "se": 1.935187387349735e-06
+          },
+          "normalizedAreaDifference": 1.3552527156068805e-20
+        },
+        {
+          "source": "bench-seat-left",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 19,
+          "redInterval": [
+            0.0004910462000515884,
+            0.0004910462000516163
+          ],
+          "independentQuadratureRed": 0.0004910462000516025,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.078,
+            "sheetArea": 0.078,
+            "mean": 4.249079529740568e-05,
+            "se": 7.887196188255174e-08
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 11,
+          "redInterval": [
+            3.3542976480352406e-05,
+            3.354297648035291e-05
+          ],
+          "independentQuadratureRed": 3.354297648035265e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3862,
+            "visibleArea": 0.062465209960937504,
+            "sheetArea": 0.265,
+            "mean": 1.4269111736738773e-05,
+            "se": 2.011202070435572e-07
+          },
+          "normalizedAreaDifference": 1.6940658945086007e-21
+        },
+        {
+          "source": "print-paper",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 19,
+          "redInterval": [
+            0.0005667309590585446,
+            0.0005667309590585807
+          ],
+          "independentQuadratureRed": 0.0005667309590585628,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2727,
+            "visibleArea": 0.56111220703125,
+            "sheetArea": 3.3712,
+            "mean": 2.5225635210447145e-05,
+            "se": 4.524006369868105e-07
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "print-clay",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 13,
+          "redInterval": [
+            0.0002942985035874052,
+            0.0002942985035874235
+          ],
+          "independentQuadratureRed": 0.00029429850358741436,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3625,
+            "visibleArea": 0.4212646484375,
+            "sheetArea": 1.904,
+            "mean": 1.9916216066746584e-05,
+            "se": 2.953022638880354e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-ink",
+          "receiver": "window-below",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 13,
+          "redInterval": [
+            1.5106009820778589e-05,
+            1.5106009820778967e-05
+          ],
+          "independentQuadratureRed": 1.5106009820778777e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5785,
+            "visibleArea": 0.155641357421875,
+            "sheetArea": 0.44079999999999997,
+            "mean": 6.469292959042562e-06,
+            "se": 6.864050910114774e-08
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "east-wall",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 7,
+          "triangles": 14,
+          "maxDegree": 13,
+          "redInterval": [
+            0.0006353230122177336,
+            0.000635323012217777
+          ],
+          "independentQuadratureRed": 0.0006353230122177555,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 640,
+            "visibleArea": 1.286328125,
+            "sheetArea": 32.93,
+            "mean": 3.7177743706673766e-05,
+            "se": 1.4963478920078391e-06
+          },
+          "normalizedAreaDifference": 1.3552527156068805e-20
+        },
+        {
+          "source": "bench-seat-left",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 14,
+          "redInterval": [
+            9.440151300538177e-05,
+            9.44015130053976e-05
+          ],
+          "independentQuadratureRed": 9.440151300538968e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.078,
+            "sheetArea": 0.078,
+            "mean": 8.16301338714514e-06,
+            "se": 8.677104950666823e-09
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 12,
+          "redInterval": [
+            6.440627407364477e-06,
+            6.440627407364589e-06
+          ],
+          "independentQuadratureRed": 6.440627407364532e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 1958,
+            "visibleArea": 0.0316693115234375,
+            "sheetArea": 0.265,
+            "mean": 2.738172233410421e-06,
+            "se": 5.8223963771810126e-08
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-paper",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 17,
+          "redInterval": [
+            0.0004439060912473732,
+            0.00044390609124741575
+          ],
+          "independentQuadratureRed": 0.00044390609124739467,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2632,
+            "visibleArea": 0.54156484375,
+            "sheetArea": 3.3712,
+            "mean": 1.8862553495496103e-05,
+            "se": 3.485456816448313e-07
+          },
+          "normalizedAreaDifference": 1.0164395367051604e-20
+        },
+        {
+          "source": "print-clay",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 12,
+          "redInterval": [
+            0.0002498560790017445,
+            0.000249856079001775
+          ],
+          "independentQuadratureRed": 0.00024985607900175974,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3583,
+            "visibleArea": 0.41638378906249995,
+            "sheetArea": 1.904,
+            "mean": 1.673274957549824e-05,
+            "se": 2.51263504550037e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-ink",
+          "receiver": "window-above",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 13,
+          "redInterval": [
+            1.2897938212707205e-05,
+            1.2897938212707806e-05
+          ],
+          "independentQuadratureRed": 1.2897938212707505e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5726,
+            "visibleArea": 0.15405400390625,
+            "sheetArea": 0.44079999999999997,
+            "mean": 5.475184927226476e-06,
+            "se": 5.861534725277491e-08
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "east-wall",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 12,
+          "redInterval": [
+            0.00092468603937778,
+            0.0009246860393778217
+          ],
+          "independentQuadratureRed": 0.0009246860393778009,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 622,
+            "visibleArea": 1.250150146484375,
+            "sheetArea": 32.93,
+            "mean": 5.305317043761399e-05,
+            "se": 2.0897011004040007e-06
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "bench-seat-left",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 3,
+          "triangles": 6,
+          "maxDegree": 16,
+          "redInterval": [
+            0.00017558838621084587,
+            0.00017558838621085454
+          ],
+          "independentQuadratureRed": 0.00017558838621085023,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.078,
+            "sheetArea": 0.078,
+            "mean": 1.5176620295326649e-05,
+            "se": 1.35347841716788e-08
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 9,
+          "redInterval": [
+            7.191904025374491e-06,
+            7.191904025375636e-06
+          ],
+          "independentQuadratureRed": 7.191904025375066e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 1714,
+            "visibleArea": 0.027722778320312502,
+            "sheetArea": 0.265,
+            "mean": 3.1057646287954745e-06,
+            "se": 7.101978450963478e-08
+          },
+          "normalizedAreaDifference": 1.2705494208814505e-21
+        },
+        {
+          "source": "print-clay",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 20,
+          "redInterval": [
+            0.00026715759514092554,
+            0.0002671575951409426
+          ],
+          "independentQuadratureRed": 0.00026715759514093406,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3561,
+            "visibleArea": 0.41382714843749996,
+            "sheetArea": 1.904,
+            "mean": 1.8157993143498927e-05,
+            "se": 2.8801848779069485e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-ink",
+          "receiver": "window-rear",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 19,
+          "redInterval": [
+            1.0228859852062132e-05,
+            1.0228859852063328e-05
+          ],
+          "independentQuadratureRed": 1.022885985206273e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5845,
+            "visibleArea": 0.15725561523437498,
+            "sheetArea": 0.44079999999999997,
+            "mean": 4.4303741870026e-06,
+            "se": 4.748616775211109e-08
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "east-wall",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 14,
+          "redInterval": [
+            0.0004621737191250836,
+            0.00046217371912509847
+          ],
+          "independentQuadratureRed": 0.0004621737191250911,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 646,
+            "visibleArea": 1.298387451171875,
+            "sheetArea": 32.93,
+            "mean": 2.7782223294536455e-05,
+            "se": 1.1457152383390439e-06
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "bench-seat-left",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 16,
+          "redInterval": [
+            3.5378026581993184e-05,
+            3.5378026581995874e-05
+          ],
+          "independentQuadratureRed": 3.537802658199453e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.078,
+            "sheetArea": 0.078,
+            "mean": 3.058415532916672e-06,
+            "se": 4.2951935267218036e-09
+          },
+          "normalizedAreaDifference": 4.235164736271502e-22
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 12,
+          "redInterval": [
+            7.874240356638517e-06,
+            7.874240356638843e-06
+          ],
+          "independentQuadratureRed": 7.87424035663868e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3823,
+            "visibleArea": 0.06183441162109375,
+            "sheetArea": 0.265,
+            "mean": 3.3090656569643116e-06,
+            "se": 4.7030409561176466e-08
+          },
+          "normalizedAreaDifference": 4.235164736271502e-22
+        },
+        {
+          "source": "print-paper",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 16,
+          "redInterval": [
+            0.00024156913518100088,
+            0.00024156913518101077
+          ],
+          "independentQuadratureRed": 0.00024156913518100578,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2677,
+            "visibleArea": 0.55082412109375,
+            "sheetArea": 3.3712,
+            "mean": 1.0515753393817127e-05,
+            "se": 1.8761893850381437e-07
+          },
+          "normalizedAreaDifference": 1.6940658945086007e-21
+        },
+        {
+          "source": "print-clay",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 11,
+          "redInterval": [
+            0.00012810820687216327,
+            0.00012810820687217492
+          ],
+          "independentQuadratureRed": 0.00012810820687216912,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3655,
+            "visibleArea": 0.4247509765625,
+            "sheetArea": 1.904,
+            "mean": 8.786891563085702e-06,
+            "se": 1.2869672571461738e-07
+          },
+          "normalizedAreaDifference": 1.6940658945086007e-21
+        },
+        {
+          "source": "print-ink",
+          "receiver": "window-front",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 12,
+          "redInterval": [
+            7.0730073035376734e-06,
+            7.073007303537916e-06
+          ],
+          "independentQuadratureRed": 7.073007303537794e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5636,
+            "visibleArea": 0.15163261718749999,
+            "sheetArea": 0.44079999999999997,
+            "mean": 2.9493254655993074e-06,
+            "se": 3.1862307117776477e-08
+          },
+          "normalizedAreaDifference": 4.235164736271502e-22
+        },
+        {
+          "source": "east-wall",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 14,
+          "triangles": 28,
+          "maxDegree": 12,
+          "redInterval": [
+            0.0003209090437670811,
+            0.0003209090437670996
+          ],
+          "independentQuadratureRed": 0.0003209090437670903,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 649,
+            "visibleArea": 1.3044171142578125,
+            "sheetArea": 32.93,
+            "mean": 2.725893249808412e-05,
+            "se": 1.0606487639020482e-06
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "bench-seat-left",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 3,
+          "triangles": 6,
+          "maxDegree": 12,
+          "redInterval": [
+            0.0001032681306317112,
+            0.0001032681306317129
+          ],
+          "independentQuadratureRed": 0.00010326813063171207,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 16384,
+            "visibleArea": 0.078,
+            "sheetArea": 0.078,
+            "mean": 1.2620842356252101e-05,
+            "se": 5.00812355306772e-09
+          },
+          "normalizedAreaDifference": 1.6940658945086007e-21
+        },
+        {
+          "source": "print-paper",
+          "receiver": "bench-seat-top",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 16,
+          "redInterval": [
+            0.0005002727975205562,
+            0.0005002727975205893
+          ],
+          "independentQuadratureRed": 0.000500272797520573,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2697,
+            "visibleArea": 0.55493935546875,
+            "sheetArea": 3.3712,
+            "mean": 3.87109669415465e-05,
+            "se": 7.826844054294655e-07
+          },
+          "normalizedAreaDifference": 1.3552527156068805e-20
+        },
+        {
+          "source": "print-clay",
+          "receiver": "bench-seat-top",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 13,
+          "redInterval": [
+            0.00036924921561839845,
+            0.0003692492156184493
+          ],
+          "independentQuadratureRed": 0.00036924921561842393,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3615,
+            "visibleArea": 0.4201025390625,
+            "sheetArea": 1.904,
+            "mean": 4.384093199719941e-05,
+            "se": 6.7434515212175e-07
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "print-ink",
+          "receiver": "bench-seat-top",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 12,
+          "redInterval": [
+            1.866818776871944e-05,
+            1.8668187768722437e-05
+          ],
+          "independentQuadratureRed": 1.8668187768720936e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5744,
+            "visibleArea": 0.15453828125,
+            "sheetArea": 0.44079999999999997,
+            "mean": 1.3853849874497598e-05,
+            "se": 1.496849015407383e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-seat-bottom",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "nativeCells": 3,
+          "triangles": 6,
+          "maxDegree": 17,
+          "redInterval": [
+            4.066905480639217e-05,
+            4.0669054806393595e-05
+          ],
+          "independentQuadratureRed": 4.066905480639289e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 239,
+            "visibleArea": 0.48036315917968747,
+            "sheetArea": 32.93,
+            "mean": 3.769681116136986e-06,
+            "se": 2.5837385585369064e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "bench-seat-bottom",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 19,
+          "redInterval": [
+            0.0001662685553393436,
+            0.00016626855533935956
+          ],
+          "independentQuadratureRed": 0.00016626855533935156,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3919,
+            "visibleArea": 0.06338714599609375,
+            "sheetArea": 0.265,
+            "mean": 0.0001255879811379932,
+            "se": 1.7732888327584623e-06
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-seat-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 6,
+          "triangles": 12,
+          "maxDegree": 22,
+          "redInterval": [
+            0.0030456992311234206,
+            0.003045699231123643
+          ],
+          "independentQuadratureRed": 0.003045699231123533,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 663,
+            "visibleArea": 1.3325555419921875,
+            "sheetArea": 32.93,
+            "mean": 0.00033150258899192057,
+            "se": 1.3763591323872253e-05
+          },
+          "normalizedAreaDifference": 1.0842021724855044e-19
+        },
+        {
+          "source": "print-paper",
+          "receiver": "bench-seat-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 9,
+          "redInterval": [
+            3.758821802975751e-05,
+            3.758821802976327e-05
+          ],
+          "independentQuadratureRed": 3.7588218029760404e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 563,
+            "visibleArea": 0.11584384765625,
+            "sheetArea": 3.3712,
+            "mean": 2.7012951983597248e-06,
+            "se": 1.2590901370274693e-07
+          },
+          "normalizedAreaDifference": 1.2705494208814505e-21
+        },
+        {
+          "source": "print-clay",
+          "receiver": "bench-seat-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 9,
+          "redInterval": [
+            3.245064014502975e-06,
+            3.2450640145030175e-06
+          ],
+          "independentQuadratureRed": 3.2450640145029967e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 329,
+            "visibleArea": 0.038233398437499996,
+            "sheetArea": 1.904,
+            "mean": 3.7097705084696026e-07,
+            "se": 2.4148241406699792e-08
+          },
+          "normalizedAreaDifference": 1.0587911840678754e-22
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-seat-front",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 9,
+          "redInterval": [
+            2.9763639838790985e-05,
+            2.976363983879245e-05
+          ],
+          "independentQuadratureRed": 2.9763639838791724e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 113,
+            "visibleArea": 0.2271173095703125,
+            "sheetArea": 32.93,
+            "mean": 3.5013456289720603e-06,
+            "se": 3.780456073614243e-07
+          },
+          "normalizedAreaDifference": 4.235164736271502e-22
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-seat-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 16,
+          "redInterval": [
+            0.00029442661683768784,
+            0.00029442661683771657
+          ],
+          "independentQuadratureRed": 0.00029442661683770226,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 408,
+            "visibleArea": 0.8200341796875,
+            "sheetArea": 32.93,
+            "mean": 2.867184420940525e-05,
+            "se": 1.5185276432817936e-06
+          },
+          "normalizedAreaDifference": 3.3881317890172014e-21
+        },
+        {
+          "source": "print-paper",
+          "receiver": "bench-seat-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 18,
+          "redInterval": [
+            0.002836886903663173,
+            0.002836886903663414
+          ],
+          "independentQuadratureRed": 0.0028368869036632946,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2719,
+            "visibleArea": 0.55946611328125,
+            "sheetArea": 3.3712,
+            "mean": 0.00021925901888519297,
+            "se": 4.017292521106785e-06
+          },
+          "normalizedAreaDifference": 5.421010862427522e-20
+        },
+        {
+          "source": "print-clay",
+          "receiver": "bench-seat-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 15,
+          "redInterval": [
+            0.001414094949923384,
+            0.0014140949499234963
+          ],
+          "independentQuadratureRed": 0.0014140949499234405,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3597,
+            "visibleArea": 0.4180107421875,
+            "sheetArea": 1.904,
+            "mean": 0.00016598135193956283,
+            "se": 2.4919400690258644e-06
+          },
+          "normalizedAreaDifference": 5.421010862427522e-20
+        },
+        {
+          "source": "print-ink",
+          "receiver": "bench-seat-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 14,
+          "redInterval": [
+            7.06455810426115e-05,
+            7.064558104261315e-05
+          ],
+          "independentQuadratureRed": 7.064558104261235e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5675,
+            "visibleArea": 0.152681884765625,
+            "sheetArea": 0.44079999999999997,
+            "mean": 5.1826368779365364e-05,
+            "se": 5.604194348946713e-07
+          },
+          "normalizedAreaDifference": 2.0328790734103208e-20
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-left-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 14,
+          "redInterval": [
+            0.00012663132785236075,
+            0.00012663132785237604
+          ],
+          "independentQuadratureRed": 0.00012663132785236853,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 375,
+            "visibleArea": 0.7537078857421875,
+            "sheetArea": 32.93,
+            "mean": 6.476377492693263e-05,
+            "se": 3.4115623888058943e-06
+          },
+          "normalizedAreaDifference": 6.776263578034403e-20
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "bench-left-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 11,
+          "redInterval": [
+            2.9414447157366337e-05,
+            2.9414447157366778e-05
+          ],
+          "independentQuadratureRed": 2.941444715736655e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3938,
+            "visibleArea": 0.06369445800781251,
+            "sheetArea": 0.265,
+            "mean": 0.00010992961928790715,
+            "se": 1.5278700069166869e-06
+          },
+          "normalizedAreaDifference": 1.3552527156068805e-20
+        },
+        {
+          "source": "print-paper",
+          "receiver": "bench-left-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 22,
+          "redInterval": [
+            0.00013445750538581544,
+            0.00013445750538583435
+          ],
+          "independentQuadratureRed": 0.00013445750538582492,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2677,
+            "visibleArea": 0.55082412109375,
+            "sheetArea": 3.3712,
+            "mean": 5.0509527639513096e-05,
+            "se": 9.057662886614684e-07
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "print-clay",
+          "receiver": "bench-left-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 16,
+          "redInterval": [
+            6.516498140595409e-05,
+            6.516498140595976e-05
+          ],
+          "independentQuadratureRed": 6.516498140595692e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3587,
+            "visibleArea": 0.4168486328125,
+            "sheetArea": 1.904,
+            "mean": 3.779872215981924e-05,
+            "se": 5.611638358502883e-07
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "print-ink",
+          "receiver": "bench-left-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 15,
+          "redInterval": [
+            4.072301879603735e-06,
+            4.072301879603901e-06
+          ],
+          "independentQuadratureRed": 4.072301879603817e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5794,
+            "visibleArea": 0.15588349609375,
+            "sheetArea": 0.44079999999999997,
+            "mean": 1.5089636860460434e-05,
+            "se": 1.5950682085548047e-07
+          },
+          "normalizedAreaDifference": 1.6940658945086007e-21
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-left-leg-front",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 9,
+          "redInterval": [
+            4.0809715885517406e-06,
+            4.080971588551941e-06
+          ],
+          "independentQuadratureRed": 4.0809715885518405e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 119,
+            "visibleArea": 0.2391766357421875,
+            "sheetArea": 32.93,
+            "mean": 2.006915068941688e-06,
+            "se": 2.1704313226195221e-07
+          },
+          "normalizedAreaDifference": 4.235164736271502e-22
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-left-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 6,
+          "triangles": 12,
+          "maxDegree": 14,
+          "redInterval": [
+            3.799050140870086e-05,
+            3.799050140870213e-05
+          ],
+          "independentQuadratureRed": 3.7990501408701506e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 413,
+            "visibleArea": 0.8300836181640625,
+            "sheetArea": 32.93,
+            "mean": 1.850850292889331e-05,
+            "se": 9.789534546523356e-07
+          },
+          "normalizedAreaDifference": 3.3881317890172014e-21
+        },
+        {
+          "source": "print-paper",
+          "receiver": "bench-left-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 25,
+          "redInterval": [
+            0.000354384427048946,
+            0.00035438442704897573
+          ],
+          "independentQuadratureRed": 0.00035438442704896093,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2687,
+            "visibleArea": 0.55288173828125,
+            "sheetArea": 3.3712,
+            "mean": 0.000134196982235613,
+            "se": 2.583254333516701e-06
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-clay",
+          "receiver": "bench-left-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 17,
+          "redInterval": [
+            0.00017336214878599612,
+            0.00017336214878601783
+          ],
+          "independentQuadratureRed": 0.00017336214878600702,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3555,
+            "visibleArea": 0.41312988281249996,
+            "sheetArea": 1.904,
+            "mean": 9.970448851492191e-05,
+            "se": 1.534243125385285e-06
+          },
+          "normalizedAreaDifference": 2.710505431213761e-20
+        },
+        {
+          "source": "print-ink",
+          "receiver": "bench-left-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 16,
+          "redInterval": [
+            7.637980720242355e-06,
+            7.637980720242754e-06
+          ],
+          "independentQuadratureRed": 7.637980720242555e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5766,
+            "visibleArea": 0.15513017578125,
+            "sheetArea": 0.44079999999999997,
+            "mean": 2.8097608680263444e-05,
+            "se": 3.0184958065948686e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-paper",
+          "receiver": "bench-right-leg-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "nativeCells": 3,
+          "triangles": 6,
+          "maxDegree": 17,
+          "redInterval": [
+            6.39479527344567e-05,
+            6.394795273445957e-05
+          ],
+          "independentQuadratureRed": 6.394795273445814e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 1703,
+            "visibleArea": 0.35041220703125,
+            "sheetArea": 3.3712,
+            "mean": 2.427572969032854e-05,
+            "se": 6.218455891816397e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-clay",
+          "receiver": "bench-right-leg-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "nativeCells": 3,
+          "triangles": 6,
+          "maxDegree": 15,
+          "redInterval": [
+            3.40562846496198e-05,
+            3.405628464962232e-05
+          ],
+          "independentQuadratureRed": 3.405628464962106e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2863,
+            "visibleArea": 0.3327119140625,
+            "sheetArea": 1.904,
+            "mean": 1.9363568388730692e-05,
+            "se": 3.496703706997148e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-ink",
+          "receiver": "bench-right-leg-left",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 12,
+          "redInterval": [
+            4.7629933167222256e-07,
+            4.762993316722308e-07
+          ],
+          "independentQuadratureRed": 4.762993316722267e-07,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3688,
+            "visibleArea": 0.099223046875,
+            "sheetArea": 0.44079999999999997,
+            "mean": 1.7157194196381436e-06,
+            "se": 2.9322038817595536e-08
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-right-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 6,
+          "triangles": 12,
+          "maxDegree": 20,
+          "redInterval": [
+            0.0005736756697393582,
+            0.0005736756697393934
+          ],
+          "independentQuadratureRed": 0.0005736756697393761,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 628,
+            "visibleArea": 1.26220947265625,
+            "sheetArea": 32.93,
+            "mean": 0.0002959146350679787,
+            "se": 1.2476376361406843e-05
+          },
+          "normalizedAreaDifference": 1.0842021724855044e-19
+        },
+        {
+          "source": "print-paper",
+          "receiver": "bench-right-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 11,
+          "redInterval": [
+            1.3455687146652762e-05,
+            1.3455687146653077e-05
+          ],
+          "independentQuadratureRed": 1.3455687146652921e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 821,
+            "visibleArea": 0.16893037109375,
+            "sheetArea": 3.3712,
+            "mean": 5.01622012244408e-06,
+            "se": 1.9293519416452354e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-clay",
+          "receiver": "bench-right-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 10,
+          "redInterval": [
+            2.148595842911188e-06,
+            2.148595842911248e-06
+          ],
+          "independentQuadratureRed": 2.148595842911218e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 526,
+            "visibleArea": 0.061126953124999994,
+            "sheetArea": 1.904,
+            "mean": 1.2181160802928967e-06,
+            "se": 5.732841528322321e-08
+          },
+          "normalizedAreaDifference": 2.117582368135751e-22
+        },
+        {
+          "source": "print-ink",
+          "receiver": "bench-right-leg-right",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 9,
+          "redInterval": [
+            4.062683787833543e-08,
+            4.0626837878340246e-08
+          ],
+          "independentQuadratureRed": 4.062683787833785e-08,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 871,
+            "visibleArea": 0.023433642578124997,
+            "sheetArea": 0.44079999999999997,
+            "mean": 1.4770198720676155e-07,
+            "se": 5.7110613472887695e-09
+          },
+          "normalizedAreaDifference": 5.293955920339377e-23
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-right-leg-front",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 9,
+          "redInterval": [
+            1.5508856122521154e-05,
+            1.5508856122521913e-05
+          ],
+          "independentQuadratureRed": 1.5508856122521537e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 134,
+            "visibleArea": 0.269324951171875,
+            "sheetArea": 32.93,
+            "mean": 9.359266040362666e-06,
+            "se": 9.149041373323264e-07
+          },
+          "normalizedAreaDifference": 1.6940658945086007e-21
+        },
+        {
+          "source": "east-wall",
+          "receiver": "bench-right-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 20,
+          "redInterval": [
+            0.00011254944521272747,
+            0.00011254944521273657
+          ],
+          "independentQuadratureRed": 0.00011254944521273206,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 375,
+            "visibleArea": 0.7537078857421875,
+            "sheetArea": 32.93,
+            "mean": 4.909405752069614e-05,
+            "se": 2.6577731542010623e-06
+          },
+          "normalizedAreaDifference": 2.0328790734103208e-20
+        },
+        {
+          "source": "print-paper",
+          "receiver": "bench-right-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 18,
+          "redInterval": [
+            0.0004891561805810225,
+            0.0004891561805810465
+          ],
+          "independentQuadratureRed": 0.0004891561805810345,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2764,
+            "visibleArea": 0.568725390625,
+            "sheetArea": 3.3712,
+            "mean": 0.00019100817387504712,
+            "se": 3.3429238319032966e-06
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-clay",
+          "receiver": "bench-right-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 15,
+          "redInterval": [
+            0.00022515200462896296,
+            0.00022515200462899126
+          ],
+          "independentQuadratureRed": 0.00022515200462897714,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3636,
+            "visibleArea": 0.42254296874999997,
+            "sheetArea": 1.904,
+            "mean": 0.00013260960496538725,
+            "se": 1.9497883164464888e-06
+          },
+          "normalizedAreaDifference": 2.710505431213761e-20
+        },
+        {
+          "source": "print-ink",
+          "receiver": "bench-right-leg-back",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 12,
+          "redInterval": [
+            1.323972213311708e-05,
+            1.3239722133118348e-05
+          ],
+          "independentQuadratureRed": 1.3239722133117712e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5779,
+            "visibleArea": 0.15547993164062499,
+            "sheetArea": 0.44079999999999997,
+            "mean": 4.8895027232257334e-05,
+            "se": 5.184034385886567e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 11,
+          "redInterval": [
+            1.9977907400209652e-07,
+            1.9977907400210692e-07
+          ],
+          "independentQuadratureRed": 1.997790740021025e-07,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5,
+            "visibleArea": 0.0100494384765625,
+            "sheetArea": 32.93,
+            "mean": 6.282327629316618e-09,
+            "se": 3.249765596670783e-09
+          },
+          "normalizedAreaDifference": 4.1359030627651384e-23
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 11,
+          "redInterval": [
+            1.0622720737133218e-07,
+            1.062272073713376e-07
+          ],
+          "independentQuadratureRed": 1.0622720737133604e-07,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2,
+            "visibleArea": 0.004019775390625,
+            "sheetArea": 32.93,
+            "mean": 3.6965583379564718e-09,
+            "se": 2.6189534955042244e-09
+          },
+          "normalizedAreaDifference": 6.038418471637102e-23
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-clay",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 11,
+          "redInterval": [
+            3.7387004828359236e-08,
+            3.7387004828360685e-08
+          ],
+          "independentQuadratureRed": 3.738700482836057e-08,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2,
+            "visibleArea": 0.004019775390625,
+            "sheetArea": 32.93,
+            "mean": 2.0475346792341834e-09,
+            "se": 1.4877181452379824e-09
+          },
+          "normalizedAreaDifference": 4.9217246446905147e-23
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-clay",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 3,
+          "triangles": 6,
+          "maxDegree": 11,
+          "redInterval": [
+            1.6108929285208348e-07,
+            1.6108929285208968e-07
+          ],
+          "independentQuadratureRed": 1.6108929285208703e-07,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5,
+            "visibleArea": 0.0100494384765625,
+            "sheetArea": 32.93,
+            "mean": 9.092642958205741e-09,
+            "se": 4.7059605319834826e-09
+          },
+          "normalizedAreaDifference": 3.639594695233322e-23
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-ink",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 3,
+          "triangles": 6,
+          "maxDegree": 11,
+          "redInterval": [
+            1.8164881565657244e-08,
+            1.8164881565657892e-08
+          ],
+          "independentQuadratureRed": 1.8164881565657502e-08,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 7,
+            "visibleArea": 0.0140692138671875,
+            "sheetArea": 32.93,
+            "mean": 1.0033460939349183e-08,
+            "se": 4.637186109900736e-09
+          },
+          "normalizedAreaDifference": 3.474158572722716e-23
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-ink",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 4,
+          "triangles": 8,
+          "maxDegree": 19,
+          "redInterval": [
+            0.00012479209378597053,
+            0.0001247920937859831
+          ],
+          "independentQuadratureRed": 0.0001247920937859768,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 657,
+            "visibleArea": 1.3204962158203124,
+            "sheetArea": 32.93,
+            "mean": 6.68742494519317e-05,
+            "se": 2.723536822671414e-06
+          },
+          "normalizedAreaDifference": 1.3552527156068805e-20
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "print-ink",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 14,
+          "redInterval": [
+            3.7701228910306905e-08,
+            3.770122891030883e-08
+          ],
+          "independentQuadratureRed": 3.7701228910307884e-08,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3131,
+            "visibleArea": 0.05064178466796875,
+            "sheetArea": 0.265,
+            "mean": 1.3768059598592207e-07,
+            "se": 2.217284399742879e-09
+          },
+          "normalizedAreaDifference": 7.940933880509066e-23
+        },
+        {
+          "source": "east-wall",
+          "receiver": "window-slat-0",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 3,
+          "triangles": 6,
+          "maxDegree": 12,
+          "redInterval": [
+            1.9015501421889337e-05,
+            1.9015501421889734e-05
+          ],
+          "independentQuadratureRed": 1.9015501421889534e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 249,
+            "visibleArea": 0.5004620361328125,
+            "sheetArea": 32.93,
+            "mean": 2.0836244552618663e-06,
+            "se": 1.4743490337974807e-07
+          },
+          "normalizedAreaDifference": 4.235164736271502e-22
+        },
+        {
+          "source": "print-clay",
+          "receiver": "window-slat-0",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 18,
+          "redInterval": [
+            0.00012676804296289328,
+            0.00012676804296290627
+          ],
+          "independentQuadratureRed": 0.0001267680429628998,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3539,
+            "visibleArea": 0.41127050781249996,
+            "sheetArea": 1.904,
+            "mean": 1.4579470317451438e-05,
+            "se": 2.367559667290671e-07
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "print-ink",
+          "receiver": "window-slat-0",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 18,
+          "redInterval": [
+            4.4922667798376775e-06,
+            4.4922667798381535e-06
+          ],
+          "independentQuadratureRed": 4.492266779837915e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5800,
+            "visibleArea": 0.156044921875,
+            "sheetArea": 0.44079999999999997,
+            "mean": 3.3680992488356037e-06,
+            "se": 3.657491756988908e-08
+          },
+          "normalizedAreaDifference": 4.235164736271502e-22
+        },
+        {
+          "source": "floor",
+          "receiver": "window-slat-0",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 15,
+          "redInterval": [
+            9.12121042145393e-06,
+            9.12121042145417e-06
+          ],
+          "independentQuadratureRed": 9.12121042145405e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5,
+            "visibleArea": 0.01846923828125,
+            "sheetArea": 60.52,
+            "mean": 9.097892178965633e-07,
+            "se": 4.6234222576831846e-07
+          },
+          "normalizedAreaDifference": 2.117582368135751e-22
+        }
+      ]
+    },
+    {
+      "name": "rotated",
+      "sceneHash": "fec1aa046213ac4685b6ca82d4752bb3b8c0ffbd62428f1b0d09dc6652deb41b",
+      "rows": {
+        "zero": 142,
+        "missing curved aperture": 14,
+        "clear": 9,
+        "missing curved source": 3
+      },
+      "verifiedFullAreas": 5,
+      "slowAreaEvaluations": [
+        {
+          "source": "exterior-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "estimatedDegree": 169
+        },
+        {
+          "source": "window-below",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 67
+        },
+        {
+          "source": "window-above",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 78
+        },
+        {
+          "source": "window-front",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 59
+        }
+      ],
+      "maxNormalizedDifference": 6.776263578034403e-21,
+      "measurements": [
+        {
+          "source": "east-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 19,
+          "redInterval": [
+            9.21680423526269e-05,
+            9.216804235263441e-05
+          ],
+          "independentQuadratureRed": 9.216804235263067e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 672,
+            "visibleArea": 1.35064453125,
+            "sheetArea": 32.93,
+            "mean": 7.284338326410611e-06,
+            "se": 3.757696226422676e-07
+          },
+          "normalizedAreaDifference": 8.470329472543003e-22
+        },
+        {
+          "source": "bench-right-leg-left",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "nativeCells": 1,
+          "triangles": 1,
+          "maxDegree": 21,
+          "redInterval": [
+            5.0626896196837965e-06,
+            5.0626896196842065e-06
+          ],
+          "independentQuadratureRed": 5.0626896196840015e-06,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3875,
+            "visibleArea": 0.06267547607421875,
+            "sheetArea": 0.265,
+            "mean": 2.6771157085900503e-06,
+            "se": 5.004291107699379e-08
+          },
+          "normalizedAreaDifference": 0.0
+        },
+        {
+          "source": "east-wall",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "nativeCells": 14,
+          "triangles": 28,
+          "maxDegree": 12,
+          "redInterval": [
+            0.0003209090437670811,
+            0.0003209090437670996
+          ],
+          "independentQuadratureRed": 0.0003209090437670903,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 610,
+            "visibleArea": 1.226031494140625,
+            "sheetArea": 32.93,
+            "mean": 2.5491872790608653e-05,
+            "se": 1.024557717319469e-06
+          },
+          "normalizedAreaDifference": 6.776263578034403e-21
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 11,
+          "redInterval": [
+            1.9977907400209652e-07,
+            1.9977907400210692e-07
+          ],
+          "independentQuadratureRed": 1.997790740021025e-07,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 3,
+            "visibleArea": 0.0060296630859374995,
+            "sheetArea": 32.93,
+            "mean": 5.157079917007828e-09,
+            "se": 2.9815037556911545e-09
+          },
+          "normalizedAreaDifference": 4.1359030627651384e-23
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 11,
+          "redInterval": [
+            1.0622720737133218e-07,
+            1.062272073713376e-07
+          ],
+          "independentQuadratureRed": 1.0622720737133604e-07,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 6,
+            "visibleArea": 0.012059326171874999,
+            "sheetArea": 32.93,
+            "mean": 4.990404335023583e-09,
+            "se": 2.172614413814363e-09
+          },
+          "normalizedAreaDifference": 6.038418471637102e-23
+        }
+      ]
+    },
+    {
+      "name": "ceiling",
+      "sceneHash": "3007325df763147cb4edf6e4d9bc899ba246bb710bf97f8ff4f42e5c4a3d66ad",
+      "rows": {
+        "zero": 168
+      },
+      "verifiedFullAreas": 0,
+      "slowAreaEvaluations": [],
+      "maxNormalizedDifference": 0,
+      "measurements": []
+    },
+    {
+      "name": "blind",
+      "sceneHash": "a392a128806a9142e69e46b7d9612ab82e47d6bfc56d1652af0949d4aaa5c4ec",
+      "rows": {
+        "zero": 162,
+        "missing curved aperture": 21,
+        "clear": 6,
+        "missing curved source": 27
+      },
+      "verifiedFullAreas": 3,
+      "slowAreaEvaluations": [
+        {
+          "source": "exterior-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "estimatedDegree": 169
+        },
+        {
+          "source": "window-below",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 67
+        },
+        {
+          "source": "window-above",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 78
+        }
+      ],
+      "maxNormalizedDifference": 8.470329472543003e-22,
+      "measurements": [
+        {
+          "source": "east-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "nativeCells": 5,
+          "triangles": 10,
+          "maxDegree": 19,
+          "redInterval": [
+            9.21680423526269e-05,
+            9.216804235263441e-05
+          ],
+          "independentQuadratureRed": 9.216804235263067e-05,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 629,
+            "visibleArea": 1.2642193603515626,
+            "sheetArea": 32.93,
+            "mean": 6.5896830261355674e-06,
+            "se": 3.556242677648349e-07
+          },
+          "normalizedAreaDifference": 8.470329472543003e-22
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "nativeCells": 1,
+          "triangles": 2,
+          "maxDegree": 11,
+          "redInterval": [
+            1.9977907400209652e-07,
+            1.9977907400210692e-07
+          ],
+          "independentQuadratureRed": 1.997790740021025e-07,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 5,
+            "visibleArea": 0.0100494384765625,
+            "sheetArea": 32.93,
+            "mean": 6.655547274432866e-09,
+            "se": 3.6416157707942924e-09
+          },
+          "normalizedAreaDifference": 4.1359030627651384e-23
+        },
+        {
+          "source": "east-wall",
+          "receiver": "print-paper",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "nativeCells": 2,
+          "triangles": 4,
+          "maxDegree": 11,
+          "redInterval": [
+            1.0622720737133218e-07,
+            1.062272073713376e-07
+          ],
+          "independentQuadratureRed": 1.0622720737133604e-07,
+          "fullSheetPathReference": {
+            "samples": 16384,
+            "hits": 2,
+            "visibleArea": 0.004019775390625,
+            "sheetArea": 32.93,
+            "mean": 2.7128343579540366e-09,
+            "se": 2.0537447474243865e-09
+          },
+          "normalizedAreaDifference": 6.038418471637102e-23
+        }
+      ]
+    },
+    {
+      "name": "crowded",
+      "sceneHash": "54faf50930317ae89e4078ffd5c88b5ffaf2933cee8b1d46a2dd0a906c7799b0",
+      "rows": {
+        "zero": 193,
+        "missing curved aperture": 20,
+        "missing curved source": 54,
+        "clear": 3
+      },
+      "verifiedFullAreas": 0,
+      "slowAreaEvaluations": [
+        {
+          "source": "exterior-wall",
+          "receiver": "floor",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "estimatedDegree": 169
+        },
+        {
+          "source": "window-below",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 60
+        },
+        {
+          "source": "window-above",
+          "receiver": "exterior-wall",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "estimatedDegree": 76
+        }
+      ],
+      "maxNormalizedDifference": 0,
+      "measurements": []
+    }
+  ]
+}

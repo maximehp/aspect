@@ -1,0 +1,220 @@
+{
+  "units": "synthetic model units",
+  "thresholds": [
+    1.998,
+    2,
+    2.002
+  ],
+  "runs": [
+    {
+      "degree": 5,
+      "h": 0.004,
+      "crossing": 0.0703658152032781,
+      "gap": 0.202244799844848,
+      "afterGap": 0.2388351855869988,
+      "initialCounts": [
+        1,
+        1,
+        1
+      ],
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "afterCounts": [
+        2,
+        2,
+        2
+      ],
+      "cutUpper": 1.9966327286709606,
+      "periodicSeamUpper": 1.7851339423478754,
+      "rightVy": 0.24424248170424434,
+      "leftVy": -0.0002380635692093737,
+      "initialActive": 9,
+      "splitActive": 231,
+      "afterActive": 231,
+      "mass": 422.42951349240474,
+      "massError": 0,
+      "externalMomentumY": 1.740778870196726,
+      "maxMomentumError": 7.678746527517433e-12,
+      "coefficientBytes": 7392,
+      "interactionTableBytes": 548008,
+      "orderedProducts": 22795,
+      "meanTickMs": 1.0749192000000003,
+      "elapsedMs": 102.495542
+    },
+    {
+      "degree": 7,
+      "h": 0.004,
+      "crossing": 0.05619093507061181,
+      "gap": 0.34691506035331954,
+      "afterGap": 0.47347838104078216,
+      "initialCounts": [
+        1,
+        1,
+        1
+      ],
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "afterCounts": [
+        2,
+        2,
+        2
+      ],
+      "cutUpper": 1.9877029629339393,
+      "periodicSeamUpper": 1.7842371269472532,
+      "rightVy": 0.2434971663529403,
+      "leftVy": -0.0000221474480352742,
+      "initialActive": 9,
+      "splitActive": 575,
+      "afterActive": 575,
+      "mass": 422.42951349240474,
+      "massError": 0,
+      "externalMomentumY": 1.7408328041180934,
+      "maxMomentumError": 1.893374346195742e-11,
+      "coefficientBytes": 18400,
+      "interactionTableBytes": 3416856,
+      "orderedProducts": 142273,
+      "meanTickMs": 5.758079159999999,
+      "elapsedMs": 341.78975
+    },
+    {
+      "degree": 9,
+      "h": 0.004,
+      "crossing": 0.05608690144917905,
+      "gap": 0.33142293808424306,
+      "afterGap": 0.4487491951309285,
+      "initialCounts": [
+        1,
+        1,
+        1
+      ],
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "afterCounts": [
+        2,
+        2,
+        2
+      ],
+      "cutUpper": 1.9889612382781334,
+      "periodicSeamUpper": 1.784028054381427,
+      "rightVy": 0.2428432540834713,
+      "leftVy": 9.69759033696682e-7,
+      "initialActive": 9,
+      "splitActive": 1159,
+      "afterActive": 1159,
+      "mass": 422.42951349240474,
+      "massError": 0,
+      "externalMomentumY": 1.7408340122414152,
+      "maxMomentumError": 1.9263257655666166e-11,
+      "coefficientBytes": 37088,
+      "simplification": {
+        "initialPairs": 4,
+        "exactPairs": 579,
+        "savedPairs": 278,
+        "termBytes": 10008,
+        "densityBound": 0.0005113027817766653,
+        "speedBound": 0.0009981573014794913,
+        "nextGapError": 0.00012999918070200067,
+        "nextVyError": 0.000022444048663833316,
+        "partitionProbeError": 4.995931446316604e-11
+      },
+      "reversal": {
+        "time": 0.24000000000000019,
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "densityResidual": 5.178219771089007e-10
+      },
+      "interactionTableBytes": 13920104,
+      "orderedProducts": 579811,
+      "meanTickMs": 22.787231620000007,
+      "elapsedMs": 2201.646375
+    },
+    {
+      "degree": 9,
+      "h": 0.002,
+      "crossing": 0.05608855983747261,
+      "gap": 0.33142293818710455,
+      "afterGap": 0.4487491975938882,
+      "initialCounts": [
+        1,
+        1,
+        1
+      ],
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "afterCounts": [
+        2,
+        2,
+        2
+      ],
+      "cutUpper": 1.9889612384521396,
+      "periodicSeamUpper": 1.7840280546370788,
+      "rightVy": 0.2428432541497033,
+      "leftVy": 9.697850775424373e-7,
+      "initialActive": 9,
+      "splitActive": 1159,
+      "afterActive": 1159,
+      "mass": 422.42951349240474,
+      "massError": 0,
+      "externalMomentumY": 1.7408340124913697,
+      "maxMomentumError": 1.3282708266615373e-12,
+      "coefficientBytes": 37088,
+      "interactionTableBytes": 13920104,
+      "orderedProducts": 579811,
+      "meanTickMs": 21.994613319999957,
+      "elapsedMs": 2315.6462500000002
+    },
+    {
+      "degree": 11,
+      "h": 0.004,
+      "crossing": 0.056298418163176885,
+      "gap": 0.3336379718921493,
+      "afterGap": 0.45766958048935563,
+      "initialCounts": [
+        1,
+        1,
+        1
+      ],
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "afterCounts": [
+        2,
+        2,
+        2
+      ],
+      "cutUpper": 1.9891414975792137,
+      "periodicSeamUpper": 1.7843059065374494,
+      "rightVy": 0.2428898261631013,
+      "leftVy": 3.350707465850778e-8,
+      "initialActive": 9,
+      "splitActive": 1999,
+      "afterActive": 2027,
+      "mass": 422.42951349240474,
+      "massError": 0,
+      "externalMomentumY": 1.7408339679478388,
+      "maxMomentumError": 2.0517809673492593e-11,
+      "coefficientBytes": 65504,
+      "interactionTableBytes": 43482968,
+      "orderedProducts": 1811449,
+      "meanTickMs": 74.22908755999997,
+      "elapsedMs": 3930.7588750000004
+    }
+  ]
+}

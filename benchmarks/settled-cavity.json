@@ -1,0 +1,140 @@
+{
+  "oracle": "benchmarks/studio-paper-points.json",
+  "results": [
+    {
+      "sceneHash": "7c87d8b0a392ee75ef17fcd333908e056240d559884e5cf76f353cecea1f95db",
+      "p": [
+        0.25,
+        1.94,
+        -4.36
+      ],
+      "n": [
+        0,
+        0,
+        -1
+      ],
+      "paths": 4194304,
+      "reference": [
+        0.004323640565591051,
+        0.001831253892102903,
+        0.00039136696958505334
+      ],
+      "standardError": [
+        0.000038092580464407715,
+        0.000019437380312304127,
+        0.000006024074840764688
+      ],
+      "value": null,
+      "passed": false,
+      "reason": "The coupled settled field for this scene is unresolved."
+    },
+    {
+      "sceneHash": "fec1aa046213ac4685b6ca82d4752bb3b8c0ffbd62428f1b0d09dc6652deb41b",
+      "p": [
+        0.25,
+        1.94,
+        -4.36
+      ],
+      "n": [
+        0,
+        0,
+        -1
+      ],
+      "paths": 1048576,
+      "reference": [
+        0.004022287015879535,
+        0.0017082632306169895,
+        0.0003677206773257997
+      ],
+      "standardError": [
+        0.00007186861700773831,
+        0.00003638547236607879,
+        0.000011593377820469313
+      ],
+      "value": null,
+      "passed": false,
+      "reason": "The coupled settled field for this scene is unresolved."
+    },
+    {
+      "sceneHash": "3007325df763147cb4edf6e4d9bc899ba246bb710bf97f8ff4f42e5c4a3d66ad",
+      "p": [
+        0.25,
+        1.94,
+        -4.36
+      ],
+      "n": [
+        0,
+        0,
+        -1
+      ],
+      "paths": 1048576,
+      "reference": [
+        0.005843031086516033,
+        0.0021362125016588787,
+        0.000712200183528744
+      ],
+      "standardError": [
+        0.00006649079114244169,
+        0.000024048661136649348,
+        0.000010821822178923393
+      ],
+      "value": null,
+      "passed": false,
+      "reason": "The coupled settled field for this scene is unresolved."
+    },
+    {
+      "sceneHash": "a392a128806a9142e69e46b7d9612ab82e47d6bfc56d1652af0949d4aaa5c4ec",
+      "p": [
+        0.25,
+        1.94,
+        -4.36
+      ],
+      "n": [
+        0,
+        0,
+        -1
+      ],
+      "paths": 1048576,
+      "reference": [
+        0.003171200435762884,
+        0.0013019700432398925,
+        0.00027738014194657237
+      ],
+      "standardError": [
+        0.00006503147906492827,
+        0.000032256248613171585,
+        0.000010156092520051588
+      ],
+      "value": null,
+      "passed": false,
+      "reason": "The coupled settled field for this scene is unresolved."
+    },
+    {
+      "sceneHash": "54faf50930317ae89e4078ffd5c88b5ffaf2933cee8b1d46a2dd0a906c7799b0",
+      "p": [
+        -0.95,
+        1.94,
+        -4.36
+      ],
+      "n": [
+        0,
+        0,
+        -1
+      ],
+      "paths": 1048576,
+      "reference": [
+        0.0004881365789191779,
+        0.00018135469216898546,
+        0.00005309979503314321
+      ],
+      "standardError": [
+        0.00002773628219467857,
+        0.0000126579955999842,
+        0.00000483476261191373
+      ],
+      "value": null,
+      "passed": false,
+      "reason": "The coupled settled field for this scene is unresolved."
+    }
+  ]
+}

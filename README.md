@@ -1,37 +1,62 @@
-# 3D vector engine
+# Aspect · 3D vector engine
 
-A walkable room with one point lamp and independently tiltable blinds. Run `npm start` and open [the room](http://127.0.0.1:8736/). The server uses Python 3. The browser needs WebAssembly and WebGL 2. There are no package dependencies.
+Run `npm start` and open [the room](http://127.0.0.1:8736/). The viewer requires Canvas 2D, module workers and WebAssembly. Drag to look and use WASD to walk. Change the slat, floor, furniture arrangement or emitter in the room controls.
 
-Drag to look and use WASD to walk. The room opens with one slat. Change its fillet radius at a fixed angle, then enable **Animate slats** or add a second independently tilted slat. **Full blind** restores the nine-slat bank. Move the lamp slider to zero to darken the room. Choose **Reflected only** and switch the floor between red and cobalt to see the color of the floor on the plaster. The furniture layout is editable.
+The playable room publishes an image only when scene preparation derives a complete surface field. The ordinary illuminated studio currently reports an unresolved equilibrium. With the source off the entire studio settles to zero. A separate nonzero finite-emitter test changes the camera and displays 4K through the same renderer. Both operations perform zero additional physical integrations and equilibrium solves. [Browser measurements](benchmarks/settled-display.json)
 
-## Authoring the room
+The illuminated studio images are offline research comparisons. They show the candidate alongside the independent path reference, including a reflected-only view at the same exposure. The paper back belongs to the solve even though it is hidden from the camera. [Studio lamp](benchmarks/studio-response.png) · [Spatial ceiling](benchmarks/ceiling-response.png) · [Moved slat](benchmarks/rotated-response.png) · [Whole-boundary error](benchmarks/studio-residual.json) · [Independent cavity and aperture checks](benchmarks/studio-wall-return.json) · [Interior jump witnesses](benchmarks/studio-jumps.json)
 
-The room uses planar surfaces, rounded boxes and linear RGB material reflectances. Lengths are in metres. A rectangle has a center and two half-axes. A rounded box has a center, three orthonormal axes, three outer half-extents and a fillet radius. The single-slat control authors a 3.5 m × 340 mm × 90 mm solid with an adjustable 1–45 mm radius. The full blind uses 4 m × 226 mm × 24 mm slats with an initial 8 mm radius. The renderer derives its draw, shadow and transport representations from that solid. Shapes are immutable. Submit a replacement shape to move it or change its material. [Room definition](src/room.js) · [Rounded box](src/rounded-box.js)
-
-## How a frame gets its light
-
-The playable room rebuilds diffuse transport from the current pose. Rounded boxes contribute their planar faces, quarter cylinders and spherical octants. Each receiving surface carries its clipped lamp term and a continuous, adaptively represented reflected field. The same field participates in the next reflection and in the displayed image. The GPU integrates eligible angular apertures and colors horizontal runs of pixels. The independent path tracer provides a physical reference. [Transport equations and known errors](TRANSPORT.md) · [Room solver](src/diffuse-field.js) · [Acceptance record](OPEN_WORK.md)
-
-## Measuring it
-
-The [continuous motion benchmark](http://127.0.0.1:8736/motion.html) is the primary speed measurement. Choose one slat, two independent slats or two full blinds. A camera and its shadow-casting body travel together while the selected slats rotate and a separate solid moves near the bench. In the single-slat and two-slat replays, the radii also vary. Each of 120 successive 60 Hz simulation ticks goes through the normal scene API, equilibrium solve, camera update, full 4K draw and GPU readback. The page reports sustained finished frames per second, frame-time percentiles, missed work budgets and cold start. Expand **Mean moving-frame profile** for the additive breakdown through readback and the overlapping CPU work inside the exchange stage. A second pass advances game time at 60 Hz regardless of rendering speed and reports how many poses were shown or skipped. Choose four or eight additional moving solids to stress overlapping silhouettes and local contact shadows.
-
-The target is **1 ms for a complete moving frame at 4K**. The function-based room starts each pose from fresh lighting, transfer and visibility. Each replay uses the same renderer as the playable room. [Motion scene](src/motion-benchmark.js)
-
-To measure beyond readback, run the local server and launch a separate windowed Chrome with a fresh profile and remote debugging enabled on port 9222. With Python packages `websocket-client` and `Pillow` installed, run `python3 scripts/measure-presentation.py 4`. The positional argument selects 0, 4 or 8 extra moving solids. Block the optional optics module with `--exclude-optional-optics`. Use `--digest-frames` for a separate whole-image comparison. Add `--slats 1` or `--slats 2` to measure the individual slats. The script opens a benchmark tab, marks each finished 4K frame, matches captures to simulation ticks and reports start-to-swap median/p95 plus any missing pose IDs. Browser capture and marker drawing add overhead. The endpoint is Chrome’s frame-swap timestamp. Physical panel scanout requires a separate measurement. [Swap probe](scripts/measure-presentation.py) · [Chrome frame timestamp](https://chromedevtools.github.io/devtools-protocol/tot/Page/#type-ScreencastFrameMetadata)
-
-Select **3840 × 2160** and enable **Time GPU completion**. **Scene update** measures wall time from preparation start through visible-field reconstruction, camera visibility, upload and draw submission. **Finished frame** includes synchronous GPU readback. **Last edit to frame** starts at the input handler. Browser compositing and physical refresh are outside those timings. Expand **Last scene update profile** for the CPU breakdown. Source integration and reconstruction timings are reported separately. Scanline visibility can overlap the lighting solve. The work list records prior-revision timings, independent light probes, whole-image comparisons and remaining failures. [Room benchmark results](OPEN_WORK.md#propagated-spatial-variation-and-sparse-exchange)
-
-For an independent estimate of indirect radiance, run `node scripts/probe-light.mjs` for the bench underside or `node scripts/probe-light.mjs floor 2 2 back 24 262144` for a floor region. The arguments are surface id, two zero-based area indices, side, blind angle in degrees and path count. The probe reports linear RGB and standard errors using the mathematical fillet. It runs independently of the renderer. A final JSON argument accepts ordinary room edits. Reproduce the two-slat floor probe with `node scripts/probe-light.mjs floor 2 2 back 17.188733853924695 131072 '{"slats":1,"radius":0.044,"secondBlind":true,"secondRadius":0.033,"secondAngle":-0.4}'`. Authored angles in JSON are radians.
-
-Rebuild the modules with Zig from the repository root.
+## Reproducing the room studies
 
 ```sh
-zig cc -target wasm32-freestanding -O3 -mbulk-memory -ffreestanding -c src/function-transport.c -o /tmp/aspect-function.o
-zig wasm-ld --strip-debug --no-entry --export=compileLampEvents --export=lampReuse --export=lampEvents --export=lampBlockers --export=lampIntervals --export=transportRow --export=prepareTransport --export=transportBytes --export=buildRegions --export=__heap_base --export-memory -z stack-size=1048576 /tmp/aspect-function.o -o src/function-transport.wasm
-zig cc -target wasm32-freestanding -O3 -c src/fillet-kernel.c -o /tmp/aspect-fillet.o
+node scripts/check-physical-display.mjs
+node scripts/check-native-projection.mjs
+node scripts/check-physical-acceptance.mjs
+uv run --with numpy --with scipy --with mpmath python scripts/compile-studio-cavity.py /tmp/studio-cavity.json.gz
+node scripts/check-physical-room.mjs 256 1024 '{"slats":1}' /tmp/aspect-room --reference benchmarks/studio-response.json --cavity /tmp/studio-cavity.json.gz > /tmp/aspect-room.json
+python3 scripts/compare-physical-room.py /tmp/aspect-room /tmp/aspect-room.json /tmp/aspect-room.png
+python3 scripts/check-studio-jumps.py
+uv run --with numpy --with scipy python scripts/check-studio-wall.py
+uv run --with numpy --with scipy --with mpmath python scripts/check-lamp-projections.py
+node scripts/check-studio-residual.mjs --paper-points
+node scripts/check-studio-residual.mjs
+```
+
+The browser check uses the running local server and Chrome. The image comparison verifies the scene signature, compressed reference checksum, surface counts and direct lighting. The residual check covers both sides of each sheet and the true flats, cylinders and spherical corners of each slat. The settled moving 4K target remains open. [Transport derivations](TRANSPORT.md) · [Open work and acceptance history](OPEN_WORK.md)
+
+Rebuild the included camera scan converter with Zig.
+
+```sh
+zig cc -target wasm32-freestanding -O3 -ffreestanding -c src/fillet-kernel.c -o /tmp/aspect-fillet.o
 zig wasm-ld --strip-debug --no-entry --export=renderRuns --export=__heap_base --export-memory -z stack-size=262144 /tmp/aspect-fillet.o -o src/fillet-kernel.wasm
 ```
+
+The finite lamp and spatial-ceiling checks at the hidden paper use the exact finite source domains and directed scalar arithmetic. The study records the separate source contributions and the full-room path uncertainty. The following commands reproduce the five input cases. [Source input](benchmarks/studio-curved-paper.json) · [Curved domain comparisons](benchmarks/studio-curved-domains.json)
+
+```sh
+node scripts/studio-lamp-areas.mjs > /tmp/aspect-lamp-straight.json
+node scripts/studio-lamp-areas.mjs --curved-domains --full-reference > /tmp/aspect-lamp-curves.json
+node scripts/studio-lamp-areas.mjs --curved-domains --surface-supply > /tmp/aspect-emission.json
+uv run --with python-flint --with sympy --with scipy python scripts/check-studio-curved-weight.py /tmp/aspect-lamp-curves.json /tmp/aspect-lamp-straight.json /tmp/aspect-emission.json studio rotated ceiling blind crowded
+```
+
+## Fluid research
+
+Watch one continuous liquid bridge divide, push its right lobe or reverse the flow to reconnect it. The experiment advances a synthetic capillary fluid directly in Fourier coefficients. [Try liquid division](http://127.0.0.1:8736/water-study/division.html) · [Independent comparison and cost](FLUID.md#a-continuous-liquid-field-that-divides)
+
+Release the paddle into the returning wave at 6.60 s and follow the cork as it moves across the pool. The two readouts show the cork’s signed sideways displacement and water torque on the paddle. [Play the free release](http://127.0.0.1:8736/water-study/flow-map.html?release) · [Trajectories, torque and wall gap](FLUID.md#releasing-the-paddle-into-the-returning-wave)
+
+Follow the 10 cm paddle stroke to the far wall and back. In the 12 m pool, the reflection lifts an off-center cork about 1.4 mm near 8.9 s. The live readouts show total cork displacement and horizontal water force on the held paddle. [Try the returning wave](http://127.0.0.1:8736/water-study/flow-map.html?echo) · [Independent 3D comparison](FLUID.md#the-far-wall-return-and-the-off-center-cork)
+
+Run the 10 cm mixed paddle stroke in a 12 m × 5 m × 2 m pool. The plan view shows waves spreading across the width, and the lengthwise section shows the finite paddle stroke. The quiet-water control uses the same release. [Open the paddle pool](http://127.0.0.1:8736/water-study/flow-map.html?pool) · [Validation and limits](FLUID.md#a-10-cm-paddle-stroke-in-the-12-m-pool)
+
+The moving-solid experiment derives a material map and reciprocal body impulse from a supplied submerged polygon. With the server running, open the tank and select **Run experiment**. Try the quiet-water control to compare the release impulse. [Open the interactive tank](http://127.0.0.1:8736/water-study/flow-map.html) · [Results and limits](FLUID.md#a-moving-solid-changes-a-continuous-material-map)
+
+The material-independent design asks which functions of the current motion and forcing suffice to predict later forces, flows and changes of connectivity. It includes a family of forced 3D flows with an exact constant-work update and a lower bound on the information an arbitrary fluid can carry. [Mathematics of the fluid state](FLUID.md)
+
+The particle-free shear module advances a prescribed force and returns velocity anywhere in the supported flow. Run `node scripts/stress-fluid-shear.mjs` for the accuracy checks and timed grid comparison. [Module and benchmark results](FLUID.md#runnable-shear-module)
+
+The new water candidate carries thin interfaces as functions of distance and derives pressure, motion and surface traction from one material energy. The research notes include the evolving neck, a 3D cost comparison and the open requirements for a playable engine. [Fluid design and reproducible checks](WATER.md#a-fluid-made-of-continuous-density-and-momentum)
 
 ## Two-tuft fur study
 

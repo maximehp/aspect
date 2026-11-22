@@ -1,0 +1,388 @@
+{
+  "pool_m": [
+    12,
+    5,
+    2
+  ],
+  "cork_xz_m": [
+    8.4,
+    3.55
+  ],
+  "stroke_m": 0.1,
+  "paddle_held_from_s": 0.72,
+  "end_s": 10.8,
+  "comparison_bin_s": 0.03,
+  "echo_definition": "12 m pool minus same stroke, observer and body positions in 24 m pool",
+  "reference": "Quadratic tetrahedra, 0.015 s, 3 poses, mesh multiplier 0.52",
+  "aspect": "1990 paddle panels, 503/998 surface modes in 12/24 m, 5 poses, 0.01 s",
+  "return_window_s": [
+    3.5,
+    9.5
+  ],
+  "records": {
+    "reference": {
+      "drive_peak_abs_common_bin": {
+        "force_x": 481.23813449999255,
+        "force_y": 278.537548136247,
+        "torque": 8.287234595869245
+      },
+      "native_peak_horizontal_N": 482.20108218403726,
+      "held_peak_abs_horizontal_3p5_to_9p5_N": 2.393170755640808,
+      "far_wall_peak_abs_horizontal_3p5_to_9p5_N": 2.035602632698949,
+      "wall_crest": {
+        "mm": 1.3654926592869274,
+        "s": 3.96
+      },
+      "near_paddle_return_trough": {
+        "mm": -0.4956119669370982,
+        "s": 7.08
+      },
+      "cork_return_crest": {
+        "mm": 1.3732776708716703,
+        "s": 8.91
+      },
+      "total_peak_abs_cork_mm": 3.1043846058637934,
+      "drive_load_relative_rms": {
+        "force_x": 0.0,
+        "force_y": 0.0,
+        "torque": 0.0
+      },
+      "return_relative_rms": {
+        "near": 0.0,
+        "across": 0.0,
+        "wall": 0.0,
+        "cork_water": 0.0,
+        "cork": 0.0,
+        "force_x": 0.0
+      }
+    },
+    "aspect": {
+      "drive_peak_abs_common_bin": {
+        "force_x": 496.14782322649376,
+        "force_y": 285.0794051418762,
+        "torque": 9.046396792026798
+      },
+      "native_peak_horizontal_N": 497.7732979938839,
+      "held_peak_abs_horizontal_3p5_to_9p5_N": 2.41694701047267,
+      "far_wall_peak_abs_horizontal_3p5_to_9p5_N": 2.0718762129022315,
+      "wall_crest": {
+        "mm": 1.38074498382656,
+        "s": 3.9899999999999998
+      },
+      "near_paddle_return_trough": {
+        "mm": -0.4994833751182262,
+        "s": 6.989999999999999
+      },
+      "cork_return_crest": {
+        "mm": 1.3786328948390953,
+        "s": 8.91
+      },
+      "total_peak_abs_cork_mm": 3.134174636200652,
+      "drive_load_relative_rms": {
+        "force_x": 0.025341868761843557,
+        "force_y": 0.016875818025761404,
+        "torque": 0.12613853085180737
+      },
+      "return_relative_rms": {
+        "near": 0.022220526444568893,
+        "across": 0.018809345149201948,
+        "wall": 0.027648497348371413,
+        "cork_water": 0.01654229447360802,
+        "cork": 0.0162437757737449,
+        "force_x": 0.018846213621001143
+      }
+    },
+    "previous": {
+      "drive_peak_abs_common_bin": {
+        "force_x": 2982.716686080238,
+        "force_y": 1363.5527114415756,
+        "torque": 621.6409221788946
+      },
+      "native_peak_horizontal_N": 2989.164593807055,
+      "held_peak_abs_horizontal_3p5_to_9p5_N": 15.437109589903038,
+      "far_wall_peak_abs_horizontal_3p5_to_9p5_N": 12.051691200703004,
+      "wall_crest": {
+        "mm": 5.095898331681926,
+        "s": 3.96
+      },
+      "near_paddle_return_trough": {
+        "mm": -2.090270598009426,
+        "s": 7.05
+      },
+      "cork_return_crest": {
+        "mm": 3.74245029950111,
+        "s": 8.879999999999999
+      },
+      "total_peak_abs_cork_mm": 5.2835704240944,
+      "drive_load_relative_rms": {
+        "force_x": 5.230745619871524,
+        "force_y": 3.97935792173224,
+        "torque": 147.24456451808808
+      },
+      "return_relative_rms": {
+        "near": 2.2116377779151213,
+        "across": 1.7704383070920355,
+        "wall": 1.229707974762874,
+        "cork_water": 1.712828193976434,
+        "cork": 1.8131687669411893,
+        "force_x": 5.968248504233951
+      }
+    },
+    "reference_mesh_065": {
+      "drive_peak_abs_common_bin": {
+        "force_x": 479.65964834435704,
+        "force_y": 278.1063417567244,
+        "torque": 8.017060807280249
+      },
+      "native_peak_horizontal_N": 480.6215809902286,
+      "held_peak_abs_horizontal_3p5_to_9p5_N": 2.3997289940947626,
+      "far_wall_peak_abs_horizontal_3p5_to_9p5_N": 2.0321606312724483,
+      "wall_crest": {
+        "mm": 1.3648543159910944,
+        "s": 3.96
+      },
+      "near_paddle_return_trough": {
+        "mm": -0.5028158242327005,
+        "s": 6.989999999999999
+      },
+      "cork_return_crest": {
+        "mm": 1.3453227982820894,
+        "s": 8.91
+      },
+      "total_peak_abs_cork_mm": 3.1053990177117896,
+      "drive_load_relative_rms": {
+        "force_x": 0.0032584646995821183,
+        "force_y": 0.002155393978301143,
+        "torque": 0.031610092147317324
+      },
+      "return_relative_rms": {
+        "near": 0.05064190713271699,
+        "across": 0.04152396861076527,
+        "wall": 0.017828542782095825,
+        "cork_water": 0.028425223953179257,
+        "cork": 0.02828518836969928,
+        "force_x": 0.002175238113867474
+      }
+    },
+    "reference_mesh_083": {
+      "drive_peak_abs_common_bin": {
+        "force_x": 477.8406655639041,
+        "force_y": 277.33479725141285,
+        "torque": 7.859192361455507
+      },
+      "native_peak_horizontal_N": 478.8253621098779,
+      "held_peak_abs_horizontal_3p5_to_9p5_N": 2.410560649717206,
+      "far_wall_peak_abs_horizontal_3p5_to_9p5_N": 2.0251066081255704,
+      "wall_crest": {
+        "mm": 1.363955139440693,
+        "s": 3.96
+      },
+      "near_paddle_return_trough": {
+        "mm": -0.5487681408447525,
+        "s": 6.93
+      },
+      "cork_return_crest": {
+        "mm": 1.3915642414221647,
+        "s": 8.879999999999999
+      },
+      "total_peak_abs_cork_mm": 3.094266015049353,
+      "drive_load_relative_rms": {
+        "force_x": 0.007657116761985224,
+        "force_y": 0.005346147018280864,
+        "torque": 0.05190049087556579
+      },
+      "return_relative_rms": {
+        "near": 0.07169443517366086,
+        "across": 0.04990500014285645,
+        "wall": 0.06976826373251353,
+        "cork_water": 0.042933911449946564,
+        "cork": 0.0378336106638381,
+        "force_x": 0.00570775070051208
+      }
+    },
+    "aspect_before_draft": {
+      "drive_peak_abs_common_bin": {
+        "force_x": 496.147823246785,
+        "force_y": 285.0794051171986,
+        "torque": 9.046396795225121
+      },
+      "native_peak_horizontal_N": 497.7732980057234,
+      "held_peak_abs_horizontal_3p5_to_9p5_N": 2.4169660527306513,
+      "far_wall_peak_abs_horizontal_3p5_to_9p5_N": 2.0718719416878937,
+      "wall_crest": {
+        "mm": 1.3807194365664535,
+        "s": 3.9899999999999998
+      },
+      "near_paddle_return_trough": {
+        "mm": -0.4994842122391977,
+        "s": 6.989999999999999
+      },
+      "cork_return_crest": {
+        "mm": 1.42666989297471,
+        "s": 8.91
+      },
+      "total_peak_abs_cork_mm": 3.38593506674832,
+      "drive_load_relative_rms": {
+        "force_x": 0.025341868724300543,
+        "force_y": 0.01687581810819608,
+        "torque": 0.1261385308447289
+      },
+      "return_relative_rms": {
+        "near": 0.022221231956586325,
+        "across": 0.018808522091113444,
+        "wall": 0.027635216144222277,
+        "cork_water": 0.016644692690144975,
+        "cork": 0.04154471348634307,
+        "force_x": 0.0188443195708616
+      }
+    },
+    "aspect_before_pressure_derivative": {
+      "drive_peak_abs_common_bin": {
+        "force_x": 499.2049998887391,
+        "force_y": 290.9228157448853,
+        "torque": 4.430426456553705
+      },
+      "native_peak_horizontal_N": 500.1019186342056,
+      "held_peak_abs_horizontal_3p5_to_9p5_N": 2.4169660527306736,
+      "far_wall_peak_abs_horizontal_3p5_to_9p5_N": 2.0718719416878972,
+      "wall_crest": {
+        "mm": 1.380719436566455,
+        "s": 3.9899999999999998
+      },
+      "near_paddle_return_trough": {
+        "mm": -0.4994842122391994,
+        "s": 6.989999999999999
+      },
+      "cork_return_crest": {
+        "mm": 1.4266698929747117,
+        "s": 8.91
+      },
+      "total_peak_abs_cork_mm": 3.385935066748319,
+      "drive_load_relative_rms": {
+        "force_x": 0.026534424730010074,
+        "force_y": 0.022322404709671374,
+        "torque": 0.47525207417166754
+      },
+      "return_relative_rms": {
+        "near": 0.022221231956587043,
+        "across": 0.018808522091113947,
+        "wall": 0.027635216144222582,
+        "cork_water": 0.01664469269014586,
+        "cork": 0.04154471348634454,
+        "force_x": 0.01884431957086211
+      }
+    },
+    "aspect_cutoff_8": {
+      "drive_peak_abs_common_bin": {
+        "force_x": 506.9788922304729,
+        "force_y": 294.99914746386605,
+        "torque": 3.869290071318023
+      },
+      "native_peak_horizontal_N": 508.0714593970607,
+      "held_peak_abs_horizontal_3p5_to_9p5_N": 2.4366122184547034,
+      "far_wall_peak_abs_horizontal_3p5_to_9p5_N": 2.092408575736752,
+      "wall_crest": {
+        "mm": 1.3763973201224173,
+        "s": 3.96
+      },
+      "near_paddle_return_trough": {
+        "mm": -0.5019066003140087,
+        "s": 6.989999999999999
+      },
+      "cork_return_crest": {
+        "mm": 1.4300122720625887,
+        "s": 8.91
+      },
+      "total_peak_abs_cork_mm": 3.405069983331451,
+      "drive_load_relative_rms": {
+        "force_x": 0.03951215435357394,
+        "force_y": 0.030468286636823924,
+        "torque": 0.5419982790333197
+      },
+      "return_relative_rms": {
+        "near": 0.02339098657258967,
+        "across": 0.022161840330447286,
+        "wall": 0.029490559066013868,
+        "cork_water": 0.0219137083653601,
+        "cork": 0.04653904429629768,
+        "force_x": 0.02931237409871197
+      }
+    }
+  },
+  "quiet_reference_max_abs": {
+    "force_x": 0.0,
+    "near": 0.0,
+    "across": 0.0,
+    "wall": 0.0,
+    "cork_water": 0.0,
+    "cork": 0.0,
+    "force_y": 0.0,
+    "torque": 0.0
+  },
+  "packed_runtime_max_abs_vs_full": {
+    "force_x": 5.19591981742451e-05,
+    "near": 7.46929178663952e-11,
+    "across": 1.4859999136144358e-10,
+    "wall": 2.1324914989233335e-10,
+    "cork_water": 1.0242279637265317e-10,
+    "cork": 1.0141406919968177e-10
+  },
+  "extended_control_24_minus_36_mm": {
+    "near": {
+      "max_abs": 0.04804328272882245,
+      "rms": 0.01636498477874718
+    },
+    "across": {
+      "max_abs": 0.026934368256538894,
+      "rms": 0.011582157467942727
+    },
+    "wall": {
+      "max_abs": 0.10606409420459194,
+      "rms": 0.04051708162437642
+    },
+    "cork_water": {
+      "max_abs": 0.098248402514291,
+      "rms": 0.02726518252023365
+    },
+    "cork": {
+      "max_abs": 0.08832959622240383,
+      "rms": 0.027308458360549098
+    }
+  },
+  "time-pose": {
+    "compared_with": "p2-12-.83",
+    "drive_load_relative_rms": {
+      "force_x": 0.00016815223524273938,
+      "force_y": 7.36636095586929e-05,
+      "torque": 0.00210995202740375
+    },
+    "peak_abs_drive": {
+      "force_x": 478.02614562247595,
+      "force_y": 277.29955998345355,
+      "torque": 7.855747249436122
+    },
+    "aspect_drive_load_relative_rms": {
+      "force_x": 0.033189777805266316,
+      "force_y": 0.022160816476568986,
+      "torque": 0.18579576563410552
+    }
+  },
+  "blade-fine": {
+    "compared_with": "p2-12-.52",
+    "drive_load_relative_rms": {
+      "force_x": 0.0036495276451175953,
+      "force_y": 0.002389981412102329,
+      "torque": 0.018560914234409143
+    },
+    "peak_abs_drive": {
+      "force_x": 483.37552954833,
+      "force_y": 279.6161360539538,
+      "torque": 8.409769781318044
+    },
+    "aspect_drive_load_relative_rms": {
+      "force_x": 0.021614715780822,
+      "force_y": 0.014527115817650973,
+      "torque": 0.10640965977289146
+    }
+  }
+}

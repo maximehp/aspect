@@ -1,0 +1,69 @@
+{
+  "exactTangent": {
+    "p": [
+      2.4,
+      0,
+      1.8
+    ],
+    "n": [
+      0.8,
+      0,
+      0.6
+    ]
+  },
+  "nearerThanOneDepthUlp": true,
+  "subNanometreCameraGap": true,
+  "edgeOnProjection": [
+    0,
+    4,
+    0,
+    -1
+  ],
+  "counts": [
+    {
+      "name": "studio",
+      "solidOwners": 1,
+      "segmentComparisons": 357,
+      "covered": 139,
+      "curvedFeaturePoints": 29,
+      "depthAndNormalChecks": 139,
+      "maxNativeDistanceError": 3.434752482434078e-16
+    },
+    {
+      "name": "rotated",
+      "solidOwners": 1,
+      "segmentComparisons": 357,
+      "covered": 113,
+      "curvedFeaturePoints": 36,
+      "depthAndNormalChecks": 113,
+      "maxNativeDistanceError": 3.642919299551295e-16
+    },
+    {
+      "name": "ceiling",
+      "solidOwners": 1,
+      "segmentComparisons": 357,
+      "covered": 139,
+      "curvedFeaturePoints": 29,
+      "depthAndNormalChecks": 139,
+      "maxNativeDistanceError": 3.434752482434078e-16
+    },
+    {
+      "name": "blind",
+      "solidOwners": 9,
+      "segmentComparisons": 3213,
+      "covered": 819,
+      "curvedFeaturePoints": 81,
+      "depthAndNormalChecks": 819,
+      "maxNativeDistanceError": 5.169475958410885e-16
+    },
+    {
+      "name": "crowded",
+      "solidOwners": 18,
+      "segmentComparisons": 6426,
+      "covered": 1449,
+      "curvedFeaturePoints": 180,
+      "depthAndNormalChecks": 1449,
+      "maxNativeDistanceError": 5.620504062164855e-16
+    }
+  ]
+}

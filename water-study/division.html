@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liquid division · Aspect</title>
+<link rel="stylesheet" href="./study.css"><link rel="stylesheet" href="./flow-map.css">
+<script type="module" src="./division-view.js"></script></head>
+<body><header class="mast"><div class="brand"><span class="mark" aria-hidden="true">≈</span>Aspect</div><span class="slash">/</span><span class="context">Material studies</span><a href="./flow-map.html?release" style="margin-left:auto;color:var(--green)">Paddle pool ↗</a></header>
+<main><div class="title-row"><div><h1>Liquid division</h1><p>A motionless bridge thins under capillary pressure. Compare the two lobes after a sideways impulse on the right.</p></div></div>
+<div class="workbench"><section class="view" aria-label="Liquid cross section"><canvas id="tank" aria-label="Central section of the three-dimensional liquid density"></canvas><div class="view-label" id="phase" role="status">Preparing liquid…</div>
+<div class="metrics"><div>Axial gap<strong id="gap">—</strong></div><div>Transverse speed · left / right<strong id="speed">—</strong></div></div></section>
+<aside><fieldset id="controls" disabled><legend>Liquid bridge</legend>
+<label for="forcing">After division</label><select id="forcing"><option value="kick">Impulse on right lobe</option><option value="quiet">No impulse</option><option value="reverse">Reverse the flow</option></select>
+<button class="primary" id="run">Run experiment</button><div class="pair"><button id="pause" disabled>Pause</button><button id="reset">Reset</button></div>
+<div class="timeline"><label for="time">Model time <output id="clock">0.000</output></label><input id="time" type="range" min="0" max="40" step="1" value="0"><div class="ticks"><span>Rest</span><span>Intervention at 0.120</span><span id="endTime">0.160</span></div></div></fieldset></aside></div>
+<div class="foot"><span><i class="water-dot"></i> Dense liquid phase</span><span>Central section · synthetic material units</span></div></main></body></html>

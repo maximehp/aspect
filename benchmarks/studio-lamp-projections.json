@@ -1,0 +1,183 @@
+[
+  {
+    "edits": {
+      "slats": 1
+    },
+    "cases": 402,
+    "orders": [
+      64,
+      128
+    ],
+    "maxObservedExcess": 1.0164395367051604e-19,
+    "coincidentQuadratics": [
+      {
+        "compiled": 3.0184935581335502e-05,
+        "finite": 3.01849355813354e-05,
+        "refinement": 3.3881317890172014e-20
+      }
+    ],
+    "exteriorToWindow": {
+      "window-below": {
+        "compiled": 0.012572362760669533,
+        "finite": 0.02040171017460802,
+        "refinement": 2.373980966302495e-09,
+        "bulk": 0.03125839437634915
+      },
+      "window-front": {
+        "compiled": 0.031074946355812132,
+        "finite": 0.04047667200291916,
+        "refinement": 2.1084012941144423e-14,
+        "bulk": 0.048835792873555176
+      },
+      "window-above": {
+        "compiled": 0.05391971132282392,
+        "finite": 0.06522656153799405,
+        "refinement": 6.462517152380295e-14,
+        "bulk": 0.06536414201384677
+      },
+      "window-rear": {
+        "compiled": 0.00021940512294106002,
+        "finite": 0.002496312726262122,
+        "refinement": 2.1138126545099877e-18,
+        "bulk": 0.01597968494970587
+      }
+    }
+  },
+  {
+    "edits": {
+      "slats": 1,
+      "angle": -0.8028514559173915
+    },
+    "cases": 443,
+    "orders": [
+      64,
+      128
+    ],
+    "maxObservedExcess": 1.0164395367051604e-19,
+    "coincidentQuadratics": [
+      {
+        "compiled": 3.0184935581335502e-05,
+        "finite": 3.01849355813354e-05,
+        "refinement": 3.3881317890172014e-20
+      }
+    ],
+    "exteriorToWindow": {
+      "window-below": {
+        "compiled": 0.020520047489930096,
+        "finite": 0.029382651030467402,
+        "refinement": 2.90962770834341e-10,
+        "bulk": 0.03125839437634915
+      },
+      "window-front": {
+        "compiled": 0.031074946355812132,
+        "finite": 0.04047667200291916,
+        "refinement": 2.1084012941144423e-14,
+        "bulk": 0.048835792873555176
+      },
+      "window-above": {
+        "compiled": 0.05387736143564637,
+        "finite": 0.06507507424059067,
+        "refinement": 1.2554356117665719e-14,
+        "bulk": 0.06536414201384677
+      },
+      "window-rear": {
+        "compiled": 0.00021940512294106002,
+        "finite": 0.002496312726262122,
+        "refinement": 2.1138126545099877e-18,
+        "bulk": 0.01597968494970587
+      }
+    }
+  },
+  {
+    "edits": {
+      "slats": 9
+    },
+    "cases": 1095,
+    "orders": [
+      64,
+      128
+    ],
+    "maxObservedExcess": 1.951563910473908e-18,
+    "coincidentQuadratics": [
+      {
+        "compiled": 0.0016533611740999223,
+        "finite": 0.0016533611740999204,
+        "refinement": 1.0408340855860843e-17
+      }
+    ],
+    "exteriorToWindow": {
+      "window-below": {
+        "compiled": 0.005795610961744445,
+        "finite": 0.013026109364860126,
+        "refinement": 2.262646000588021e-10,
+        "bulk": 0.03125839437634915
+      },
+      "window-front": {
+        "compiled": 0.03614128322514926,
+        "finite": 0.04583862180039243,
+        "refinement": 4.9967149052368894e-14,
+        "bulk": 0.0587982591175538
+      },
+      "window-above": {
+        "compiled": 0.05431466397405378,
+        "finite": 0.06562715222800371,
+        "refinement": 6.538276197917934e-14,
+        "bulk": 0.06576744107227855
+      },
+      "window-rear": {
+        "compiled": 0.00017974182682954865,
+        "finite": 0.0023092116049227536,
+        "refinement": 5.073150370823971e-18,
+        "bulk": 0.0176748902918544
+      }
+    }
+  },
+  {
+    "edits": {
+      "slats": 9,
+      "secondBlind": true,
+      "secondAngle": -0.87,
+      "floor": "blue",
+      "layout": "alternate"
+    },
+    "cases": 334,
+    "orders": [
+      64,
+      128
+    ],
+    "maxObservedExcess": 1.951563910473908e-18,
+    "coincidentQuadratics": [
+      {
+        "compiled": 0.0016533611740999223,
+        "finite": 0.0016533611740999204,
+        "refinement": 1.0408340855860843e-17
+      }
+    ],
+    "exteriorToWindow": {
+      "window-below": {
+        "compiled": 0.005795610961744445,
+        "finite": 0.013026109364860126,
+        "refinement": 2.262646000588021e-10,
+        "bulk": 0.03125839437634915
+      },
+      "window-front": {
+        "compiled": 0.03614128322514926,
+        "finite": 0.04583862180039243,
+        "refinement": 4.9967149052368894e-14,
+        "bulk": 0.0587982591175538
+      },
+      "window-above": {
+        "compiled": 0.05427470483766819,
+        "finite": 0.06548704749648578,
+        "refinement": 1.2770810533487541e-14,
+        "bulk": 0.06576744107227855
+      },
+      "window-rear": {
+        "compiled": 0.00017974182682954865,
+        "finite": 0.0023092116049227536,
+        "refinement": 5.073150370823971e-18,
+        "bulk": 0.0176748902918544
+      }
+    }
+  }
+]

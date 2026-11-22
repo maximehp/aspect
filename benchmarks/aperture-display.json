@@ -1,0 +1,197 @@
+{
+  "startup": {
+    "dimensions": "1852 × 1040",
+    "scene": "1063.80 ms"
+  },
+  "comparison": {
+    "total": {
+      "w": 256,
+      "h": 144,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+      "timings": {
+        "basis": 2.1999998092651367,
+        "assembly": 1082.4000000953674,
+        "solve": 50.799999713897705,
+        "packing": 1.3000001907348633
+      },
+      "elapsed": 1154.5999999046326,
+      "prepare": 1150,
+      "entries": 134157,
+      "unknowns": 567,
+      "residual": 6.097629789296973e-16,
+      "scaledResidual": 1.419468279193285e-15,
+      "words": 1146,
+      "meanAbsoluteByteError": 0.00001808449074074074,
+      "pixelsOverTwoBytes": 0,
+      "maxByteError": 1
+    },
+    "indirect": {
+      "w": 256,
+      "h": 144,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+      "timings": {
+        "basis": 0.9000000953674316,
+        "assembly": 958.0999999046326,
+        "solve": 36.59999990463257,
+        "packing": 0.5
+      },
+      "elapsed": 1006.2000002861023,
+      "prepare": 1004,
+      "entries": 134157,
+      "unknowns": 567,
+      "residual": 6.097629789296973e-16,
+      "scaledResidual": 1.419468279193285e-15,
+      "words": 1146,
+      "meanAbsoluteByteError": 0.00001808449074074074,
+      "pixelsOverTwoBytes": 0,
+      "maxByteError": 1
+    },
+    "ceiling-total": {
+      "w": 192,
+      "h": 108,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+      "timings": {
+        "basis": 0.7000002861022949,
+        "assembly": 889.5999999046326,
+        "solve": 40.09999990463257,
+        "packing": 0.3000001907348633
+      },
+      "elapsed": 934.0999999046326,
+      "prepare": 931.4000000953674,
+      "entries": 134157,
+      "unknowns": 567,
+      "residual": 3.6534243592793954e-16,
+      "scaledResidual": 1.6201214284700005e-15,
+      "words": 925,
+      "meanAbsoluteByteError": 0.000016075102880658438,
+      "pixelsOverTwoBytes": 0,
+      "maxByteError": 1
+    },
+    "ceiling-indirect": {
+      "w": 192,
+      "h": 108,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+      "timings": {
+        "basis": 0.5,
+        "assembly": 898.6999998092651,
+        "solve": 48.10000038146973,
+        "packing": 0.2999997138977051
+      },
+      "elapsed": 949.5999999046326,
+      "prepare": 948.3999996185303,
+      "entries": 134157,
+      "unknowns": 567,
+      "residual": 3.6534243592793954e-16,
+      "scaledResidual": 1.6201214284700005e-15,
+      "words": 925,
+      "meanAbsoluteByteError": 0,
+      "pixelsOverTwoBytes": 0,
+      "maxByteError": 0
+    }
+  },
+  "edits": [
+    {
+      "name": "zero lamp",
+      "nonzero": 0,
+      "w": 160,
+      "h": 90,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+      "timings": {
+        "basis": 0.5999999046325684,
+        "assembly": 904.4000000953674,
+        "solve": 45.59999990463257,
+        "packing": 0.40000009536743164
+      },
+      "elapsed": 953.5,
+      "prepare": 951.5,
+      "entries": 134157,
+      "unknowns": 567,
+      "residual": 6.097629789296973e-16,
+      "scaledResidual": 1.419468279193285e-15,
+      "words": 1146
+    },
+    {
+      "name": "rearranged cobalt room",
+      "nonzero": 14385,
+      "w": 160,
+      "h": 90,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+      "timings": {
+        "basis": 0.8000001907348633,
+        "assembly": 1275.3000001907349,
+        "solve": 48,
+        "packing": 0.5
+      },
+      "elapsed": 1328.6000003814697,
+      "prepare": 1325.8000001907349,
+      "entries": 137337,
+      "unknowns": 599,
+      "residual": 3.478929466835372e-16,
+      "scaledResidual": 1.5827275583745202e-15,
+      "words": 1347
+    }
+  ],
+  "replays": [
+    {
+      "slatStudy": 1,
+      "tick": 17,
+      "w": 3840,
+      "h": 2160,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+      "timings": {
+        "basis": 0.9000000953674316,
+        "assembly": 1493.2000002861023,
+        "solve": 83.69999980926514,
+        "packing": 0.6999998092651367
+      },
+      "elapsed": 1606.9000000953674,
+      "prepare": 1579.2000002861023,
+      "entries": 208179,
+      "unknowns": 737,
+      "residual": 4.626540167362401e-16,
+      "scaledResidual": 1.7715804837135913e-15,
+      "words": 1498
+    },
+    {
+      "slatStudy": 2,
+      "tick": 17,
+      "w": 3840,
+      "h": 2160,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+      "timings": {
+        "basis": 1,
+        "assembly": 1871.5999999046326,
+        "solve": 88.2000002861023,
+        "packing": 0.5999999046325684
+      },
+      "elapsed": 1992.4000000953674,
+      "prepare": 1962.0999999046326,
+      "entries": 251557,
+      "unknowns": 827,
+      "residual": 3.265735746741936e-16,
+      "scaledResidual": 2.1605837984943215e-15,
+      "words": 1708
+    },
+    {
+      "slatStudy": 0,
+      "tick": 17,
+      "w": 3840,
+      "h": 2160,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+      "timings": {
+        "basis": 4.600000381469727,
+        "assembly": 10727.799999713898,
+        "solve": 937.7000002861023,
+        "packing": 1.5999999046325684
+      },
+      "elapsed": 11724.599999904633,
+      "prepare": 11673.299999713898,
+      "entries": 1011303,
+      "unknowns": 2239,
+      "residual": 1.8989978678324527e-15,
+      "scaledResidual": 2.618586023361065e-15,
+      "words": 6144
+    }
+  ],
+  "errors": []
+}

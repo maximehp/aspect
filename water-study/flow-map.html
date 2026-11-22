@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flow map · Aspect</title>
+<link rel="stylesheet" href="./study.css"><link rel="stylesheet" href="./flow-map.css">
+<script type="module" src="./flow-map-view.js"></script>
+</head><body>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">≈</span>Aspect</div><span class="slash">/</span><span class="context">Material studies</span><a id="otherTank" href="?pool" style="margin-left:auto;color:var(--green);font-size:13px">12 m paddle pool ↗</a></header>
+<main>
+  <div class="title-row"><div><h1>Flow map</h1><p>Move the solid back to its starting point. Release it and see what the water remembers.</p></div></div>
+  <div class="workbench">
+    <section class="view" aria-label="Cross section of the wave tank">
+      <canvas id="tank" aria-label="A submerged solid, moving water surface, and lines showing the displacement of the liquid"></canvas>
+      <div class="view-label" id="phase" role="status">Preparing tank…</div>
+      <div id="gainLabel">Motion ×24</div>
+      <div class="metrics"><div>Fluid energy<strong id="energy">—</strong></div><div>Release impulse · x<strong id="impulse">—</strong></div></div>
+    </section>
+    <aside>
+      <fieldset id="controls" disabled>
+        <legend>Drive &amp; release</legend>
+        <label for="stroke">Stroke</label>
+        <select id="stroke"><option value="mixed">Translate and rotate</option><option value="horizontal">Horizontal</option><option value="vertical">Vertical</option><option value="quiet">Quiet-water control</option></select>
+        <label for="hold">Hold before release <output id="holdValue">0.60 s</output></label>
+        <input type="range" min="0" max="1.5" step=".05" value=".6" id="hold">
+        <button class="primary" id="run">Run experiment</button>
+        <div class="pair"><button id="pause" disabled>Pause</button><button id="reset">Reset</button></div>
+        <div class="timeline">
+          <label for="time">Simulation time <output id="clock">0.00 s</output></label>
+          <input id="time" type="range" min="0" max="1.67" step=".001" value="0">
+          <div class="ticks"><span>Drive</span><span>Hold</span><span>Release</span></div>
+        </div>
+        <label class="gain"><input type="checkbox" id="magnify" checked> Magnify displacement ×24</label>
+      </fieldset>
+    </aside>
+  </div>
+  <div class="foot"><span><i class="water-dot"></i> Water <i class="cork-dot"></i> Solid</span><span>6 m × 3 m tank · Playback at ¼ speed</span></div>
+</main></body></html>
