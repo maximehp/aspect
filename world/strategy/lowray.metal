@@ -124,8 +124,8 @@ inline float3 conventionalSource(instance_acceleration_structure scene,BeamReade
     }
 #if LR_FILTER
     device LowObs &out=reinterpret_cast<device LowObs *>(g.low)[2*g.pixel+light];
-    out.visible=half4(min(v.seen/float(count),65504.f),v.live/float(count));
-    out.all=half4(min(v.whole/float(count),65504.f),1.f);
+    out.visible=half4(float4(min(v.seen/float(count),65504.f),v.live/float(count)));
+    out.all=half4(float4(min(v.whole/float(count),65504.f),1.f));
 #if LR_EDGE
     float angle=0;out.cut=v.batch?lowCut(g,a,v.batch-1,v.tri,angle):float4(0);out.all.w=half(angle);
 #endif

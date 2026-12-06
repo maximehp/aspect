@@ -13,6 +13,8 @@ variants=dict(a=(0,1,0,0),b=(0,0,0,0),e=(1,0,0,0),f=(2,0,0,0),
 edges=dict(c=(0,1,0,1),d=(0,0,1,1),g=(1,0,1,1),h=(2,0,1,1),i=(2,0,1,0),j=(2,0,0,1))
 dual=dict(k=(0,0,1,0),m=(1,0,1,0),n=(2,0,1,0),o=(1,0,0,0),q=(2,0,0,0))
 edges.update(dual);variants.update(edges)
+pool=dict(l=(0,1,0,.90),p=(0,0,0,.90),x=(1,0,0,.90),y=(2,0,0,.90),z=(2,1,0,.90))
+variants.update(pool)
 def exe(d,k):return d/('joint'+k[0])/'world' if k[0] in variants else l.exe(d,k)
 def patch(e,k):
     l.patch(e,'U')
@@ -23,6 +25,9 @@ def patch(e,k):
     src=e/'source_controls.metal'
     tags=''.join(f'#define JO_{x} {v}\n' for x,v in zip(('DIR','ANY','FIT','SHRINK'),variants[k]))
     src.write_text(src.read_text().split('inline float3 conventionalSource')[0]+tags+(here/'jointopt.metal').read_text())
+    if k in pool:
+        x=src.read_text().replace('inline float3 jointResponse(',f'#define JO_MOVE {int(k!="l")}\n'+(here/'jointopt_transfer.metal').read_text()+'\ninline float3 jointResponse(')
+        src.write_text(x.split('    float3 value=o.sum/EMITTER_COUNT;\n#if JO_FIT')[0]+'    return jointPool(a,o);\n}\n')
     if k in edges:
         M.edit(e,'finite.metal','value=jointResponse(','value=jointEdges(')
         src.write_text(src.read_text().split('struct JointLaw')[0]+'#define JO_EXCHANGE '+str(variants[k][3])+'\n'+(here/'jointopt_edge.metal').read_text())

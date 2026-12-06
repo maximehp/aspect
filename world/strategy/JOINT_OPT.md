@@ -1,0 +1,11 @@
+# Moving receiver and emitter relationships in compact World
+
+See the [prospective screen](JOINT_OPT_PROTOCOL.md). This study uses a disposable direct-only lowering. Every tested quality claim excludes indirect, reflected and transmitted returns, presentation and gameplay. No changes to production defaults or SDK.
+
+## A Beautiful Game, opaque geometry stress adaptation
+
+[Upstream source and credit](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/ABeautifulGame) by Moeen Sayed and Mujtaba Sayed. Original MaterialX model © 2020 ASWF, glTF conversion © 2022 Ed Mackey. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit applies to the adapted views here too. Keep the scene and images outside the SDK.
+
+The external model contributes 1,500,224 triangles, repeated pieces, depth discontinuities and glossy textured materials. [Import](jointopt_scene.py) applies a uniform factor of ten to coordinates to work at the existing renderer's offset scale. It supplies the camera, moving node 28, tint, two moving spherical lamps and direct profile. Retain imported geometry, base and packed roughness/metallic textures. World substitutes its common filter and two-sided coverage. The direct benchmark removes normal maps, ambient return and authored occlusion maps. Both pawn-top materials are **explicitly made opaque**. Faithful reproduction of the authored transmission and volume fails the support contract. Binary occlusion cannot determine refraction, ordered exits, absorption or optical length. This scene is an additional public development input under those adaptations and stays separate from held-out validation.
+
+For reproducibility use a fresh disposable directory and prepare the public packet there. The internal Sponza packet adapter supplies the common direct profile and centre crop to this independently named scene. Do not pool their results or identify chess with Sponza. The source SHA and scene revision are pinned in the importer. After the adapter the sphere packet fingerprint is `a9b4c78b916cbdcf83aba8bb44d4ca731e3311f57ec89f48deb73541d628c34b` (verify at generation). The intermediate importer audit predates the declared scaling, opacity and trajectory edits. Use the effective packet for comparisons. External contexts and limitations apply to every table.
