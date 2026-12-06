@@ -1,0 +1,11 @@
+# Shared imported world contract
+
+Use assets/{first,second}/scene.json and frames.json. Identify the exact scene, referenced buffers and textures, motion bytes and zero-based frame. See assets/README.md for source conversions. Validate byte lengths, finite values, triangle ranges, object and material indices, image decoding and basis before comparison. Record every discarded channel, clamping, unsupported feature or substitution. Fail or label invalid inputs. Do not silently substitute another world.
+
+Right-handed, metres, Y up. Interleaved little-endian float32 XYZ, smooth normal XYZ, UV (32 bytes), global little-endian uint32 indices. Draw first and count are index units, triangles double sided. Add offsets[object] in world space at this instant. Face interpolated unit normals toward the incident side. At continuous top-left pixel (x,y) follow normalize(forward + right*(2*x/3840-1) + up*(1-2*y/2160)) from eye. Basis includes FOV. Integrate unit pixel box, instantaneous shutter. No reconstruction below native resolution.
+
+Repeat UV, v=0 top. Decode base and emission image RGB as sRGB before linear filtering. Alpha and metallic B, roughness G are linear. Missing maps multiply by one. Multiply base RGBA by texture and RGB by current tint. Discard alpha below cutoff when cutoff >=0 on all paths. Otherwise opaque. Emissive RGB times emission map emits on both sides. Metallic and roughness multiply map channels. Target standard glTF metallic-roughness shading (dielectric F0 .04, GGX with perceptual roughness squared, metallic base reflection, energy-reduced diffuse). Document BRDF, filtering, precision, visibility and bounce differences against this target. Blender Principled is an independent approximation. No baked exposure fit.
+
+light and light2 are point positions, power and power2 RGB radiant intensity per steradian, incident inverse square with visibility and cosine. ambient is uniform incoming environment radiance including escape. Evaluate current indirect and emission. Record approximations for missing transport. After linear averaging use v1 display per channel, round nearest byte of 255*(x/(.74+x))^(1/2.2), x=(1.65*max(L,0))^1.24. No additional gamma. Record any alternate display separately.
+
+Keep the immutable v1 analytic packet contract separate. See PROTOCOL.md for measurement.

@@ -1,0 +1,6 @@
+environment,status,ratio,evidence,reason
+Grey & White,loss,,../strategy/RAY_REVIEW.md,Godot faster. Two noisy poses favor World against Cycles
+Country Kitchen,loss,,../strategy/RAY_GEOMETRY.md,Godot faster with different optics
+Truck Town,unverified,,../strategy/RAY_GEOMETRY.md,Production effectively ties Godot. Retain previous frontier crossings and resolve local errors
+First Gems,loss,,../strategy/RAY_GAMES.md,Original game faster than the measured bridge
+I Am Good,loss,,../strategy/RAY_GAMES.md,Original game faster and optical models differ

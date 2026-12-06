@@ -1,0 +1,4088 @@
+{
+  "vertices": "vertices.bin",
+  "indices": "indices.bin",
+  "draws": [
+    {
+      "first": 0,
+      "count": 1368,
+      "material": 36,
+      "object": 0,
+      "name": "WallSocket_0001",
+      "source": "models/Mesh129.obj"
+    },
+    {
+      "first": 1368,
+      "count": 5376,
+      "material": 53,
+      "object": 0,
+      "name": "WindowLock",
+      "source": "models/Mesh165.obj"
+    },
+    {
+      "first": 6744,
+      "count": 15840,
+      "material": 12,
+      "object": 0,
+      "name": "ExtractorHood_0001",
+      "source": "models/Mesh263.obj"
+    },
+    {
+      "first": 22584,
+      "count": 4032,
+      "material": 69,
+      "object": 0,
+      "name": "CushionTies_0001",
+      "source": "models/Mesh126.obj"
+    },
+    {
+      "first": 26616,
+      "count": 4032,
+      "material": 69,
+      "object": 0,
+      "name": "CushionTies_0002",
+      "source": "models/Mesh087.obj"
+    },
+    {
+      "first": 30648,
+      "count": 4032,
+      "material": 69,
+      "object": 0,
+      "name": "CushionTies_0003",
+      "source": "models/Mesh130.obj"
+    },
+    {
+      "first": 34680,
+      "count": 1152,
+      "material": 70,
+      "object": 0,
+      "name": "Cable",
+      "source": "models/Mesh088.obj"
+    },
+    {
+      "first": 35832,
+      "count": 5184,
+      "material": 57,
+      "object": 0,
+      "name": "Cushion1_0001",
+      "source": "models/Mesh124.obj"
+    },
+    {
+      "first": 41016,
+      "count": 5184,
+      "material": 57,
+      "object": 0,
+      "name": "Cushion1_0002",
+      "source": "models/Mesh136.obj"
+    },
+    {
+      "first": 46200,
+      "count": 5184,
+      "material": 57,
+      "object": 0,
+      "name": "Cushion1_0003",
+      "source": "models/Mesh251.obj"
+    },
+    {
+      "first": 51384,
+      "count": 5184,
+      "material": 57,
+      "object": 0,
+      "name": "Cushion1_0004",
+      "source": "models/Mesh164.obj"
+    },
+    {
+      "first": 56568,
+      "count": 1920,
+      "material": 71,
+      "object": 0,
+      "name": "CeilingLightFitting",
+      "source": "models/Mesh147.obj"
+    },
+    {
+      "first": 58488,
+      "count": 7440,
+      "material": 36,
+      "object": 0,
+      "name": "WallSocket_0002",
+      "source": "models/Mesh171.obj"
+    },
+    {
+      "first": 65928,
+      "count": 7680,
+      "material": 67,
+      "object": 0,
+      "name": "BreadBinTop_0001",
+      "source": "models/Mesh140.obj"
+    },
+    {
+      "first": 73608,
+      "count": 40704,
+      "material": 15,
+      "object": 0,
+      "name": "WineGlasses_0001",
+      "source": "models/Mesh122.obj"
+    },
+    {
+      "first": 114312,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0001",
+      "source": "models/Mesh172.obj"
+    },
+    {
+      "first": 114396,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0002",
+      "source": "models/Mesh113.obj"
+    },
+    {
+      "first": 114480,
+      "count": 588,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0003",
+      "source": "models/Mesh139.obj"
+    },
+    {
+      "first": 115068,
+      "count": 60,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0004",
+      "source": "models/Mesh174.obj"
+    },
+    {
+      "first": 115128,
+      "count": 684,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0005",
+      "source": "models/Mesh144.obj"
+    },
+    {
+      "first": 115812,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0006",
+      "source": "models/Mesh175.obj"
+    },
+    {
+      "first": 115896,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0007",
+      "source": "models/Mesh247.obj"
+    },
+    {
+      "first": 115980,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0008",
+      "source": "models/Mesh083.obj"
+    },
+    {
+      "first": 116064,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0009",
+      "source": "models/Mesh178.obj"
+    },
+    {
+      "first": 116148,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0010",
+      "source": "models/Mesh167.obj"
+    },
+    {
+      "first": 116232,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0011",
+      "source": "models/Mesh183.obj"
+    },
+    {
+      "first": 116316,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0012",
+      "source": "models/Mesh099.obj"
+    },
+    {
+      "first": 116400,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0013",
+      "source": "models/Mesh284.obj"
+    },
+    {
+      "first": 116484,
+      "count": 324,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0014",
+      "source": "models/Mesh173.obj"
+    },
+    {
+      "first": 116808,
+      "count": 41568,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0015",
+      "source": "models/Mesh184.obj"
+    },
+    {
+      "first": 158376,
+      "count": 41568,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0016",
+      "source": "models/Mesh155.obj"
+    },
+    {
+      "first": 199944,
+      "count": 324,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0017",
+      "source": "models/Mesh159.obj"
+    },
+    {
+      "first": 200268,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0018",
+      "source": "models/Mesh232.obj"
+    },
+    {
+      "first": 200352,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0019",
+      "source": "models/Mesh121.obj"
+    },
+    {
+      "first": 200436,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0020",
+      "source": "models/Mesh278.obj"
+    },
+    {
+      "first": 200520,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0021",
+      "source": "models/Mesh120.obj"
+    },
+    {
+      "first": 200604,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0022",
+      "source": "models/Mesh235.obj"
+    },
+    {
+      "first": 200688,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0023",
+      "source": "models/Mesh243.obj"
+    },
+    {
+      "first": 200772,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0024",
+      "source": "models/Mesh117.obj"
+    },
+    {
+      "first": 200856,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0025",
+      "source": "models/Mesh157.obj"
+    },
+    {
+      "first": 200940,
+      "count": 684,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0026",
+      "source": "models/Mesh116.obj"
+    },
+    {
+      "first": 201624,
+      "count": 588,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0027",
+      "source": "models/Mesh207.obj"
+    },
+    {
+      "first": 202212,
+      "count": 60,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0028",
+      "source": "models/Mesh107.obj"
+    },
+    {
+      "first": 202272,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0029",
+      "source": "models/Mesh112.obj"
+    },
+    {
+      "first": 202356,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0030",
+      "source": "models/Mesh287.obj"
+    },
+    {
+      "first": 202440,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0031",
+      "source": "models/Mesh105.obj"
+    },
+    {
+      "first": 202524,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0032",
+      "source": "models/Mesh103.obj"
+    },
+    {
+      "first": 202608,
+      "count": 588,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0033",
+      "source": "models/Mesh102.obj"
+    },
+    {
+      "first": 203196,
+      "count": 60,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0034",
+      "source": "models/Mesh100.obj"
+    },
+    {
+      "first": 203256,
+      "count": 684,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0035",
+      "source": "models/Mesh095.obj"
+    },
+    {
+      "first": 203940,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0036",
+      "source": "models/Mesh098.obj"
+    },
+    {
+      "first": 204024,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0037",
+      "source": "models/Mesh259.obj"
+    },
+    {
+      "first": 204108,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0038",
+      "source": "models/Mesh143.obj"
+    },
+    {
+      "first": 204192,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0039",
+      "source": "models/Mesh255.obj"
+    },
+    {
+      "first": 204276,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0040",
+      "source": "models/Mesh128.obj"
+    },
+    {
+      "first": 204360,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0041",
+      "source": "models/Mesh150.obj"
+    },
+    {
+      "first": 204444,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0042",
+      "source": "models/Mesh200.obj"
+    },
+    {
+      "first": 204528,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0043",
+      "source": "models/Mesh085.obj"
+    },
+    {
+      "first": 204612,
+      "count": 324,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0044",
+      "source": "models/Mesh114.obj"
+    },
+    {
+      "first": 204936,
+      "count": 41568,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0045",
+      "source": "models/Mesh182.obj"
+    },
+    {
+      "first": 246504,
+      "count": 264,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0046",
+      "source": "models/Mesh082.obj"
+    },
+    {
+      "first": 246768,
+      "count": 264,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0047",
+      "source": "models/Mesh106.obj"
+    },
+    {
+      "first": 247032,
+      "count": 528,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0048",
+      "source": "models/Mesh132.obj"
+    },
+    {
+      "first": 247560,
+      "count": 132,
+      "material": 16,
+      "object": 0,
+      "name": "Tabletop",
+      "source": "models/Mesh166.obj"
+    },
+    {
+      "first": 247692,
+      "count": 228,
+      "material": 68,
+      "object": 0,
+      "name": "WoodTop_0001",
+      "source": "models/Mesh161.obj"
+    },
+    {
+      "first": 247920,
+      "count": 222,
+      "material": 12,
+      "object": 0,
+      "name": "ExtractorHood_0002",
+      "source": "models/Mesh137.obj"
+    },
+    {
+      "first": 248142,
+      "count": 155520,
+      "material": 35,
+      "object": 0,
+      "name": "Tiles_0001",
+      "source": "models/Mesh145.obj"
+    },
+    {
+      "first": 403662,
+      "count": 2004,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0001",
+      "source": "models/Mesh133.obj"
+    },
+    {
+      "first": 405666,
+      "count": 89472,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0001",
+      "source": "models/Mesh074.obj"
+    },
+    {
+      "first": 495138,
+      "count": 132,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0002",
+      "source": "models/Mesh068.obj"
+    },
+    {
+      "first": 495270,
+      "count": 84,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0003",
+      "source": "models/Mesh125.obj"
+    },
+    {
+      "first": 495354,
+      "count": 1608,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0004",
+      "source": "models/Mesh079.obj"
+    },
+    {
+      "first": 496962,
+      "count": 8256,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0002",
+      "source": "models/Mesh169.obj"
+    },
+    {
+      "first": 505218,
+      "count": 36,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0005",
+      "source": "models/Mesh093.obj"
+    },
+    {
+      "first": 505254,
+      "count": 84,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0006",
+      "source": "models/Mesh097.obj"
+    },
+    {
+      "first": 505338,
+      "count": 132,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0007",
+      "source": "models/Mesh181.obj"
+    },
+    {
+      "first": 505470,
+      "count": 132,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0008",
+      "source": "models/Mesh260.obj"
+    },
+    {
+      "first": 505602,
+      "count": 8256,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0003",
+      "source": "models/Mesh274.obj"
+    },
+    {
+      "first": 513858,
+      "count": 8256,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0004",
+      "source": "models/Mesh066.obj"
+    },
+    {
+      "first": 522114,
+      "count": 2412,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0009",
+      "source": "models/Mesh141.obj"
+    },
+    {
+      "first": 524526,
+      "count": 127296,
+      "material": 38,
+      "object": 0,
+      "name": "CookerIron",
+      "source": "models/Mesh238.obj"
+    },
+    {
+      "first": 651822,
+      "count": 44736,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0005",
+      "source": "models/Mesh076.obj"
+    },
+    {
+      "first": 696558,
+      "count": 19968,
+      "material": 37,
+      "object": 0,
+      "name": "CookerBlack_0001",
+      "source": "models/Mesh177.obj"
+    },
+    {
+      "first": 716526,
+      "count": 1344,
+      "material": 40,
+      "object": 0,
+      "name": "CookerChrome_0001",
+      "source": "models/Mesh185.obj"
+    },
+    {
+      "first": 717870,
+      "count": 1344,
+      "material": 40,
+      "object": 0,
+      "name": "CookerChrome_0002",
+      "source": "models/Mesh186.obj"
+    },
+    {
+      "first": 719214,
+      "count": 6912,
+      "material": 37,
+      "object": 0,
+      "name": "CookerBlack_0002",
+      "source": "models/Mesh188.obj"
+    },
+    {
+      "first": 726126,
+      "count": 2688,
+      "material": 40,
+      "object": 0,
+      "name": "CookerChrome_0003",
+      "source": "models/Mesh189.obj"
+    },
+    {
+      "first": 728814,
+      "count": 13824,
+      "material": 37,
+      "object": 0,
+      "name": "CookerBlack_0003",
+      "source": "models/Mesh115.obj"
+    },
+    {
+      "first": 742638,
+      "count": 768,
+      "material": 20,
+      "object": 2,
+      "name": "LeftPage",
+      "source": "models/Mesh162.obj"
+    },
+    {
+      "first": 743406,
+      "count": 7680,
+      "material": 66,
+      "object": 0,
+      "name": "BreadBinSides_0001",
+      "source": "models/Mesh134.obj"
+    },
+    {
+      "first": 751086,
+      "count": 8256,
+      "material": 64,
+      "object": 0,
+      "name": "BreadBinHandle",
+      "source": "models/Mesh192.obj"
+    },
+    {
+      "first": 759342,
+      "count": 7680,
+      "material": 67,
+      "object": 0,
+      "name": "BreadBinTop_0002",
+      "source": "models/Mesh131.obj"
+    },
+    {
+      "first": 767022,
+      "count": 7680,
+      "material": 66,
+      "object": 0,
+      "name": "BreadBinSides_0002",
+      "source": "models/Mesh077.obj"
+    },
+    {
+      "first": 774702,
+      "count": 15744,
+      "material": 65,
+      "object": 0,
+      "name": "BreadBinFront",
+      "source": "models/Mesh229.obj"
+    },
+    {
+      "first": 790446,
+      "count": 4896,
+      "material": 59,
+      "object": 0,
+      "name": "PotHandles_0001",
+      "source": "models/Mesh281.obj"
+    },
+    {
+      "first": 795342,
+      "count": 36096,
+      "material": 6,
+      "object": 0,
+      "name": "SteelPot_0001",
+      "source": "models/Mesh194.obj"
+    },
+    {
+      "first": 831438,
+      "count": 12672,
+      "material": 28,
+      "object": 0,
+      "name": "SlicedMushroms_0001",
+      "source": "models/Mesh195.obj"
+    },
+    {
+      "first": 844110,
+      "count": 12672,
+      "material": 28,
+      "object": 0,
+      "name": "SlicedMushroms_0002",
+      "source": "models/Mesh104.obj"
+    },
+    {
+      "first": 856782,
+      "count": 12672,
+      "material": 28,
+      "object": 0,
+      "name": "SlicedMushroms_0003",
+      "source": "models/Mesh196.obj"
+    },
+    {
+      "first": 869454,
+      "count": 12672,
+      "material": 28,
+      "object": 0,
+      "name": "SlicedMushroms_0004",
+      "source": "models/Mesh197.obj"
+    },
+    {
+      "first": 882126,
+      "count": 12672,
+      "material": 28,
+      "object": 0,
+      "name": "SlicedMushroms_0005",
+      "source": "models/Mesh256.obj"
+    },
+    {
+      "first": 894798,
+      "count": 12672,
+      "material": 28,
+      "object": 0,
+      "name": "SlicedMushroms_0006",
+      "source": "models/Mesh081.obj"
+    },
+    {
+      "first": 907470,
+      "count": 12672,
+      "material": 28,
+      "object": 0,
+      "name": "SlicedMushroms_0007",
+      "source": "models/Mesh209.obj"
+    },
+    {
+      "first": 920142,
+      "count": 12672,
+      "material": 28,
+      "object": 0,
+      "name": "SlicedMushroms_0008",
+      "source": "models/Mesh210.obj"
+    },
+    {
+      "first": 932814,
+      "count": 4128,
+      "material": 22,
+      "object": 3,
+      "name": "Carrots_0001",
+      "source": "models/Mesh211.obj"
+    },
+    {
+      "first": 936942,
+      "count": 4128,
+      "material": 22,
+      "object": 3,
+      "name": "Carrots_0002",
+      "source": "models/Mesh213.obj"
+    },
+    {
+      "first": 941070,
+      "count": 16512,
+      "material": 22,
+      "object": 3,
+      "name": "Carrots_0003",
+      "source": "models/Mesh216.obj"
+    },
+    {
+      "first": 957582,
+      "count": 4128,
+      "material": 22,
+      "object": 3,
+      "name": "Carrots_0004",
+      "source": "models/Mesh146.obj"
+    },
+    {
+      "first": 961710,
+      "count": 41568,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0049",
+      "source": "models/Mesh219.obj"
+    },
+    {
+      "first": 1003278,
+      "count": 324,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0050",
+      "source": "models/Mesh220.obj"
+    },
+    {
+      "first": 1003602,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0051",
+      "source": "models/Mesh221.obj"
+    },
+    {
+      "first": 1003686,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0052",
+      "source": "models/Mesh268.obj"
+    },
+    {
+      "first": 1003770,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0053",
+      "source": "models/Mesh223.obj"
+    },
+    {
+      "first": 1003854,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0054",
+      "source": "models/Mesh227.obj"
+    },
+    {
+      "first": 1003938,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0055",
+      "source": "models/Mesh199.obj"
+    },
+    {
+      "first": 1004022,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0056",
+      "source": "models/Mesh271.obj"
+    },
+    {
+      "first": 1004106,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0057",
+      "source": "models/Mesh233.obj"
+    },
+    {
+      "first": 1004190,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0058",
+      "source": "models/Mesh202.obj"
+    },
+    {
+      "first": 1004274,
+      "count": 684,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0059",
+      "source": "models/Mesh230.obj"
+    },
+    {
+      "first": 1004958,
+      "count": 588,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0060",
+      "source": "models/Mesh240.obj"
+    },
+    {
+      "first": 1005546,
+      "count": 60,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0061",
+      "source": "models/Mesh176.obj"
+    },
+    {
+      "first": 1005606,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0062",
+      "source": "models/Mesh234.obj"
+    },
+    {
+      "first": 1005690,
+      "count": 84,
+      "material": 58,
+      "object": 0,
+      "name": "TableCross_0063",
+      "source": "models/Mesh142.obj"
+    },
+    {
+      "first": 1005774,
+      "count": 105,
+      "material": 33,
+      "object": 0,
+      "name": "Worktops_0001",
+      "source": "models/Mesh069.obj"
+    },
+    {
+      "first": 1005879,
+      "count": 27,
+      "material": 33,
+      "object": 0,
+      "name": "Worktops_0002",
+      "source": "models/Mesh236.obj"
+    },
+    {
+      "first": 1005906,
+      "count": 6,
+      "material": 72,
+      "object": 0,
+      "name": "Floor",
+      "source": "models/Mesh135.obj"
+    },
+    {
+      "first": 1005912,
+      "count": 36,
+      "material": 73,
+      "object": 0,
+      "name": "Ceiling",
+      "source": "models/Mesh153.obj"
+    },
+    {
+      "first": 1005948,
+      "count": 792,
+      "material": 13,
+      "object": 0,
+      "name": "Walls_0001",
+      "source": "models/Mesh239.obj"
+    },
+    {
+      "first": 1006740,
+      "count": 60480,
+      "material": 23,
+      "object": 0,
+      "name": "Tomatoes",
+      "source": "models/Mesh242.obj"
+    },
+    {
+      "first": 1067220,
+      "count": 7344,
+      "material": 74,
+      "object": 0,
+      "name": "MushroomEnds_0001",
+      "source": "models/Mesh244.obj"
+    },
+    {
+      "first": 1074564,
+      "count": 7344,
+      "material": 74,
+      "object": 0,
+      "name": "MushroomEnds_0002",
+      "source": "models/Mesh249.obj"
+    },
+    {
+      "first": 1081908,
+      "count": 12672,
+      "material": 28,
+      "object": 0,
+      "name": "SlicedMushroms_0009",
+      "source": "models/Mesh075.obj"
+    },
+    {
+      "first": 1094580,
+      "count": 60000,
+      "material": 27,
+      "object": 0,
+      "name": "Mushrooms",
+      "source": "models/Mesh291.obj"
+    },
+    {
+      "first": 1154580,
+      "count": 14976,
+      "material": 25,
+      "object": 0,
+      "name": "Pepper-Yellow",
+      "source": "models/Mesh254.obj"
+    },
+    {
+      "first": 1169556,
+      "count": 21312,
+      "material": 75,
+      "object": 0,
+      "name": "PepperStems_0001",
+      "source": "models/Mesh257.obj"
+    },
+    {
+      "first": 1190868,
+      "count": 14976,
+      "material": 24,
+      "object": 0,
+      "name": "Pepper-Green",
+      "source": "models/Mesh258.obj"
+    },
+    {
+      "first": 1205844,
+      "count": 25920,
+      "material": 75,
+      "object": 0,
+      "name": "PepperStems_0002",
+      "source": "models/Mesh089.obj"
+    },
+    {
+      "first": 1231764,
+      "count": 14976,
+      "material": 26,
+      "object": 0,
+      "name": "Pepper-Red",
+      "source": "models/Mesh261.obj"
+    },
+    {
+      "first": 1246740,
+      "count": 8256,
+      "material": 75,
+      "object": 0,
+      "name": "PepperStems_0003",
+      "source": "models/Mesh119.obj"
+    },
+    {
+      "first": 1254996,
+      "count": 17664,
+      "material": 75,
+      "object": 0,
+      "name": "PepperStems_0004",
+      "source": "models/Mesh264.obj"
+    },
+    {
+      "first": 1272660,
+      "count": 20160,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0001",
+      "source": "models/Mesh127.obj"
+    },
+    {
+      "first": 1292820,
+      "count": 15744,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0002",
+      "source": "models/Mesh091.obj"
+    },
+    {
+      "first": 1308564,
+      "count": 42816,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0003",
+      "source": "models/Mesh225.obj"
+    },
+    {
+      "first": 1351380,
+      "count": 5040,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0004",
+      "source": "models/Mesh266.obj"
+    },
+    {
+      "first": 1356420,
+      "count": 42816,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0005",
+      "source": "models/Mesh190.obj"
+    },
+    {
+      "first": 1399236,
+      "count": 15744,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0006",
+      "source": "models/Mesh245.obj"
+    },
+    {
+      "first": 1414980,
+      "count": 5040,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0007",
+      "source": "models/Mesh267.obj"
+    },
+    {
+      "first": 1420020,
+      "count": 15744,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0008",
+      "source": "models/Mesh179.obj"
+    },
+    {
+      "first": 1435764,
+      "count": 42816,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0009",
+      "source": "models/Mesh269.obj"
+    },
+    {
+      "first": 1478580,
+      "count": 20160,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0010",
+      "source": "models/Mesh270.obj"
+    },
+    {
+      "first": 1498740,
+      "count": 42816,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0011",
+      "source": "models/Mesh214.obj"
+    },
+    {
+      "first": 1541556,
+      "count": 15744,
+      "material": 55,
+      "object": 5,
+      "name": "Cutlery_0012",
+      "source": "models/Mesh108.obj"
+    },
+    {
+      "first": 1557300,
+      "count": 44544,
+      "material": 6,
+      "object": 0,
+      "name": "SteelPot_0002",
+      "source": "models/Mesh080.obj"
+    },
+    {
+      "first": 1601844,
+      "count": 111360,
+      "material": 59,
+      "object": 0,
+      "name": "PotHandles_0002",
+      "source": "models/Mesh272.obj"
+    },
+    {
+      "first": 1713204,
+      "count": 98304,
+      "material": 61,
+      "object": 4,
+      "name": "KettleHandle_0001",
+      "source": "models/Mesh273.obj"
+    },
+    {
+      "first": 1811508,
+      "count": 203520,
+      "material": 61,
+      "object": 4,
+      "name": "KettleHandle_0002",
+      "source": "models/Mesh275.obj"
+    },
+    {
+      "first": 2015028,
+      "count": 44928,
+      "material": 7,
+      "object": 4,
+      "name": "KettleGreen",
+      "source": "models/Mesh086.obj"
+    },
+    {
+      "first": 2059956,
+      "count": 66432,
+      "material": 60,
+      "object": 4,
+      "name": "Kettle",
+      "source": "models/Mesh241.obj"
+    },
+    {
+      "first": 2126388,
+      "count": 13200,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0001",
+      "source": "models/Mesh222.obj"
+    },
+    {
+      "first": 2139588,
+      "count": 15744,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0002",
+      "source": "models/Mesh276.obj"
+    },
+    {
+      "first": 2155332,
+      "count": 2400,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0003",
+      "source": "models/Mesh279.obj"
+    },
+    {
+      "first": 2157732,
+      "count": 2400,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0004",
+      "source": "models/Mesh248.obj"
+    },
+    {
+      "first": 2160132,
+      "count": 2400,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0005",
+      "source": "models/Mesh282.obj"
+    },
+    {
+      "first": 2162532,
+      "count": 2400,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0006",
+      "source": "models/Mesh277.obj"
+    },
+    {
+      "first": 2164932,
+      "count": 2400,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0007",
+      "source": "models/Mesh180.obj"
+    },
+    {
+      "first": 2167332,
+      "count": 2400,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0008",
+      "source": "models/Mesh285.obj"
+    },
+    {
+      "first": 2169732,
+      "count": 2400,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0009",
+      "source": "models/Mesh170.obj"
+    },
+    {
+      "first": 2172132,
+      "count": 2400,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0010",
+      "source": "models/Mesh293.obj"
+    },
+    {
+      "first": 2174532,
+      "count": 15744,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0011",
+      "source": "models/Mesh215.obj"
+    },
+    {
+      "first": 2190276,
+      "count": 56064,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0012",
+      "source": "models/Mesh252.obj"
+    },
+    {
+      "first": 2246340,
+      "count": 15744,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0013",
+      "source": "models/Mesh204.obj"
+    },
+    {
+      "first": 2262084,
+      "count": 36480,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0014",
+      "source": "models/Mesh286.obj"
+    },
+    {
+      "first": 2298564,
+      "count": 15744,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0015",
+      "source": "models/Mesh096.obj"
+    },
+    {
+      "first": 2314308,
+      "count": 37152,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0016",
+      "source": "models/Mesh288.obj"
+    },
+    {
+      "first": 2351460,
+      "count": 15744,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0017",
+      "source": "models/Mesh253.obj"
+    },
+    {
+      "first": 2367204,
+      "count": 18240,
+      "material": 9,
+      "object": 0,
+      "name": "Utensils_0018",
+      "source": "models/Mesh109.obj"
+    },
+    {
+      "first": 2385444,
+      "count": 11364,
+      "material": 47,
+      "object": 0,
+      "name": "MicrowaveBack",
+      "source": "models/Mesh289.obj"
+    },
+    {
+      "first": 2396808,
+      "count": 49248,
+      "material": 46,
+      "object": 0,
+      "name": "Microwave_0001",
+      "source": "models/Mesh152.obj"
+    },
+    {
+      "first": 2446056,
+      "count": 5472,
+      "material": 46,
+      "object": 0,
+      "name": "Microwave_0002",
+      "source": "models/Mesh226.obj"
+    },
+    {
+      "first": 2451528,
+      "count": 216,
+      "material": 46,
+      "object": 0,
+      "name": "Microwave_0003",
+      "source": "models/Mesh290.obj"
+    },
+    {
+      "first": 2451744,
+      "count": 216,
+      "material": 46,
+      "object": 0,
+      "name": "Microwave_0004",
+      "source": "models/Mesh292.obj"
+    },
+    {
+      "first": 2451960,
+      "count": 288,
+      "material": 46,
+      "object": 0,
+      "name": "Microwave_0005",
+      "source": "models/Mesh208.obj"
+    },
+    {
+      "first": 2452248,
+      "count": 36,
+      "material": 45,
+      "object": 0,
+      "name": "MicrowaveGlass",
+      "source": "models/Mesh191.obj"
+    },
+    {
+      "first": 2452284,
+      "count": 4608,
+      "material": 48,
+      "object": 0,
+      "name": "MicrowaveDigital",
+      "source": "models/Mesh201.obj"
+    },
+    {
+      "first": 2456892,
+      "count": 218880,
+      "material": 46,
+      "object": 0,
+      "name": "Microwave_0006",
+      "source": "models/Mesh294.obj"
+    },
+    {
+      "first": 2675772,
+      "count": 40704,
+      "material": 15,
+      "object": 0,
+      "name": "WineGlasses_0002",
+      "source": "models/Mesh065.obj"
+    },
+    {
+      "first": 2716476,
+      "count": 36864,
+      "material": 54,
+      "object": 0,
+      "name": "TableMats",
+      "source": "models/Mesh064.obj"
+    },
+    {
+      "first": 2753340,
+      "count": 45312,
+      "material": 14,
+      "object": 0,
+      "name": "Plates",
+      "source": "models/Mesh094.obj"
+    },
+    {
+      "first": 2798652,
+      "count": 3360,
+      "material": 21,
+      "object": 2,
+      "name": "BookPages_0001",
+      "source": "models/Mesh063.obj"
+    },
+    {
+      "first": 2802012,
+      "count": 30528,
+      "material": 19,
+      "object": 2,
+      "name": "BookCover",
+      "source": "models/Mesh062.obj"
+    },
+    {
+      "first": 2832540,
+      "count": 1536,
+      "material": 21,
+      "object": 2,
+      "name": "BookPages_0002",
+      "source": "models/Mesh092.obj"
+    },
+    {
+      "first": 2834076,
+      "count": 12288,
+      "material": 29,
+      "object": 0,
+      "name": "ChoppingKnifeBlade",
+      "source": "models/Mesh061.obj"
+    },
+    {
+      "first": 2846364,
+      "count": 7680,
+      "material": 30,
+      "object": 0,
+      "name": "ChoppingKnifeHandle",
+      "source": "models/Mesh059.obj"
+    },
+    {
+      "first": 2854044,
+      "count": 6528,
+      "material": 31,
+      "object": 0,
+      "name": "ChoppingKnifeEdge",
+      "source": "models/Mesh058.obj"
+    },
+    {
+      "first": 2860572,
+      "count": 21504,
+      "material": 17,
+      "object": 0,
+      "name": "ChoppingBoard",
+      "source": "models/Mesh057.obj"
+    },
+    {
+      "first": 2882076,
+      "count": 7440,
+      "material": 36,
+      "object": 0,
+      "name": "WallSocket_0003",
+      "source": "models/Mesh056.obj"
+    },
+    {
+      "first": 2889516,
+      "count": 3096,
+      "material": 76,
+      "object": 0,
+      "name": "Bulb",
+      "source": "models/Mesh055.obj"
+    },
+    {
+      "first": 2892612,
+      "count": 36,
+      "material": 77,
+      "object": 0,
+      "name": "Grout",
+      "source": "models/Mesh138.obj"
+    },
+    {
+      "first": 2892648,
+      "count": 228,
+      "material": 68,
+      "object": 0,
+      "name": "WoodTop_0002",
+      "source": "models/Mesh224.obj"
+    },
+    {
+      "first": 2892876,
+      "count": 155520,
+      "material": 35,
+      "object": 0,
+      "name": "Tiles_0002",
+      "source": "models/Mesh054.obj"
+    },
+    {
+      "first": 3048396,
+      "count": 48,
+      "material": 78,
+      "object": 0,
+      "name": "LampCable",
+      "source": "models/Mesh053.obj"
+    },
+    {
+      "first": 3048444,
+      "count": 52224,
+      "material": 79,
+      "object": 0,
+      "name": "Lamp",
+      "source": "models/Mesh052.obj"
+    },
+    {
+      "first": 3100668,
+      "count": 18432,
+      "material": 80,
+      "object": 0,
+      "name": "LampInside",
+      "source": "models/Mesh050.obj"
+    },
+    {
+      "first": 3119100,
+      "count": 1464,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0001",
+      "source": "models/Mesh049.obj"
+    },
+    {
+      "first": 3120564,
+      "count": 204,
+      "material": 81,
+      "object": 0,
+      "name": "Window_0001",
+      "source": "models/Mesh163.obj"
+    },
+    {
+      "first": 3120768,
+      "count": 204,
+      "material": 81,
+      "object": 0,
+      "name": "Window_0002",
+      "source": "models/Mesh154.obj"
+    },
+    {
+      "first": 3120972,
+      "count": 89472,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0006",
+      "source": "models/Mesh078.obj"
+    },
+    {
+      "first": 3210444,
+      "count": 132,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0010",
+      "source": "models/Mesh246.obj"
+    },
+    {
+      "first": 3210576,
+      "count": 60,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0002",
+      "source": "models/Mesh048.obj"
+    },
+    {
+      "first": 3210636,
+      "count": 426,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0003",
+      "source": "models/Mesh047.obj"
+    },
+    {
+      "first": 3211062,
+      "count": 426,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0004",
+      "source": "models/Mesh046.obj"
+    },
+    {
+      "first": 3211488,
+      "count": 8256,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0005",
+      "source": "models/Mesh045.obj"
+    },
+    {
+      "first": 3219744,
+      "count": 426,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0006",
+      "source": "models/Mesh044.obj"
+    },
+    {
+      "first": 3220170,
+      "count": 426,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0007",
+      "source": "models/Mesh043.obj"
+    },
+    {
+      "first": 3220596,
+      "count": 426,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0008",
+      "source": "models/Mesh041.obj"
+    },
+    {
+      "first": 3221022,
+      "count": 426,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0009",
+      "source": "models/Mesh193.obj"
+    },
+    {
+      "first": 3221448,
+      "count": 8256,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0010",
+      "source": "models/Mesh040.obj"
+    },
+    {
+      "first": 3229704,
+      "count": 426,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0011",
+      "source": "models/Mesh218.obj"
+    },
+    {
+      "first": 3230130,
+      "count": 1920,
+      "material": 49,
+      "object": 0,
+      "name": "WindowFrame_0012",
+      "source": "models/Mesh039.obj"
+    },
+    {
+      "first": 3232050,
+      "count": 420,
+      "material": 82,
+      "object": 0,
+      "name": "Skirting",
+      "source": "models/Mesh187.obj"
+    },
+    {
+      "first": 3232470,
+      "count": 8256,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0007",
+      "source": "models/Mesh073.obj"
+    },
+    {
+      "first": 3240726,
+      "count": 8256,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0008",
+      "source": "models/Mesh042.obj"
+    },
+    {
+      "first": 3248982,
+      "count": 16512,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0009",
+      "source": "models/Mesh037.obj"
+    },
+    {
+      "first": 3265494,
+      "count": 4128,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0010",
+      "source": "models/Mesh035.obj"
+    },
+    {
+      "first": 3269622,
+      "count": 8256,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0011",
+      "source": "models/Mesh034.obj"
+    },
+    {
+      "first": 3277878,
+      "count": 8256,
+      "material": 10,
+      "object": 0,
+      "name": "MetalHandles_0012",
+      "source": "models/Mesh033.obj"
+    },
+    {
+      "first": 3286134,
+      "count": 1056,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0011",
+      "source": "models/Mesh038.obj"
+    },
+    {
+      "first": 3287190,
+      "count": 792,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0012",
+      "source": "models/Mesh072.obj"
+    },
+    {
+      "first": 3287982,
+      "count": 792,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0013",
+      "source": "models/Mesh231.obj"
+    },
+    {
+      "first": 3288774,
+      "count": 105,
+      "material": 11,
+      "object": 0,
+      "name": "SmallWorktop_0001",
+      "source": "models/Mesh032.obj"
+    },
+    {
+      "first": 3288879,
+      "count": 27,
+      "material": 11,
+      "object": 0,
+      "name": "SmallWorktop_0002",
+      "source": "models/Mesh031.obj"
+    },
+    {
+      "first": 3288906,
+      "count": 132,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0014",
+      "source": "models/Mesh030.obj"
+    },
+    {
+      "first": 3289038,
+      "count": 1872,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0015",
+      "source": "models/Mesh029.obj"
+    },
+    {
+      "first": 3290910,
+      "count": 6912,
+      "material": 62,
+      "object": 0,
+      "name": "Burners_0001",
+      "source": "models/Mesh028.obj"
+    },
+    {
+      "first": 3297822,
+      "count": 1344,
+      "material": 63,
+      "object": 0,
+      "name": "BurnersTop_0001",
+      "source": "models/Mesh027.obj"
+    },
+    {
+      "first": 3299166,
+      "count": 6912,
+      "material": 62,
+      "object": 0,
+      "name": "Burners_0002",
+      "source": "models/Mesh198.obj"
+    },
+    {
+      "first": 3306078,
+      "count": 1344,
+      "material": 63,
+      "object": 0,
+      "name": "BurnersTop_0002",
+      "source": "models/Mesh026.obj"
+    },
+    {
+      "first": 3307422,
+      "count": 6912,
+      "material": 62,
+      "object": 0,
+      "name": "Burners_0003",
+      "source": "models/Mesh071.obj"
+    },
+    {
+      "first": 3314334,
+      "count": 1344,
+      "material": 63,
+      "object": 0,
+      "name": "BurnersTop_0003",
+      "source": "models/Mesh149.obj"
+    },
+    {
+      "first": 3315678,
+      "count": 6912,
+      "material": 62,
+      "object": 0,
+      "name": "Burners_0004",
+      "source": "models/Mesh025.obj"
+    },
+    {
+      "first": 3322590,
+      "count": 1344,
+      "material": 63,
+      "object": 0,
+      "name": "BurnersTop_0004",
+      "source": "models/Mesh203.obj"
+    },
+    {
+      "first": 3323934,
+      "count": 6912,
+      "material": 62,
+      "object": 0,
+      "name": "Burners_0005",
+      "source": "models/Mesh024.obj"
+    },
+    {
+      "first": 3330846,
+      "count": 1344,
+      "material": 63,
+      "object": 0,
+      "name": "BurnersTop_0005",
+      "source": "models/Mesh023.obj"
+    },
+    {
+      "first": 3332190,
+      "count": 6912,
+      "material": 62,
+      "object": 0,
+      "name": "Burners_0006",
+      "source": "models/Mesh022.obj"
+    },
+    {
+      "first": 3339102,
+      "count": 1344,
+      "material": 63,
+      "object": 0,
+      "name": "BurnersTop_0006",
+      "source": "models/Mesh020.obj"
+    },
+    {
+      "first": 3340446,
+      "count": 7224,
+      "material": 37,
+      "object": 0,
+      "name": "CookerBlack_0004",
+      "source": "models/Mesh084.obj"
+    },
+    {
+      "first": 3347670,
+      "count": 15120,
+      "material": 40,
+      "object": 0,
+      "name": "CookerChrome_0004",
+      "source": "models/Mesh019.obj"
+    },
+    {
+      "first": 3362790,
+      "count": 21504,
+      "material": 40,
+      "object": 0,
+      "name": "CookerChrome_0005",
+      "source": "models/Mesh017.obj"
+    },
+    {
+      "first": 3384294,
+      "count": 110592,
+      "material": 37,
+      "object": 0,
+      "name": "CookerBlack_0005",
+      "source": "models/Mesh280.obj"
+    },
+    {
+      "first": 3494886,
+      "count": 39936,
+      "material": 37,
+      "object": 0,
+      "name": "CookerBlack_0006",
+      "source": "models/Mesh015.obj"
+    },
+    {
+      "first": 3534822,
+      "count": 2688,
+      "material": 40,
+      "object": 0,
+      "name": "CookerChrome_0006",
+      "source": "models/Mesh014.obj"
+    },
+    {
+      "first": 3537510,
+      "count": 345984,
+      "material": 37,
+      "object": 0,
+      "name": "CookerBlack_0007",
+      "source": "models/Mesh090.obj"
+    },
+    {
+      "first": 3883494,
+      "count": 28416,
+      "material": 39,
+      "object": 0,
+      "name": "CookerGlass",
+      "source": "models/Mesh206.obj"
+    },
+    {
+      "first": 3911910,
+      "count": 84,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0016",
+      "source": "models/Mesh228.obj"
+    },
+    {
+      "first": 3911994,
+      "count": 288,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0017",
+      "source": "models/Mesh111.obj"
+    },
+    {
+      "first": 3912282,
+      "count": 708,
+      "material": 12,
+      "object": 0,
+      "name": "ExtractorHood_0003",
+      "source": "models/Mesh168.obj"
+    },
+    {
+      "first": 3912990,
+      "count": 36,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0018",
+      "source": "models/Mesh148.obj"
+    },
+    {
+      "first": 3913026,
+      "count": 36,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0019",
+      "source": "models/Mesh013.obj"
+    },
+    {
+      "first": 3913062,
+      "count": 36,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0020",
+      "source": "models/Mesh012.obj"
+    },
+    {
+      "first": 3913098,
+      "count": 105,
+      "material": 33,
+      "object": 0,
+      "name": "Worktops_0003",
+      "source": "models/Mesh158.obj"
+    },
+    {
+      "first": 3913203,
+      "count": 27,
+      "material": 33,
+      "object": 0,
+      "name": "Worktops_0004",
+      "source": "models/Mesh237.obj"
+    },
+    {
+      "first": 3913230,
+      "count": 2004,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0021",
+      "source": "models/Mesh011.obj"
+    },
+    {
+      "first": 3915234,
+      "count": 84,
+      "material": 18,
+      "object": 0,
+      "name": "CupboardUnits_0022",
+      "source": "models/Mesh018.obj"
+    },
+    {
+      "first": 3915318,
+      "count": 876,
+      "material": 13,
+      "object": 0,
+      "name": "Walls_0002",
+      "source": "models/Mesh262.obj"
+    },
+    {
+      "first": 3916194,
+      "count": 165,
+      "material": 13,
+      "object": 0,
+      "name": "Walls_0003",
+      "source": "models/Mesh010.obj"
+    },
+    {
+      "first": 3916359,
+      "count": 84,
+      "material": 83,
+      "object": 0,
+      "name": "BlindEnds_0001",
+      "source": "models/Mesh212.obj"
+    },
+    {
+      "first": 3916443,
+      "count": 1440,
+      "material": 51,
+      "object": 0,
+      "name": "BlindStringKnob",
+      "source": "models/Mesh156.obj"
+    },
+    {
+      "first": 3917883,
+      "count": 36,
+      "material": 52,
+      "object": 0,
+      "name": "BlindString",
+      "source": "models/Mesh151.obj"
+    },
+    {
+      "first": 3917919,
+      "count": 1800,
+      "material": 84,
+      "object": 0,
+      "name": "BlindWoodStrip",
+      "source": "models/Mesh009.obj"
+    },
+    {
+      "first": 3919719,
+      "count": 4416,
+      "material": 50,
+      "object": 0,
+      "name": "Blinds_0001",
+      "source": "models/Mesh110.obj"
+    },
+    {
+      "first": 3924135,
+      "count": 168,
+      "material": 83,
+      "object": 0,
+      "name": "BlindEnds_0002",
+      "source": "models/Mesh118.obj"
+    },
+    {
+      "first": 3924303,
+      "count": 1152,
+      "material": 83,
+      "object": 0,
+      "name": "BlindEnds_0003",
+      "source": "models/Mesh008.obj"
+    },
+    {
+      "first": 3925455,
+      "count": 1536,
+      "material": 50,
+      "object": 0,
+      "name": "Blinds_0002",
+      "source": "models/Mesh007.obj"
+    },
+    {
+      "first": 3926991,
+      "count": 15552,
+      "material": 1,
+      "object": 1,
+      "name": "RadioHandle",
+      "source": "models/Mesh250.obj"
+    },
+    {
+      "first": 3942543,
+      "count": 10560,
+      "material": 4,
+      "object": 1,
+      "name": "RadioPlastic_0001",
+      "source": "models/Mesh021.obj"
+    },
+    {
+      "first": 3953103,
+      "count": 4224,
+      "material": 41,
+      "object": 1,
+      "name": "BushLogo_0001",
+      "source": "models/Mesh205.obj"
+    },
+    {
+      "first": 3957327,
+      "count": 12744,
+      "material": 41,
+      "object": 1,
+      "name": "BushLogo_0002",
+      "source": "models/Mesh067.obj"
+    },
+    {
+      "first": 3970071,
+      "count": 36,
+      "material": 44,
+      "object": 1,
+      "name": "RadioDialLine",
+      "source": "models/Mesh283.obj"
+    },
+    {
+      "first": 3970107,
+      "count": 3072,
+      "material": 43,
+      "object": 1,
+      "name": "RadioDialBack",
+      "source": "models/Mesh005.obj"
+    },
+    {
+      "first": 3973179,
+      "count": 2304,
+      "material": 42,
+      "object": 1,
+      "name": "RadioMetalRing",
+      "source": "models/Mesh016.obj"
+    },
+    {
+      "first": 3975483,
+      "count": 2880,
+      "material": 8,
+      "object": 1,
+      "name": "RadioGlass",
+      "source": "models/Mesh265.obj"
+    },
+    {
+      "first": 3978363,
+      "count": 4608,
+      "material": 4,
+      "object": 1,
+      "name": "RadioPlastic_0002",
+      "source": "models/Mesh006.obj"
+    },
+    {
+      "first": 3982971,
+      "count": 77856,
+      "material": 4,
+      "object": 1,
+      "name": "RadioPlastic_0003",
+      "source": "models/Mesh004.obj"
+    },
+    {
+      "first": 4060827,
+      "count": 9984,
+      "material": 0,
+      "object": 0,
+      "name": "ChromeHandle",
+      "source": "models/Mesh060.obj"
+    },
+    {
+      "first": 4070811,
+      "count": 25728,
+      "material": 4,
+      "object": 1,
+      "name": "RadioPlastic_0004",
+      "source": "models/Mesh123.obj"
+    },
+    {
+      "first": 4096539,
+      "count": 540,
+      "material": 2,
+      "object": 1,
+      "name": "RadioInside",
+      "source": "models/Mesh160.obj"
+    },
+    {
+      "first": 4097079,
+      "count": 8256,
+      "material": 3,
+      "object": 1,
+      "name": "RadioKnob",
+      "source": "models/Mesh051.obj"
+    },
+    {
+      "first": 4105335,
+      "count": 19008,
+      "material": 5,
+      "object": 1,
+      "name": "RadioSurround",
+      "source": "models/Mesh003.obj"
+    },
+    {
+      "first": 4124343,
+      "count": 15360,
+      "material": 85,
+      "object": 1,
+      "name": "RadioEdges_0001",
+      "source": "models/Mesh002.obj"
+    },
+    {
+      "first": 4139703,
+      "count": 3840,
+      "material": 85,
+      "object": 1,
+      "name": "RadioEdges_0002",
+      "source": "models/Mesh001.obj"
+    },
+    {
+      "first": 4143543,
+      "count": 52416,
+      "material": 32,
+      "object": 0,
+      "name": "WhitePot",
+      "source": "models/Mesh036.obj"
+    },
+    {
+      "first": 4195959,
+      "count": 104544,
+      "material": 34,
+      "object": 0,
+      "name": "Towel_0001",
+      "source": "models/Mesh070.obj"
+    },
+    {
+      "first": 4300503,
+      "count": 312,
+      "material": 34,
+      "object": 0,
+      "name": "Towel_0002",
+      "source": "models/Mesh101.obj"
+    },
+    {
+      "first": 4300815,
+      "count": 4704,
+      "material": 36,
+      "object": 0,
+      "name": "WallSocket_0004",
+      "source": "models/Mesh000.obj"
+    },
+    {
+      "first": 4305519,
+      "count": 25008,
+      "material": 56,
+      "object": 0,
+      "name": "Home",
+      "source": "models/Mesh217.obj"
+    }
+  ],
+  "materials": [
+    {
+      "name": "ChromeHandleBSDF",
+      "base": [
+        0.64,
+        0.64,
+        0.64,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioHandleBSDF",
+      "base": [
+        0.389509,
+        0.372589,
+        0.293747,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioInsideBSDF",
+      "base": [
+        0.015078,
+        0.015078,
+        0.015078,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioKnobBSDF",
+      "base": [
+        0.358375,
+        0.300936,
+        0.128617,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioPlasticBSDF",
+      "base": [
+        0.64,
+        0.600153,
+        0.43449,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioSurroundBSDF",
+      "base": [
+        0.066822,
+        0.028495,
+        0.013827,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "SteelPotBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "KettleGreenBSDF",
+      "base": [
+        0.0399472,
+        0.14198,
+        0.0033027,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioGlassBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "UtensilsBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.22360679774997896,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "MetalHandlesBSDF",
+      "base": [
+        0.510193,
+        0.510193,
+        0.510193,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.27386127875258304,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "SmallWorktopBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Worktopt-light.jpg",
+      "metallic": 0,
+      "roughness": 0.2,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "ExtractorHoodBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.282842712474619,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WallsBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "PlatesBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WineGlassesBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "TabletopBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Tabletop-light.jpg",
+      "metallic": 0,
+      "roughness": 0.15811388300841897,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "ChoppingBoardBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Chopping-Board.jpg",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CupboardUnitsBSDF",
+      "base": [
+        0.547857,
+        0.547857,
+        0.547857,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BookCoverBSDF",
+      "base": [
+        0.0805638,
+        0.081309,
+        0.0801467,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "LeftPageBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Kitchen-book-leftpage.jpg",
+      "metallic": 0,
+      "roughness": 0.22360679774997896,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BookPagesBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Kitchen-bookpage-large.jpg",
+      "metallic": 0,
+      "roughness": 0.22360679774997896,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CarrotsBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Kitchen-carrot-uv.png",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "TomatoesBSDF",
+      "base": [
+        0.592438,
+        0.0,
+        0.00293232,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "Pepper-GreenBSDF",
+      "base": [
+        0.0302565,
+        0.197516,
+        0.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "Pepper-YellowBSDF",
+      "base": [
+        1.0,
+        0.20471,
+        0.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "Pepper-RedBSDF",
+      "base": [
+        0.476177,
+        0.0,
+        0.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "MushroomsBSDF",
+      "base": [
+        0.300837,
+        0.281435,
+        0.243189,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "SlicedMushromsBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Kitchen-mushroom-texture.png",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "ChoppingKnifeBladeBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.1414213562373095,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "ChoppingKnifeHandleBSDF",
+      "base": [
+        0.028991,
+        0.028991,
+        0.028991,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "ChoppingKnifeEdgeBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WhitePotBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WorktopsBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Worktopt-light.jpg",
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "TowelBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Tea-Towel.jpg",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "TilesBSDF",
+      "base": [
+        0.394083,
+        0.325037,
+        0.263175,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WallSocketBSDF",
+      "base": [
+        0.571765,
+        0.563535,
+        0.559972,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CookerBlackBSDF",
+      "base": [
+        0.015396,
+        0.015396,
+        0.015396,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.282842712474619,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CookerIronBSDF",
+      "base": [
+        0.001373,
+        0.001373,
+        0.001373,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.1414213562373095,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CookerGlassBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CookerChromeBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BushLogoBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioMetalRingBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioDialBackBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "radio-dial-idea.jpg",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioDialLineBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.12,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "MicrowaveGlassBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "MicrowaveBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "MicrowaveBackBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "MicrowaveDigitalBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WindowFrameBSDF",
+      "base": [
+        0.572423,
+        0.572423,
+        0.572423,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BlindsBSDF",
+      "base": [
+        0.612066,
+        0.499505,
+        0.378676,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BlindStringKnobBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BlindStringBSDF",
+      "base": [
+        0.217638,
+        0.217638,
+        0.217638,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WindowLockBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.12,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "TableMatsBSDF",
+      "base": [
+        0.047366,
+        0.047366,
+        0.047366,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CutleryBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "HomeBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "Cushion1BSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "cushion-red.jpg",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "TableCrossBSDF",
+      "base": [
+        0.612066,
+        0.612066,
+        0.612066,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "PotHandlesBSDF",
+      "base": [
+        0.00631,
+        0.00631,
+        0.00631,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "KettleBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.22360679774997896,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "KettleHandleBSDF",
+      "base": [
+        0.00631,
+        0.00631,
+        0.00631,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BurnersBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BurnersTopBSDF",
+      "base": [
+        0.00631,
+        0.00631,
+        0.00631,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BreadBinHandleBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BreadBinFrontBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Worktopt-light.jpg",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BreadBinSidesBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Worktopt-light.jpg",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BreadBinTopBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Worktopt-light.jpg",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WoodTopBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Tabletop-light.jpg",
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CushionTiesBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "cushion-red.jpg",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CableBSDF",
+      "base": [
+        0.612066,
+        0.612066,
+        0.612066,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CeilingLightFittingBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "FloorBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "wood.jpg",
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CeilingBSDF",
+      "base": [
+        0.612066,
+        0.612066,
+        0.612066,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "MushroomEndsBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Kitchen-mushroom-texture.png",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "PepperStemsBSDF",
+      "base": [
+        0.136099,
+        0.284452,
+        0.00552174,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BulbBSDF",
+      "base": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "GroutBSDF",
+      "base": [
+        0.79311,
+        0.79311,
+        0.79311,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "LampCableBSDF",
+      "base": [
+        0.479179,
+        0.479179,
+        0.479179,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "LampBSDF",
+      "base": [
+        0.541798,
+        0.297653,
+        0.0528416,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.31622776601683794,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "LampInsideBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WindowBSDF",
+      "base": [
+        0.571765,
+        0.563535,
+        0.559972,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "SkirtingBSDF",
+      "base": [
+        0.578913,
+        0.578913,
+        0.578913,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BlindEndsBSDF",
+      "base": [
+        0.047366,
+        0.047366,
+        0.047366,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BlindWoodStripBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RadioEdgesBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.12,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    }
+  ]
+}

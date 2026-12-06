@@ -1,0 +1,7 @@
+# External host assessment plan
+
+The [previous direct-host screen](HOST_EXEC.md) failed on rare closure differences, moving outliers, irregular launches and confidence about transfer. Preserve those failures. Do not promote this path without resolving them. Test on the same two edited public inputs and one additional independently authored packet if admitted. No use of the hidden collection.
+
+First isolate the closure failure using independent kernel-local state, repeated stock, repeated compiled, reversed and previously reused state. Separate field, source, arrival and numerical failures. Inspect weighted results and real shipped films independently of that probe. Any disputed omission, structural mismatch, unexplained error above 0.001 peak or 0.00001 RMS linear, or motion and display regressions reopen acceptance. Keep stock fallback for unsupported graphs. Freeze any subsequent timing and accuracy protocol before acquisition.
+
+Use explicit spherical direct-only Cycles. Compare stock, Forward, earlier Fused and proposed guards at 1, 2, 4, 8, 16, adaptive and at least fixed 32. Keep ordinary host importance, MIS, output and edits. Compare equal counts, cost at equal accuracy, accuracy at equal cost and observed conventional samples to reach a quality level, including missing or inconclusive crossings. Price startup, staging, fallback and host overhead. Keep observer builds, derivatives and caches private and disposable. Establish prior art and adoption burden. No originality, legal, portability or 3× claim from timing alone.

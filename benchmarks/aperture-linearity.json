@@ -1,9 +1,0 @@
-{
-  "charts": 80,
-  "coefficientsCompared": 3840,
-  "largestAdditiveDiscrepancy": 7.216449660063518e-16,
-  "largestHalfIntensityDiscrepancy": 0,
-  "unpoweredReflected": 0,
-  "initialFieldDigest": "ed9166b30fb49694fcee9a775e0bf70f9cd8e714ae12d20d54cfd38e9f4f6369",
-  "returnedPoseDigest": "ed9166b30fb49694fcee9a775e0bf70f9cd8e714ae12d20d54cfd38e9f4f6369"
-}

@@ -1,0 +1,7 @@
+scene,mode,ownerGPU,gridGPU,readerGPU,firstGrid,laterGrid
+town,o,0.228,5.108,120.732,10.706,3.242
+town,batch,0.102,5.324,148.766,5.647,5.217
+town,gap,0.103,11.666,153.145,12.133,11.51
+second,o,0.458,9.025,184.438,8.31,9.263
+second,batch,0.47,18.821,192.641,18.81,18.825
+second,gap,0.472,23.296,209.276,21.932,23.75

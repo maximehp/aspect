@@ -38,19 +38,32 @@ export function createPoolRelease(base,buffer) {
   const modes=geometry.modes.map(([i,j])=>{
     const kx=i*Math.PI/geometry.length,kz=j*Math.PI/geometry.width,k=Math.hypot(kx,kz);
     const footprint=sinc(kx*side/2)*sinc(kz*side/2);
-    return {kx,kz,bottom:footprint*Math.cosh(k*(depth-draft))/Math.cosh(k*depth),
+    return {i,j,kx,kz,bottom:footprint*Math.cosh(k*(depth-draft))/Math.cosh(k*depth),
       average:footprint*(Math.sinh(k*depth)-Math.sinh(k*(depth-draft)))/(k*draft*Math.cosh(k*depth))};
   });
   const displacementMass=rho*side**2*draft;
   const lateralInertia=meta.corkAdded.map(a=>a+displacementMass);
+  // Rectangular modes share one horizontal phase for each axis index.
+  const axis = (max, extent) => {
+    const numbers = Float64Array.from({length:max+1}, (_,i)=>i*Math.PI/extent);
+    const cos = new Float64Array(numbers.length), sin = new Float64Array(numbers.length);
+    return {cos,sin,update(position){
+      for(let i=0;i<numbers.length;i++){
+        const a=numbers[i]*position;cos[i]=Math.cos(a);sin[i]=Math.sin(a);
+      }
+    }};
+  };
+  const alongX=axis(Math.max(...modes.map(w=>w.i)),geometry.length);
+  const alongZ=axis(Math.max(...modes.map(w=>w.j)),geometry.width);
   function horizontal(psi,eta,x,z) {
+    alongX.update(x);alongZ.update(z);
     const footprint=new Float64Array(m);
     const gx=new Float64Array(m),gz=new Float64Array(m);
     let vx=0,vz=0,uxx=0,uxz=0,uzz=0,slopeX=0,slopeZ=0;
     for(let j=0;j<m;j++){
-      const w=modes[j],ax=w.kx*x,az=w.kz*z,xx=Math.cos(ax),zz=Math.cos(az);
+      const w=modes[j],xx=alongX.cos[w.i],zz=alongZ.cos[w.j];
       footprint[j]=xx*zz*w.bottom;
-      const sx=Math.sin(ax),sz=Math.sin(az), dx=-w.kx*sx*zz, dz=-w.kz*xx*sz;
+      const sx=alongX.sin[w.i],sz=alongZ.sin[w.j], dx=-w.kx*sx*zz, dz=-w.kz*xx*sz;
       gx[j]=dx*w.average;gz[j]=dz*w.average;
       vx+=gx[j]*psi[j];vz+=gz[j]*psi[j];
       uxx-=w.kx*w.kx*xx*zz*w.average*psi[j];uzz-=w.kz*w.kz*xx*zz*w.average*psi[j];
@@ -64,7 +77,9 @@ export function createPoolRelease(base,buffer) {
     return p.pressure.map(({values,axes})=>{
       let sum=0;
       for(let i=0;i<values.length;i++) {
-        const proj=dot(axes.subarray(i*aug.length,(i+1)*aug.length),aug);
+        let proj=0;
+        const row=i*aug.length;
+        for(let j=0;j<aug.length;j++)proj+=axes[row+j]*aug[j];
         sum+=values[i]*proj*proj;
       }
       return rho*sum;
@@ -79,19 +94,28 @@ export function createPoolRelease(base,buffer) {
       const rhs=poses[0].coupling.map((c,i)=>y[end+5+i]-rho*dot(c,psi));
       for(let i=0;i<3;i++)v[i]=dot(inverse.slice(3*i,3*i+3),rhs);
     }
+    const impulse=[0,0,0], corr=[0,0,0];
+    // End-of-step loads need pressure and momentum only. A new interval
+    // evaluates its own derivative with that interval's inflow and drive.
+    if(measure){
+      for(const [p,w] of weights){
+        if(w===0)continue;
+        const force=pressure(p,psi,v);
+        for(let i=0;i<3;i++){
+          corr[i]+=w*force[i];
+          impulse[i]+=w*rho*(dot(p.coupling[i],psi)+dot(p.added.subarray(3*i,3*i+3),v));
+        }
+      }
+      return {v,impulse,corr};
+    }
     const eta=y.subarray(0,m);
     const cork=horizontal(psi,eta,cx+y[end+8],cz+y[end+9]);
     const dy=base.surfaceRate(y,free?0:travel,free?0:speed,cork.footprint);
-    const impulse=[0,0,0], corr=[0,0,0];
-    for(const [p,w] of weights){
-      if(w===0)continue;
-      if(free || measure){
-        const force=pressure(p,psi,v);
-        for(let i=0;i<3;i++)corr[i]+=w*force[i];
-      }
+    if(free){
+      const p=poses[0],force=pressure(p,psi,v);
       for(let i=0;i<3;i++){
-        if(free) for(let j=0;j<m;j++)dy[j]-=p.coupling[i][j]*v[i]/base.modeAreas[j];
-        if(measure) impulse[i]+=w*rho*(dot(p.coupling[i],psi)+dot(p.added.subarray(3*i,3*i+3),v));
+        corr[i]=force[i];
+        for(let j=0;j<m;j++)dy[j]-=p.coupling[i][j]*v[i]/base.modeAreas[j];
       }
     }
     dy.set(v,end+2);
@@ -111,13 +135,16 @@ export function createPoolRelease(base,buffer) {
     return {time:0,data:new Float64Array(end+12),travel:0,speed:0,free:false,v:[0,0,0],
       impulse:[0,0,0],corr:[0,0,0],load:[0,0,0]};
   }
-  function step(s,h,acceleration){
+  function observations(s){
+    return s.impulse?s:evaluate(s.data,s.travel,s.speed,s.free,true);
+  }
+  function advance(s,h,acceleration){
     if(!(h>0 && h<=.03) || !(acceleration===null || Number.isFinite(acceleration)))throw RangeError('Invalid release step');
     const free=acceleration===null, a=acceleration??0;
     let y=s.data;
     if(free && !s.free){
       if(Math.abs(s.travel)+Math.abs(s.speed)>1e-7)throw RangeError('Release requires the held rest pose');
-      y=y.slice();y.set(s.impulse,end+5);
+      y=y.slice();y.set(observations(s).impulse,end+5);
     }
     if(!free && s.free)throw Error('Cannot reattach a released paddle');
     const xm=s.travel+h*s.speed/2+h*h*a/8, vm=s.speed+h*a/2;
@@ -127,9 +154,12 @@ export function createPoolRelease(base,buffer) {
     const A=evaluate(y,s.travel,s.speed,free).dy, B=evaluate(shifted(A,h/2),xm,vm,free).dy;
     const C=evaluate(shifted(B,h/2),xm,vm,free).dy, D=evaluate(shifted(C,h),x,v,free).dy;
     const data=y.map((value,i)=>value+h*(A[i]+2*B[i]+2*C[i]+D[i])/6);
-    const result=evaluate(data,x,v,free,true);
-    const load=result.impulse.map((p,i)=>(s.impulse[i]-p)/h+(result.corr[i]+s.corr[i])/2);
-    return {time:s.time+h,travel:x,speed:v,free,data,v:result.v,load,impulse:result.impulse,corr:result.corr};
+    return {time:s.time+h,travel:x,speed:v,free,data};
   }
-  return {geometry,initial,step};
+  function step(s,h,acceleration){
+    const next=advance(s,h,acceleration),previous=observations(s),result=observations(next);
+    const load=result.impulse.map((p,i)=>(previous.impulse[i]-p)/h+(result.corr[i]+previous.corr[i])/2);
+    return {...next,v:result.v,impulse:result.impulse,corr:result.corr,load};
+  }
+  return {geometry,initial,step,advance};
 }

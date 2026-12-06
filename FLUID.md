@@ -15,13 +15,23 @@ The material is inviscid Euler–Korteweg with a synthetic quartic energy and gr
 | Right lobe’s transverse velocity change at 0.160 | 0.242843 | 0.242972 |
 | Left lobe’s transverse velocity change at 0.160 | 0.00000097 | 0.00000025 |
 
-All three tested density thresholds, 1.998, 2.000 and 2.002, gave one connected dense phase at rest and two after separation. At 0.120 the continuous density over the entire middle plane is bounded above by 1.9890 and over the periodic seam by 1.7841. These bounds use the Fourier coefficients to bound interpolation error between observations. Dense points on opposite sides therefore cannot be connected through the vapor in the represented field. Exact enumeration of all possible sub-resolution islands remains open. Total mass stayed at 422.42951349. A smooth potential impulse concentrated on the right lobe at 0.120 produced the responses above, measured against a no-impulse run. Its forcing profile extends into the intervening vapor. In a separate run, reversing the velocity field at 0.120 returned the two lobes to a connected bridge at 0.240. The summed density-coefficient error bounds the pointwise return error by 5.2 × 10⁻¹⁰. [Measurements and controls](benchmarks/capillary-division.json) · [Reference refinements](benchmarks/capillary-division-reference.json)
+All three tested density thresholds, 1.998, 2.000 and 2.002, gave one connected dense phase at rest and two after separation. At 0.120 the continuous density over the entire middle plane is bounded above by 1.9890 and over the periodic seam by 1.7841. These bounds use the Fourier coefficients to bound interpolation error between observations. Dense points on opposite sides therefore cannot be connected through the vapor in the represented field. Exact enumeration of all possible sub-resolution islands remains open. Total mass stayed at 422.42951349. A smooth potential impulse concentrated on the right lobe at 0.120 produced the responses above, measured against a no-impulse run. Its forcing profile extends into the intervening vapor. In a separate run, reversing the velocity field at 0.120 returned the two lobes to a connected bridge at 0.240. The summed density-coefficient error bounds the pointwise return error by 5.2 × 10⁻¹⁰.
 
 **Representation cost.** The starting density uses four conjugate harmonic pairs and a mean. At the measured split the degree-nine state occupied all 579 pairs. A snapshot kept 278 pairs under pointwise density and speed error budgets of 0.001, preserving mass and correcting total momentum through uniform drift. Restoring it and applying the same law for another 0.040 changed the measured gap by 0.00013 and the right-side speed by 0.000023. These future errors were measured for this intervention. A uniform resting field advances directly for arbitrary elapsed time. The intricate bridge activated a 13.9 MB product table and cost about 23 ms per 0.004-model-time update on this machine, excluding rendering. The dense working state is restored for evolution. A compact saved description and a cheap ongoing calculation are separate milestones. [Reproduction and conservation tests](scripts/check-capillary-division.mjs)
 
-This experiment uses synthetic liquid and vapor. Applying this transition to the paddle pool requires a local handoff that preserves mass, momentum, waves and body reactions. General coalescence, vorticity, moving solid boundaries and a bound on which coefficients can safely be discarded through later interventions remain open. [Tracked obligations](OPEN_WORK.md#water-behavior-and-the-future-pool-scene--b13--h07)
+This experiment uses synthetic liquid and vapor. Applying this transition to the paddle pool requires a local handoff that preserves mass, momentum, waves and body reactions. General coalescence, vorticity, moving solid boundaries and a bound on which coefficients can safely be discarded through later interventions remain open. [Tracked obligations](OPEN_WORK.md#water-and-fluid)
 
-Run `node scripts/check-capillary-division.mjs` for the regression. To regenerate both datasets, run `uv run --script scripts/reference-bridge-impulse.py /tmp/bridge-reference.json 32 64 96` followed by `node scripts/check-capillary-division.mjs /tmp/bridge-reference.json /tmp/bridge-result.json`.
+Regenerate the independent reference and run the regression in disposable storage.
+
+```sh
+(
+set -e
+d=$(mktemp -d)
+trap 'rm -r "$d"' EXIT
+uv run --script scripts/reference-bridge-impulse.py "$d/reference.json" 32 64 96
+node scripts/check-capillary-division.mjs "$d/reference.json"
+)
+```
 
 ## Releasing the paddle into the returning wave
 
@@ -34,7 +44,7 @@ The same submerged blade finishes its 10 cm mixed stroke at 0.72 s. Its actuator
 | Peak roll angle | 0.721 mrad | 0.661 mrad |
 | Peak absolute water torque, 30 ms average | 0.1494 N·m | 0.1452 N·m |
 
-Comparing synchronized trajectories every 3 ms, the largest center-to-center differences were 0.0192 mm for the paddle and 0.259 mm for the cork. Roll angles differed by at most 0.0602 mrad. Comparing the 12 m pool to a second pool with the far wall at 24 m isolates a peak 0.435 mm of sideways cork motion in Aspect and 0.410 mm in the volume solve. The same control changed the released paddle center trajectory by up to 2.204 mm and 2.183 mm respectively. Quiet-water releases gave zero motion and torque. A lateral impulse to the cork in still water also launched a wave. [Trajectory and torque plots](benchmarks/pool-release-comparison.png) · [Tabulated results](benchmarks/pool-release-comparison.json) · [Synchronized traces](benchmarks/pool-release-traces.csv.gz)
+Comparing synchronized trajectories every 3 ms, the largest center-to-center differences were 0.0192 mm for the paddle and 0.259 mm for the cork. Roll angles differed by at most 0.0602 mrad. Comparing the 12 m pool to a second pool with the far wall at 24 m isolates a peak 0.435 mm of sideways cork motion in Aspect and 0.410 mm in the volume solve. The same control changed the released paddle center trajectory by up to 2.204 mm and 2.183 mm respectively. Quiet-water releases gave zero motion and torque. A lateral impulse to the cork in still water also launched a wave.
 
 **Wall gap.** The material velocity on the blade uses the same panel potentials that enter the pressure calculation. Facewise gradients supply the slip velocity. The reconstruction averages it at mesh vertices and enforces tangency to each incident face at edges. We integrated 318 labels in world coordinates with four-stage Runge–Kutta through the drive, hold and release. The labels slid up to 140 mm along the finite blade. The gap calculation measures shortest distance to the concave extruded polygon independently of the field interpolation. The largest absolute gap over the full protocol was 0.06085 mm at 60 Hz and 0.01509 mm at 120 Hz. Against the independent moving blade pose the corresponding maxima were 0.06085 and 0.05006 mm. These are observed gaps for the tested labels and trace reconstruction. [Wall audit](scripts/check-pool-release-wall.py)
 
@@ -42,21 +52,26 @@ Comparing synchronized trajectories every 3 ms, the largest center-to-center dif
 
 **Geometry and cost.** The runtime advances 503 wave modes and the body coordinates with a 10 ms physics step. It interpolates precomputed operators along the driven stroke and uses the rest-pose radiation operator for the few millimetres of released motion. Geometry assembly and factorization occur offline. The cork samples water pressure over its moving footprint and exchanges lateral impulse through the relative kinetic energy of the cork and its added water mass. A half-space boundary solve gave 0.0260 kg of added mass per horizontal axis, versus 0.0253 kg on a finer cork mesh. The independent solve fits quadratic tetrahedra around the actual blade and cork, solves for three translations of the cork, and integrates pressure and free rigid motion. Its finest run used 125,203 tetrahedra, 5,274 blade faces and 12 ms steps. An additional reference used seven free-phase blade poses from a preceding independent trajectory. Its paddle center agreed with the finest reference within 0.003 mm. Increasing the Aspect blade from 1,990 to 2,956 panels changed its paddle and cork trajectories by under 0.005 mm. The browser uses the 1,990-panel geometry. [Runtime](src/fluid/pool-release.js) · [Independent free-body solve](scripts/reference-pool-release.py)
 
-The comparison covers a small-wave release with a fully submerged paddle and a translating, upright cork. The across-pool displacement changes direction. Steady net drift over many wave cycles, arbitrary paddle poses, cork tilt, vortex shedding, surface entry and full-room cost remain open. [Work record](OPEN_WORK.md#water-behavior-and-the-future-pool-scene--b13--h07)
+The comparison covers a small-wave release with a fully submerged paddle and a translating, upright cork. The across-pool displacement changes direction. Steady net drift over many wave cycles, arbitrary paddle poses, cork tilt, vortex shedding, surface entry and full-room cost remain open. [Work record](OPEN_WORK.md#water-and-fluid)
 
-Run `node scripts/check-pool-release.mjs` for the shipped runtime regression. To repeat the independent trajectory and wall checks from the repository root, run the commands below with Node and uv installed. The wall file contains geometry-dependent boundary potentials. The state file contains the actual runtime wave and body history for the offline material-label audit.
+To repeat the independent trajectory and wall checks from the repository root, run the commands below with Node and uv installed. The wall file contains geometry-dependent boundary potentials. The state file contains the actual runtime wave and body history for the offline material-label audit.
 
 ```sh
-mkdir -p /tmp/aspect-release
-uv run --script scripts/reference-pool-release.py /tmp/aspect-release/refined.csv --resolution .52 --blade-scale .68 --dt .012
-uv run --script scripts/compile-pool-release.py /tmp/aspect-release/operator.gz --wall /tmp/aspect-release/wall.npz
-node scripts/measure-pool-release.mjs /tmp/aspect-release/aspect.csv /tmp/aspect-release/state.bin benchmarks/pool-wave-operator.bin.gz /tmp/aspect-release/operator.gz .005
-uv run --script scripts/check-pool-release-wall.py /tmp/aspect-release/wall.npz /tmp/aspect-release/state.bin /tmp/aspect-release/refined.csv /tmp/aspect-release/wall60.json --hz 60
-uv run --script scripts/check-pool-release-wall.py /tmp/aspect-release/wall.npz /tmp/aspect-release/state.bin /tmp/aspect-release/refined.csv /tmp/aspect-release/wall120.json --hz 120
-node scripts/measure-pool-release.mjs /tmp/aspect-release/aspect.csv
-node scripts/measure-pool-release.mjs /tmp/aspect-release/quiet.csv - benchmarks/pool-wave-operator.bin.gz /tmp/aspect-release/operator.gz .01 quiet
-uv run --script scripts/reference-pool-release.py /tmp/aspect-release/quiet-ref.csv --quiet --resolution 1.2 --dt .03
-uv run --script scripts/compare-pool-release.py /tmp/aspect-release /tmp/aspect-release/report
+(
+set -e
+d=$(mktemp -d)
+trap 'rm -r "$d"' EXIT
+uv run --script scripts/reference-pool-release.py "$d/refined.csv" --resolution .52 --blade-scale .68 --dt .012
+uv run --script scripts/compile-pool-release.py "$d/operator.gz" --wall "$d/wall.npz"
+node scripts/measure-pool-release.mjs "$d/aspect.csv" "$d/state.bin" benchmarks/pool-wave-operator.bin.gz "$d/operator.gz" .005
+uv run --script scripts/check-pool-release-wall.py "$d/wall.npz" "$d/state.bin" "$d/refined.csv" "$d/wall60.json" --hz 60
+uv run --script scripts/check-pool-release-wall.py "$d/wall.npz" "$d/state.bin" "$d/refined.csv" "$d/wall120.json" --hz 120
+node scripts/measure-pool-release.mjs "$d/aspect.csv"
+node scripts/measure-pool-release.mjs "$d/quiet.csv" - benchmarks/pool-wave-operator.bin.gz "$d/operator.gz" .01 quiet
+uv run --script scripts/reference-pool-release.py "$d/quiet-ref.csv" --quiet --resolution 1.2 --dt .03
+uv run --script scripts/compare-pool-release.py "$d" "$d/report"
+node scripts/check-pool-release.mjs "$d/report/pool-release-traces.csv.gz"
+)
 ```
 
 ## The far-wall return and the off-center cork
@@ -65,7 +80,7 @@ The fully submerged paddle is centered at length 5.20 m and width 2.15 m in the 
 
 The independent volume solver meshes the actual paddle and submerged cork as holes in the water. It solves for a velocity potential on quadratic tetrahedra, evolves independent nodal surface elevations, integrates Bernoulli pressure on the paddle, and solves jointly for cork heave including fluid inertia. The 12 m reference uses 72,498 tetrahedra and 18,420 surface unknowns. Aspect instead integrates the wetted paddle boundary at five poses, then advances 503 analytic gravity-wave modes. Pressure under the cork is averaged over its footprint at its actual draft. The cork responds to that pressure and pushes back on the same modes. The browser loads an 850,114-byte compressed geometry operator and performs zero geometry solves during playback. [Volume solver](scripts/reference-pool-wave.py) · [Boundary solver](scripts/pool-panel-wave.py) · [Live update](src/fluid/pool-echo.js)
 
-To isolate the far wall, repeat both simulations with that wall at 24 m and subtract the signals at the original observation points. This removes the direct wave and the responses common to both pools. Extending the reference again to 36 m changed cork height by 0.027 mm RMS and at most 0.089 mm over the 3.5–9.5 s comparison window on the 0.65 mesh. The 24 m control therefore resolves the reflected crest, with measurable uncertainty in its precise height. Both undriven controls gave zero force and heave. The live display gives total heave, which includes the direct wave and other reflections. [Comparison curves](benchmarks/pool-wave-comparison.png) · [Numerical results](benchmarks/pool-wave-comparison.json)
+To isolate the far wall, repeat both simulations with that wall at 24 m and subtract the signals at the original observation points. This removes the direct wave and the responses common to both pools. Extending the reference again to 36 m changed cork height by 0.027 mm RMS and at most 0.089 mm over the 3.5–9.5 s comparison window on the 0.65 mesh. The 24 m control therefore resolves the reflected crest, with measurable uncertainty in its precise height. Both undriven controls gave zero force and heave. The live display gives total heave, which includes the direct wave and other reflections.
 
 | Observable | Independent 3D solve | Aspect |
 | --- | ---: | ---: |
@@ -80,22 +95,27 @@ To isolate the far wall, repeat both simulations with that wall at 24 m and subt
 
 Forces are dynamic water loads, averaged on the same 30 ms intervals. Surface and cork signals use the same clock without time alignment. The relative RMS differences over the drive were 2.53% in horizontal force, 1.69% in vertical force and 12.6% in roll moment. Using a finer blade mesh and a 7.5 ms time step in a separate short run gave 483 N and 8.41 N·m, leaving a 10.6% moment waveform difference. The reflected cork waveform differed by 1.62% RMS. In two successive complete volume meshes its return crest changed from 1.345 to 1.373 mm. The 24 m fine-mesh run ended with a relative held-energy change of 0.00032% and a volume residual below 5 × 10⁻¹⁷ m³.
 
-The earlier 35-mode local velocity construction gave a 2,983 N horizontal peak and a 3.742 mm reflected cork crest. Refining the blade pressure model reduced that force error. Differentiating the added kinetic energy with respect to blade pose reduced the roll waveform difference from 47.5% to 12.6%. Evaluating cork pressure at its submerged base reduced the total cork excursion from 3.386 to 3.134 mm. On an M1 Pro, the live solver's 10 ms physics update took about 0.55 ms median and 0.63–0.77 ms p95 across two runs in Node, excluding drawing and offline setup. [Independent samples at 30 ms intervals](benchmarks/pool-wave-traces.csv.gz) · [Runtime regression](scripts/check-pool-echo.mjs)
+The earlier 35-mode local velocity construction gave a 2,983 N horizontal peak and a 3.742 mm reflected cork crest. Refining the blade pressure model reduced that force error. Differentiating the added kinetic energy with respect to blade pose reduced the roll waveform difference from 47.5% to 12.6%. Evaluating cork pressure at its submerged base reduced the total cork excursion from 3.386 to 3.134 mm. On an M1 Pro, the live solver's 10 ms physics update took about 0.55 ms median and 0.63–0.77 ms p95 across two runs in Node, excluding drawing and offline setup. Independent samples at 30 ms intervals · [Runtime regression](scripts/check-pool-echo.mjs)
 
-Both solvers assume inviscid, initially irrotational water, small free-surface waves and slip at the solids. The cork can move vertically. Vortex shedding, free cork drift and physical tank measurements remain open. The earlier 1 mm material-wall check and free-release impulse apply to the earlier velocity construction. Repeating both with the revised pressure model remains open. [Tracked work](OPEN_WORK.md#water-behavior-and-the-future-pool-scene--b13--h07)
+Both solvers assume inviscid, initially irrotational water, small free-surface waves and slip at the solids. The cork can move vertically. Vortex shedding, free cork drift and physical tank measurements remain open. The earlier 1 mm material-wall check and free-release impulse apply to the earlier velocity construction. Repeating both with the revised pressure model remains open. [Tracked work](OPEN_WORK.md#water-and-fluid)
 
-Run the shipped regression with `node scripts/check-pool-echo.mjs`. To regenerate the two independent simulations and the main comparison, run the following from the repository root with Node and uv installed. The optional `--operator FILE` on the 12 m panel run regenerates the browser asset. Archived CSV load columns use N or N·m and displacement columns use metres.
+To regenerate the two independent simulations and the main comparison, run the following from the repository root with Node and uv installed. The optional `--operator FILE` on the 12 m panel run regenerates the browser asset. Archived CSV load columns use N or N·m and displacement columns use metres.
 
 ```sh
-mkdir -p /tmp/aspect-wave
+(
+set -e
+d=$(mktemp -d)
+trap 'rm -r "$d"' EXIT
 for length in 12 24; do
-  uv run --script scripts/reference-pool-wave.py "/tmp/aspect-wave/p2-${length}-.52.csv" --length "$length" --resolution .52 --dt .015
-  uv run --script scripts/pool-panel-wave.py "/tmp/aspect-wave/draft${length}.csv" --length "$length" --panel .065 --cutoff 10 --knots 5
-  node scripts/measure-pool-wave.mjs "/tmp/aspect-wave/a${length}.csv" "$length"
+  uv run --script scripts/reference-pool-wave.py "${d}/p2-${length}-.52.csv" --length "$length" --resolution .52 --dt .015
+  uv run --script scripts/pool-panel-wave.py "${d}/draft${length}.csv" --length "$length" --panel .065 --cutoff 10 --knots 5
+  node scripts/measure-pool-wave.mjs "${d}/a${length}.csv" "$length"
 done
-uv run --script scripts/reference-pool-wave.py /tmp/aspect-wave/quiet.csv --quiet --resolution 1.1
-node scripts/check-pool-echo.mjs /tmp/aspect-wave/browser.csv
-uv run --script scripts/compare-pool-wave.py /tmp/aspect-wave /tmp/aspect-wave/report
+uv run --script scripts/reference-pool-wave.py "$d/quiet.csv" --quiet --resolution 1.1
+node scripts/check-pool-echo.mjs --generate "$d/browser.csv"
+uv run --script scripts/compare-pool-wave.py "$d" "$d/report"
+node scripts/check-pool-echo.mjs "$d/report/pool-wave-traces.csv.gz"
+)
 ```
 
 ## A 10 cm paddle stroke in the 12 m pool

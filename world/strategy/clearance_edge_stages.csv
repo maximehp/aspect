@@ -1,0 +1,7 @@
+scene,mode,ownerGPU,gridGPU,readerGPU,firstGrid,laterGrid
+town,o,0.519,5.441,124.918,11.784,3.327
+town,edge,0.103,7.979,150.878,8.97,7.648
+town,nearEdge,0.103,7.835,144.713,8.178,7.72
+second,o,0.635,9.011,179.187,8.341,9.234
+second,edge,0.458,27.416,221.015,25.76,27.968
+second,nearEdge,0.453,29.219,225.595,27.284,29.864

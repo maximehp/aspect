@@ -1,0 +1,728 @@
+{
+  "vertices": "vertices.bin",
+  "indices": "indices.bin",
+  "draws": [
+    {
+      "first": 0,
+      "count": 22359,
+      "material": 0,
+      "object": 0,
+      "node": 1,
+      "mesh": 0,
+      "primitive": 0
+    },
+    {
+      "first": 22359,
+      "count": 1197,
+      "material": 1,
+      "object": 0,
+      "node": 3,
+      "mesh": 2,
+      "primitive": 0
+    },
+    {
+      "first": 23556,
+      "count": 48,
+      "material": 0,
+      "object": 0,
+      "node": 5,
+      "mesh": 4,
+      "primitive": 0
+    },
+    {
+      "first": 23604,
+      "count": 38292,
+      "material": 1,
+      "object": 0,
+      "node": 10,
+      "mesh": 5,
+      "primitive": 0
+    },
+    {
+      "first": 61896,
+      "count": 12288,
+      "material": 2,
+      "object": 1,
+      "node": 13,
+      "mesh": 7,
+      "primitive": 0
+    },
+    {
+      "first": 74184,
+      "count": 48,
+      "material": 3,
+      "object": 2,
+      "node": 16,
+      "mesh": 9,
+      "primitive": 0
+    },
+    {
+      "first": 74232,
+      "count": 48,
+      "material": 3,
+      "object": 3,
+      "node": 19,
+      "mesh": 11,
+      "primitive": 0
+    },
+    {
+      "first": 74280,
+      "count": 48,
+      "material": 3,
+      "object": 0,
+      "node": 22,
+      "mesh": 12,
+      "primitive": 0
+    },
+    {
+      "first": 74328,
+      "count": 48,
+      "material": 3,
+      "object": 0,
+      "node": 25,
+      "mesh": 13,
+      "primitive": 0
+    },
+    {
+      "first": 74376,
+      "count": 48,
+      "material": 3,
+      "object": 0,
+      "node": 28,
+      "mesh": 14,
+      "primitive": 0
+    },
+    {
+      "first": 74424,
+      "count": 42,
+      "material": 4,
+      "object": 0,
+      "node": 33,
+      "mesh": 16,
+      "primitive": 0
+    },
+    {
+      "first": 74466,
+      "count": 2658,
+      "material": 5,
+      "object": 0,
+      "node": 33,
+      "mesh": 16,
+      "primitive": 1
+    },
+    {
+      "first": 77124,
+      "count": 105,
+      "material": 6,
+      "object": 0,
+      "node": 33,
+      "mesh": 16,
+      "primitive": 2
+    },
+    {
+      "first": 77229,
+      "count": 474,
+      "material": 7,
+      "object": 0,
+      "node": 33,
+      "mesh": 16,
+      "primitive": 3
+    },
+    {
+      "first": 77703,
+      "count": 30,
+      "material": 8,
+      "object": 0,
+      "node": 33,
+      "mesh": 16,
+      "primitive": 4
+    },
+    {
+      "first": 77733,
+      "count": 84,
+      "material": 4,
+      "object": 0,
+      "node": 36,
+      "mesh": 18,
+      "primitive": 0
+    },
+    {
+      "first": 77817,
+      "count": 1296,
+      "material": 5,
+      "object": 0,
+      "node": 36,
+      "mesh": 18,
+      "primitive": 1
+    },
+    {
+      "first": 79113,
+      "count": 78,
+      "material": 6,
+      "object": 0,
+      "node": 36,
+      "mesh": 18,
+      "primitive": 2
+    },
+    {
+      "first": 79191,
+      "count": 474,
+      "material": 7,
+      "object": 0,
+      "node": 36,
+      "mesh": 18,
+      "primitive": 3
+    },
+    {
+      "first": 79665,
+      "count": 30,
+      "material": 8,
+      "object": 0,
+      "node": 36,
+      "mesh": 18,
+      "primitive": 4
+    },
+    {
+      "first": 79695,
+      "count": 36,
+      "material": 4,
+      "object": 0,
+      "node": 39,
+      "mesh": 20,
+      "primitive": 0
+    },
+    {
+      "first": 79731,
+      "count": 1404,
+      "material": 5,
+      "object": 0,
+      "node": 39,
+      "mesh": 20,
+      "primitive": 1
+    },
+    {
+      "first": 81135,
+      "count": 84,
+      "material": 6,
+      "object": 0,
+      "node": 39,
+      "mesh": 20,
+      "primitive": 2
+    },
+    {
+      "first": 81219,
+      "count": 264,
+      "material": 7,
+      "object": 0,
+      "node": 39,
+      "mesh": 20,
+      "primitive": 3
+    },
+    {
+      "first": 81483,
+      "count": 60,
+      "material": 8,
+      "object": 0,
+      "node": 39,
+      "mesh": 20,
+      "primitive": 4
+    },
+    {
+      "first": 81543,
+      "count": 24,
+      "material": 4,
+      "object": 0,
+      "node": 42,
+      "mesh": 22,
+      "primitive": 0
+    },
+    {
+      "first": 81567,
+      "count": 618,
+      "material": 5,
+      "object": 0,
+      "node": 42,
+      "mesh": 22,
+      "primitive": 1
+    },
+    {
+      "first": 82185,
+      "count": 36,
+      "material": 6,
+      "object": 0,
+      "node": 42,
+      "mesh": 22,
+      "primitive": 2
+    },
+    {
+      "first": 82221,
+      "count": 150,
+      "material": 7,
+      "object": 0,
+      "node": 42,
+      "mesh": 22,
+      "primitive": 3
+    },
+    {
+      "first": 82371,
+      "count": 30,
+      "material": 8,
+      "object": 0,
+      "node": 42,
+      "mesh": 22,
+      "primitive": 4
+    },
+    {
+      "first": 82401,
+      "count": 108,
+      "material": 4,
+      "object": 0,
+      "node": 45,
+      "mesh": 24,
+      "primitive": 0
+    },
+    {
+      "first": 82509,
+      "count": 1794,
+      "material": 5,
+      "object": 0,
+      "node": 45,
+      "mesh": 24,
+      "primitive": 1
+    },
+    {
+      "first": 84303,
+      "count": 114,
+      "material": 6,
+      "object": 0,
+      "node": 45,
+      "mesh": 24,
+      "primitive": 2
+    },
+    {
+      "first": 84417,
+      "count": 321,
+      "material": 7,
+      "object": 0,
+      "node": 45,
+      "mesh": 24,
+      "primitive": 3
+    },
+    {
+      "first": 84738,
+      "count": 30,
+      "material": 8,
+      "object": 0,
+      "node": 45,
+      "mesh": 24,
+      "primitive": 4
+    },
+    {
+      "first": 84768,
+      "count": 36,
+      "material": 4,
+      "object": 0,
+      "node": 48,
+      "mesh": 26,
+      "primitive": 0
+    },
+    {
+      "first": 84804,
+      "count": 654,
+      "material": 5,
+      "object": 0,
+      "node": 48,
+      "mesh": 26,
+      "primitive": 1
+    },
+    {
+      "first": 85458,
+      "count": 60,
+      "material": 6,
+      "object": 0,
+      "node": 48,
+      "mesh": 26,
+      "primitive": 2
+    },
+    {
+      "first": 85518,
+      "count": 264,
+      "material": 7,
+      "object": 0,
+      "node": 48,
+      "mesh": 26,
+      "primitive": 3
+    },
+    {
+      "first": 85782,
+      "count": 60,
+      "material": 8,
+      "object": 0,
+      "node": 48,
+      "mesh": 26,
+      "primitive": 4
+    },
+    {
+      "first": 85842,
+      "count": 24,
+      "material": 4,
+      "object": 0,
+      "node": 51,
+      "mesh": 28,
+      "primitive": 0
+    },
+    {
+      "first": 85866,
+      "count": 1026,
+      "material": 5,
+      "object": 0,
+      "node": 51,
+      "mesh": 28,
+      "primitive": 1
+    },
+    {
+      "first": 86892,
+      "count": 36,
+      "material": 6,
+      "object": 0,
+      "node": 51,
+      "mesh": 28,
+      "primitive": 2
+    },
+    {
+      "first": 86928,
+      "count": 150,
+      "material": 7,
+      "object": 0,
+      "node": 51,
+      "mesh": 28,
+      "primitive": 3
+    },
+    {
+      "first": 87078,
+      "count": 30,
+      "material": 8,
+      "object": 0,
+      "node": 51,
+      "mesh": 28,
+      "primitive": 4
+    },
+    {
+      "first": 87108,
+      "count": 108,
+      "material": 4,
+      "object": 0,
+      "node": 54,
+      "mesh": 30,
+      "primitive": 0
+    },
+    {
+      "first": 87216,
+      "count": 840,
+      "material": 5,
+      "object": 0,
+      "node": 54,
+      "mesh": 30,
+      "primitive": 1
+    },
+    {
+      "first": 88056,
+      "count": 84,
+      "material": 6,
+      "object": 0,
+      "node": 54,
+      "mesh": 30,
+      "primitive": 2
+    },
+    {
+      "first": 88140,
+      "count": 321,
+      "material": 7,
+      "object": 0,
+      "node": 54,
+      "mesh": 30,
+      "primitive": 3
+    },
+    {
+      "first": 88461,
+      "count": 30,
+      "material": 8,
+      "object": 0,
+      "node": 54,
+      "mesh": 30,
+      "primitive": 4
+    },
+    {
+      "first": 88491,
+      "count": 36,
+      "material": 4,
+      "object": 0,
+      "node": 57,
+      "mesh": 32,
+      "primitive": 0
+    },
+    {
+      "first": 88527,
+      "count": 702,
+      "material": 5,
+      "object": 0,
+      "node": 57,
+      "mesh": 32,
+      "primitive": 1
+    },
+    {
+      "first": 89229,
+      "count": 60,
+      "material": 6,
+      "object": 0,
+      "node": 57,
+      "mesh": 32,
+      "primitive": 2
+    },
+    {
+      "first": 89289,
+      "count": 264,
+      "material": 7,
+      "object": 0,
+      "node": 57,
+      "mesh": 32,
+      "primitive": 3
+    },
+    {
+      "first": 89553,
+      "count": 30,
+      "material": 8,
+      "object": 0,
+      "node": 57,
+      "mesh": 32,
+      "primitive": 4
+    },
+    {
+      "first": 89583,
+      "count": 36,
+      "material": 4,
+      "object": 0,
+      "node": 60,
+      "mesh": 34,
+      "primitive": 0
+    },
+    {
+      "first": 89619,
+      "count": 1434,
+      "material": 5,
+      "object": 0,
+      "node": 60,
+      "mesh": 34,
+      "primitive": 1
+    },
+    {
+      "first": 91053,
+      "count": 84,
+      "material": 6,
+      "object": 0,
+      "node": 60,
+      "mesh": 34,
+      "primitive": 2
+    },
+    {
+      "first": 91137,
+      "count": 264,
+      "material": 7,
+      "object": 0,
+      "node": 60,
+      "mesh": 34,
+      "primitive": 3
+    },
+    {
+      "first": 91401,
+      "count": 30,
+      "material": 8,
+      "object": 0,
+      "node": 60,
+      "mesh": 34,
+      "primitive": 4
+    }
+  ],
+  "materials": [
+    {
+      "name": "GrassMaterial",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "map-618b66d0667cb0f4940da70bcfe326b6a40bcb258cdca4ff8226160276196651.png",
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "CementMaterial",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "map-a3d2d7f538a15da438afba429225c7db40f13651d1be3b4528fb88ef7e2674c9.png",
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "HugeTireMaterial",
+      "base": [
+        0.0382774770259857,
+        0.0382774770259857,
+        0.0382774770259857,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "RampMaterial",
+      "base": [
+        0.99999988079071,
+        0.401978194713593,
+        0.0262413285672665,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "house",
+      "base": [
+        0.798397421836853,
+        0.731278538703918,
+        0.335510164499283,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.3,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "dark",
+      "base": [
+        0.00453571043908596,
+        0.000807383854407817,
+        0.000264068105025217,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.2,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "roof",
+      "base": [
+        0.0261730886995792,
+        0.00194256962276995,
+        0.00159958971198648,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.7,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "yellow",
+      "base": [
+        0.2734195291996,
+        0.193076476454735,
+        0.0147545663639903,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "chimney",
+      "base": [
+        0.2,
+        0.0528690591454506,
+        0.04,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveTexture": null
+    }
+  ]
+}

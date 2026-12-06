@@ -1,0 +1,28 @@
+#version 450
+// Sparse and full controls share 64 independent display-code reads.
+// Full additionally hashes every stored RGB pixel, in 256 groups of 256 lanes.
+layout(local_size_x=256) in;
+layout(set=0,binding=0) uniform sampler2D output_image;
+layout(std430,set=0,binding=1) buffer Records { uint words[]; };
+layout(push_constant,std430) uniform Params { uint slot; uint frame; uint full; uint unused; };
+shared uint lanes[256];
+uint rgb(ivec2 p) {
+    return packUnorm4x8(vec4(texelFetch(output_image,p,0).rgb,0.0));
+}
+void main() {
+    uint id=gl_GlobalInvocationID.x, lane=gl_LocalInvocationID.x;
+    uint base=slot*321u;
+    if (id==0u) words[base]=frame+1u;
+    if (id<64u) words[base+1u+id]=rgb(ivec2(240u+480u*(id%8u),135u+270u*(id/8u)));
+    if (full==0u) return;
+    uint h=2166136261u ^ id;
+    for (uint p=id; p<8294400u; p+=65536u)
+        h=(h ^ rgb(ivec2(p%3840u,p/3840u)))*16777619u;
+    lanes[lane]=h;
+    barrier();
+    for (uint n=128u; n>0u; n>>=1u) {
+        if (lane<n) lanes[lane]^=lanes[lane+n];
+        barrier();
+    }
+    if (lane==0u) words[base+65u+gl_WorkGroupID.x]=lanes[0];
+}

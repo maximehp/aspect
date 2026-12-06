@@ -17,7 +17,7 @@ import { kernelExpression, squaredLamp } from './transfer-density.js';
 import { validateEmission, emissionExpression, emissionAt } from './spatial-emission.js';
 import { transferIntegral, equilibriumSolve, lightWork } from './light-work.js';
 import { opticalTopology } from './optical-topology.js';
-import { convexEnclosure, opticalReachability } from './optical-reachability.js';
+import { convexEnclosure, opticalReachability, chordBlockers } from './optical-reachability.js';
 import { matchedRadiance } from './constant-domain.js';
 import * as range from './elementary-interval.js';
 import { commonField, rationalField } from './quadratic-scalar.js';
@@ -31,6 +31,10 @@ import {
   overlappingSheets,
   materialSide,
 } from './optical-incidence.js';
+import { horizonRelationship, directSheetDisplay, parallelRelationship, settleParallelRelationship } from './parallel-feedback.js';
+import { horizonApertures, skewAperture, polygonGain, polygonRange } from './polygon-aperture.js';
+import { convexPanelRelationship, sameConvexMaterials } from './convex-panel-response.js';
+import { panelExpression, panelRange } from './panel-observation.js';
 import { sphereExpression, sphereGain } from './sphere-aperture.js';
 const zero = Object.freeze([0, 0, 0]);
 const darkTrace = { constant: zero, exactConstant: zero.map(exact) };
@@ -53,7 +57,7 @@ const nonzero = (s) => s.emission?.some((t) => t.rgb.some((x) => x !== 0));
 // On aligned parallel rectangles, every physical blocker limit on the
 // emitting plane is affine in the receiver coordinate. Compile their union
 // into signed corner expressions once. The corner primitive has no free integral.
-function finiteEmitter(receiver, source, shapes) {
+function finiteEmitter(receiver, source, shapes, geometry) {
   if (receiver.axes || source.axes) return null;
   const src = sheetChart(source),
     dst = sheetChart(receiver);
@@ -61,7 +65,11 @@ function finiteEmitter(receiver, source, shapes) {
     V = src.axisV,
     N = qcross(U, V);
   const aligned = (s) => !qdot(N, s.axisU).n && !qdot(N, s.axisV).n;
-  if (qdot(U, V).n || !aligned(dst)) return null;
+  if (!aligned(dst)) {
+    if (shapes.length>2 && (!geometry || chordBlockers(geometry,shapes.indexOf(receiver),shapes.indexOf(source)).length)) return null;
+    return skewAperture(receiver,source);
+  }
+  if (qdot(U, V).n) return null;
   const H = qdot(N, difference(src.center, dst.center));
   if (!H.n) return { coplanar: true };
   const receiverPlane = sheetForms(receiver).support,
@@ -103,9 +111,12 @@ function finiteEmitter(receiver, source, shapes) {
 }
 // Certify each oriented trace before considering publication. A convex outer
 // side with an empty receiving hemisphere has only its supplied term.
-function componentTraces(pose, lampOn, incidence, emission) {
-  const { shapes, lightPosition: lamp } = pose,
-    topology = opticalTopology(shapes, lamp);
+function componentTraces(pose, lampOn, incidence, emission, topology) {
+  const { shapes } = pose;
+  const isolatedConvex = lampOn && shapes.every(s=>!s.axes && !nonzero(s) && s.color.every(c=>c<1)) &&
+    Array.from({length: topology.components},(_,i)=>i).some(id=>id!==topology.exterior && !topology.lampDomains.includes(id) &&
+      topology.traces.every(row=>row.length && row.every(t=>t.front===id || t.back===id)) &&
+      convexEnclosure(topology,incidence,[...shapes.keys()],id));
   const regions = shapes.map((s, i) => {
     if (!s.axes) return ['front', 'back'].map((side) => [...new Set(topology.traces[i].map((t) => t[side]))]);
     return [topology.solidDomains(i)];
@@ -127,6 +138,7 @@ function componentTraces(pose, lampOn, incidence, emission) {
     rs.map((ids, side) => {
       const possible = topology.halfspaceOwners[i]?.[side];
       if (shapes[i].color.every((v) => v === 0) || possible?.length === 0) return { supplied: true };
+      if (isolatedConvex) return {supplied:true};
       if (support.wholeDark[i][side] === 7) return darkTrace;
       if ((support.noReturn[i][side] | support.wholeDark[i][side]) === 7) return { supplied: true };
       if (
@@ -150,7 +162,15 @@ function componentTraces(pose, lampOn, incidence, emission) {
     };
   return { sides };
 }
-export function prepareSettledField(input) {
+// Half the narrowest output-code spacing, in physical linear radiance units.
+export const defaultRadianceError = 0.5 / (255 * 12.92);
+
+export function createSettledCompiler() {
+  const geometry = {};
+  return (input) => prepareSettledField(input, geometry);
+}
+
+export function prepareSettledField(input, geometry) {
   lightWork.sceneCompilations++;
   const {
     shapes,
@@ -179,7 +199,9 @@ export function prepareSettledField(input) {
   const incidence = compileIncidence(shapes);
   if (lampOn && reflective.length && incidence.some((g) => materialSide(g, lamp) === 0))
     return unavailable('A point lamp on a material boundary requires a singular source law.');
-  let sides;
+  const budget = input.maxRadianceError ?? defaultRadianceError;
+  if (!Number.isFinite(budget) || budget < 0) throw RangeError('Invalid absolute radiance budget');
+  let sides, certificate, feedbackAccounted = false;
   const dark = !lampOn && !sources.length && shapes.every((s) => s.color.every((v) => v < 1));
   if (dark) {
     sides = shapes.map((s) => Array(s.axes ? 1 : 2).fill(darkTrace));
@@ -195,9 +217,22 @@ export function prepareSettledField(input) {
         ),
     )
   ) {
-    const solution = componentTraces(pose, lampOn, incidence, emission);
+    let solution=budget && sameConvexMaterials(pose,incidence,geometry)
+      ? convexPanelRelationship(pose,incidence,emission,budget,geometry):null;
+    if(!solution){
+      const topology = opticalTopology(shapes,lamp);
+      solution = componentTraces(pose, lampOn, incidence, emission,topology);
+      if (!solution.sides && budget > 0) {
+        const pair = parallelRelationship(shapes, finiteEmitter, geometry);
+        if (pair) solution = settleParallelRelationship(pair, pose, emission, exact(budget)) ?? solution;
+        else solution = horizonRelationship(pose, incidence, emission, exact(budget), geometry) ??
+          convexPanelRelationship(pose,incidence,emission,budget,geometry,topology) ?? solution;
+      }
+    }
     if (!solution.sides) return solution;
     sides = solution.sides;
+    certificate = solution.certificate;
+    feedbackAccounted = solution.feedbackAccounted;
   } else {
     sides = shapes.map((s) => Array(s.axes ? 1 : 2).fill({ supplied: true }));
     for (const i of reflective) {
@@ -213,19 +248,22 @@ export function prepareSettledField(input) {
         if (!supplied) return unavailable('Transfer of spatial emission for these surfaces is unresolved.');
         const law = source.axes
           ? sphereExpression(receiver, source, shapes)
-          : finiteEmitter(receiver, source, shapes);
-        if (!law) return unavailable('The visible finite-emitter field for these surfaces is unresolved.');
-        if (!law.coplanar) {
-          const gainRGB = supplied.map((v, k) => mulQ(v, exact(receiver.color[k])));
-          laws.push({ ...law, gainRGB, coefficientRanges: gainRGB.map(range.interval) });
-        }
+          : finiteEmitter(receiver, source, shapes, incidence);
+        const visible = law ? (law.coplanar ? [] : [law]) :
+          horizonApertures(shapes, incidence, i, shapes.indexOf(source));
+        if (!visible) return unavailable('The visible finite-emitter field for these surfaces is unresolved.');
+        const gainRGB = supplied.map((v, k) => mulQ(v, exact(receiver.color[k])));
+        for (const term of visible)
+          laws.push({ ...term, gainRGB, coefficientRanges: gainRGB.map(range.interval) });
       }
       sides[i] = Array(receiver.axes ? 1 : 2).fill({ supplied: true, laws });
     }
   }
-  equilibriumSolve();
+  if (!certificate && lampOn) sides = directSheetDisplay(pose, incidence, emission, sides);
+  if (!feedbackAccounted) equilibriumSolve();
   const field = freeze({
     published: true,
+    ...(certificate ? { certificate } : {}),
     emission,
     pose,
     sides,
@@ -265,11 +303,17 @@ export function settledRadiance(field, i, p, n, side, extension, quantize, kerne
   const laws = (trace.laws ?? []).filter((l) => l.kind === 'spherical-cap' || l.receivingSide === side);
   // A coarse scalar precision can finish a display query only if the entire
   // physical sum rounds to the same output code at both ends.
-  if (quantize && !kernel && !lamp && laws.length && laws.every((l) => l.kind === 'rectangular-aperture')) {
+  if (quantize && !kernel && real === rationalField && (laws.length || trace.panelGroups) && laws.every((l) => ['rectangular-aperture','polygon-aperture'].includes(l.kind))) {
     const bounds = base.map(range.interval);
+    if (lamp) for (let k = 0; k < 3; k++) bounds[k] = range.add(bounds[k], range.sqrt(range.interval(lamp[k])));
     for (const law of laws) {
-      const gain = rectangleRange(law, p);
+      const gain = law.kind === 'polygon-aperture' ? polygonRange(law,p.map(range.interval)) : rectangleRange(law,p);
       for (let k = 0; k < 3; k++) bounds[k] = range.add(bounds[k], range.mul(gain, law.coefficientRanges[k]));
+    }
+    if(trace.panelGroups){
+      const indirect=panelRange(trace.panelGroups,p.map(range.interval),field.pose.lampRGB);
+      if(indirect)for(let k=0;k<3;k++)bounds[k]=range.add(bounds[k],indirect[k]);
+      else bounds.fill([NaN,NaN]);
     }
     const codes = bounds.map(([lo, hi]) => {
       if (!Number.isFinite(lo) || !Number.isFinite(hi) || hi < 0) return null;
@@ -279,16 +323,17 @@ export function settledRadiance(field, i, p, n, side, extension, quantize, kerne
     if (codes.every((x) => x !== null)) return codes;
   }
   const terms = laws
-    .map((l) => ({ c: l.gainRGB, f: l.kind === 'spherical-cap' ? sphereGain(l, p, n) : rectangleGain(l, p) }))
+    .map((l) => ({ c: l.gainRGB, f: l.kind === 'spherical-cap' ? sphereGain(l, p, n) : l.kind === 'polygon-aperture' ? polygonGain(l,p) : rectangleGain(l, p) }))
     .filter((t) => t.f);
+  const panel=trace.panelGroups && panelExpression(trace.panelGroups,p,real);
   const rgb = base.map((x, k) => {
     const direct = lamp && real.sign(lamp[k]) > 0,
       finite = terms.filter((t) => t.c[k].n);
-    if (!kernel && !finite.length) {
+    if (!kernel && !finite.length && !panel) {
       if (!direct) return real.round(x);
       if (!real.sign(x)) return real.root(lamp[k]);
     }
-    if (!direct && !finite.length && !real.sign(x)) return 0;
+    if (!direct && !finite.length && !panel && !real.sign(x)) return 0;
     return roundedPositive((ctx) => {
       let sum = real.enclose(x, ctx);
       if (direct) {
@@ -300,6 +345,11 @@ export function settledRadiance(field, i, p, n, side, extension, quantize, kerne
         const gain = t.f(ctx);
         if (!gain) return null;
         sum = ctx.add(sum, ctx.times(ctx.from(t.c[k]), gain));
+      }
+      if(panel){
+        const v=panel(ctx,k,field.pose.lampRGB[k]);
+        if(!v)return null;
+        sum=ctx.add(sum,v);
       }
       if (!kernel) return sum;
       const scale = kernel(ctx);

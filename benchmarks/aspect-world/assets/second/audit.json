@@ -1,0 +1,41 @@
+{
+  "vertices": 818182,
+  "triangles": 1443509,
+  "draws": 295,
+  "materials": 86,
+  "bounds": [
+    [
+      -3.138698101043701,
+      -0.02077599987387657,
+      -3.1837050914764404
+    ],
+    [
+      3.7774109840393066,
+      3.363900899887085,
+      5.470591068267822
+    ]
+  ],
+  "movingGroups": 5,
+  "movingTriangles": 323160,
+  "source": "kitchen",
+  "sha256": "a5bf67b75ec4da835b3de4ff36a3dd25b11575fab715b6242116bfb98c80f637",
+  "groups": [
+    [
+      "Radio",
+      "BushLogo"
+    ],
+    [
+      "Book",
+      "LeftPage"
+    ],
+    [
+      "Carrots"
+    ],
+    [
+      "Kettle"
+    ],
+    [
+      "Cutlery"
+    ]
+  ]
+}

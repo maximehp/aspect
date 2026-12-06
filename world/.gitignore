@@ -1,0 +1,3 @@
+/engine/world
+/engine/world.[0-9]*
+__pycache__/

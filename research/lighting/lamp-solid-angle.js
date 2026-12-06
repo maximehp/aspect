@@ -128,7 +128,7 @@ export function planarLampAngles(pose) {
 
 // Cancel interior oriented edges, including partial overlaps. What survives
 // is a finite boundary expression for the actual angular union on this chart.
-function unionBoundary(axis,side,full,open){
+export function orientedBoundary(axis,pieces){
   const lines=new Map(),u=(axis+1)%3,v=(axis+2)%3;
   function insert(poly,sign){
     for(const [i,p] of poly.entries()){
@@ -146,20 +146,25 @@ function unionBoundary(axis,side,full,open){
       add(dir<0n?q:p,weight);add(dir<0n?p:q,-weight);
     }
   }
-  insert(full,1);open.forEach(p=>insert(p,-1));
-  const terms=[];
-  const origin=[0n,0n,0n];origin[axis]=side;
+  for(const [poly,sign] of pieces)insert(poly,sign);
+  const edges=[];
   for(const events of lines.values()){
     const ordered=[...events.values()].filter(v=>v.count).sort((a,b)=>a.t.n*b.t.d<b.t.n*a.t.d?-1:1);
     let weight=0,last;
     for(const e of ordered){
-      if(weight){
-        const a=last.slice(0,3),b=e.p.slice(0,3),orientation=dot(origin,cross(a,b))*side;
-        if(orientation)terms.push({weight:weight*(orientation<0n?-1:1),rays:[origin,primitive(a),primitive(b)]});
-      }
+      if(weight)edges.push({start:last,end:e.p,weight});
       weight+=e.count;last=e.p;
     }
     if(weight)throw Error('Unbalanced angular contour');
+  }
+  return edges;
+}
+function unionBoundary(axis,side,full,open){
+  const origin=[0n,0n,0n];origin[axis]=side;
+  const terms=[];
+  for(const edge of orientedBoundary(axis,[[full,1],...open.map(p=>[p,-1])])){
+    const a=edge.start.slice(0,3),b=edge.end.slice(0,3),orientation=dot(origin,cross(a,b))*side;
+    if(orientation)terms.push({weight:edge.weight*(orientation<0n?-1:1),rays:[origin,primitive(a),primitive(b)]});
   }
   return terms;
 }

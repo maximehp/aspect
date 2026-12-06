@@ -1,0 +1,7 @@
+node_modules/
+
+# Local lighting data above GitHub file size limit
+/assets/lighting/98bb3ce7ff4484e842838c925b90d43800a280bbf6f7358b3b316339649b0146.donors.br
+/assets/lighting/98bb3ce7ff4484e842838c925b90d43800a280bbf6f7358b3b316339649b0146.sources.br
+/research/lighting/planar-studio/handoff/offline-inputs 3.third
+/research/lighting/planar-studio/handoff/offline-inputs 4.shared

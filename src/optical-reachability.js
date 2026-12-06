@@ -60,6 +60,22 @@ function hullFacets(points) {
   }
   return [...new Map(hull.map(({ row }) => [row.join('/'), row])).values()];
 }
+// A third owner outside an inward facet cannot intercept positive solid
+// angle from any receiver on two strictly separated source/receiver planes.
+export function chordBlockers(geometry,i,j,first=geometry[i].vertices,second=geometry[j].vertices) {
+  const a=geometry[i], b=geometry[j];
+  const vertices=[...first,...second];
+  const facets=hullFacets(vertices).filter(l=>l.slice(0,3).some(Boolean) && vertices.every(p=>dot(l,p)>=0n));
+  return geometry.filter(g=>{
+    if (g===a || g===b) return false;
+    if (!g.sheet) return !facets.some(l=>planeExtrema(g.support,l)[1]<=0);
+    const signs=vertices.map(p=>dot(g.sheet.support,p));
+    if (signs.every(h=>h>=0n) || signs.every(h=>h<=0n)) return false;
+    if (facets.some(l=>g.vertices.every(p=>dot(l,p)<=0n))) return false;
+    return subtractFootprint(g.vertices,{edges:facets},g.sheet.support).inside.length>0;
+  }).map(g=>g.owner);
+}
+
 const maskFromValue = (rgb) => mask((k) => rgb[k].n > 0n);
 function mayEmit(law) {
   return mask((k) => (law.exactConstant ? law.exactConstant[k].n > 0n : law.terms.some((t) => t.rgb[k].n)));

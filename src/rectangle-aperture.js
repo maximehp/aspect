@@ -194,8 +194,17 @@ export function rectangleGain(law, p) {
 }
 export function rectangleRange(law, p) {
   const terms = termsAt(law, p);
+  return cornersRange(law, p.map(range.interval), terms);
+}
+
+// A clear finite rectangle has a single corner expression across the whole receiver.
+export function clearRectangleRange(law, position) {
+  if (law.axes.some(a => a.cuts.length)) return null;
+  return cornersRange(law, position, law.cases[0][0]);
+}
+
+function cornersRange(law, position, terms) {
   if (!terms.length) return [0, 0];
-  const position = p.map(range.interval);
   function offsets(axis) {
     return axis.lines.map((line) => {
       const x = line.terms.reduce((s, [i, c]) => range.add(s, range.mul(c, position[i])), line.constant);

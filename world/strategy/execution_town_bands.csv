@@ -1,0 +1,3 @@
+mode,reference,n,sha,changed,above1,above8,peak,pose,x,y,was,now,rms,temporal,seamPixels,seamChanged,seamPeak
+X256,X256,4,52fba2a165ab1d36a97a1d33ed32a8a174ba277bd8cb06a9fcbab5f2c2c0f4a1,0,0,0,0,0,0,0,[0 0 0],[0 0 0],0.0,0.0,491520,0,0
+L256,X256,4,b3447f01bc4c3036c8e0af738d365d663af1ea72b77347bc98862e7633245a5a,2,0,0,1,1,206,888,[65 70 75],[65 71 75],0.000142,0.000231,491520,0,0

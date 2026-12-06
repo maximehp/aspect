@@ -1,0 +1,14 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {gzipSync} from 'node:zlib';
+import {compilePoolGeometry,sunDirection} from '../src/pool/geometry-field.js';
+import {packetKey} from '../src/pool/packet.js';
+import {waterSettings} from '../src/pool/settings.js';
+const setting=process.argv[2]??'pool',site=waterSettings[setting];
+if(!site)throw Error('Unknown water setting: '+setting);
+const start=performance.now(),geometry=compilePoolGeometry(0,48,'off',site),equilibrium=geometry.settle(sunDirection(site.angle,site.sunHeight));
+const key=await packetKey(url=>readFile(url,'utf8'),0,site.angle,'off',setting),triangles=geometry.pack(),tree=geometry.tree;
+const header=Buffer.from(JSON.stringify({key,roots:geometry.roots,equilibrium,treeWords:tree.length,triangleWords:triangles.length}));
+const prefix=Buffer.alloc(4+Math.ceil(header.length/4)*4);prefix.writeUInt32LE(header.length);header.copy(prefix,4);
+const file=gzipSync(Buffer.concat([prefix,Buffer.from(tree.buffer),Buffer.from(triangles.buffer)]),{level:9});
+const dir=new URL('../assets/pool/',import.meta.url);await mkdir(dir,{recursive:true});await writeFile(new URL((setting==='pool'?'gallery':setting)+'.bin.gz',dir),file);
+console.log({setting,key,ms:performance.now()-start,bytes:file.length,...equilibrium,...geometry.work});

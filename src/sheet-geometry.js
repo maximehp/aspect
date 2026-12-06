@@ -3,6 +3,15 @@
 // invalidates the saved chart just as editing a rounded-box dimension does.
 import { exact, addQ, subQ, mulQ } from './authored-scalar.js';
 const half = exact(0.5);
+// Ray intersections generally have non-dyadic chart coordinates. Preserve
+// their exact quotient until each physical operation forms its enclosure.
+export function sheetScalar(x) {
+  return Number.isFinite(x) || (typeof x?.n === 'bigint' && typeof x.d === 'bigint' && x.d > 0n);
+}
+export function sheetCoordinate(x) {
+  if (Number.isFinite(x)) return Math.abs(x) <= 1;
+  return sheetScalar(x) && x.n >= -x.d && x.n <= x.d;
+}
 export function authoredEdges(center, axisU, axisV) {
   const axes = [axisU, axisV];
   const dims = axes.map((axis) => axis.findIndex((v) => v !== 0));
@@ -42,4 +51,9 @@ export function currentEdges(shape) {
   if (!shape.edgeCoordinates) return null;
   const frame = [...shape.center, ...shape.axisU, ...shape.axisV];
   return frame.every((x, k) => x === shape.edgeTransform?.[k]) ? shape.edgeCoordinates : null;
+}
+
+export function rectVertices({ center, axisU, axisV }) {
+  return [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([u, v]) =>
+    [0, 1, 2].map(k => center[k] + axisU[k] * u + axisV[k] * v));
 }

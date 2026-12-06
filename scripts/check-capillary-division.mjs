@@ -4,7 +4,8 @@ import {capillaryTransform} from '../src/fluid/capillary-transform.js';
 import {densityPlane,phaseComponents} from '../src/fluid/capillary-section.js';
 import {bridge,box,material,lobeImpulse,axialGap} from '../water-study/capillary-bridge.js';
 
-const reference=JSON.parse(readFileSync(process.argv[2]??new URL('../benchmarks/capillary-division-reference.json',import.meta.url)));
+if(!process.argv[2]) throw Error('Pass the regenerated bridge reference JSON (see FLUID.md)');
+const reference=JSON.parse(readFileSync(process.argv[2]));
 const ref=reference.at(-1), levels=[1.998,2,2.002];
 function trial(degree,h){
   const start=performance.now(),model=capillaryTransform({degree,lengths:box,material});

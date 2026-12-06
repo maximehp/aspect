@@ -13,7 +13,12 @@ const gauges = [[5.85, 2.15], [5.2, 4.45], [12, 2.15], [cork[0], cork[1] + .1]];
 const basis = gauges.map(([x, z]) => modes.map(([i, j]) =>
   Math.cos(i * Math.PI * x / length) * Math.cos(j * Math.PI * z / width)));
 
-const [header, ...lines] = unpack('pool-wave-traces.csv.gz').toString().trimEnd().split('\n');
+// Generate the browser trace first. The independent comparison consumes it
+// and supplies the synchronized reference for the full regression.
+const generate = process.argv[2] === '--generate';
+if (!process.argv[2] || (generate && !process.argv[3]))
+  throw Error('Pass --generate OUTPUT.csv or a regenerated pool-wave-traces.csv.gz (see FLUID.md)');
+const [header, ...lines] = (generate ? '' : gunzipSync(readFileSync(process.argv[2])).toString()).trimEnd().split('\n');
 const columns = header.split(',');
 const reference = lines.map(line => Object.fromEntries(line.split(',').map((v, i) => [columns[i], Number(v)])));
 const rows = ['time,force_x,near,across,wall,cork_water,cork'];
@@ -44,6 +49,7 @@ for (let k = 0; k < 1080; k++) {
   if (k >= 71) assert.ok(Math.abs(driven.travel) + Math.abs(driven.speed) < 1e-10);
   binForce += driven.force / 3;
   if ((k + 1) % 3 === 0) {
+    if (generate) { binForce = 0; continue; }
     const ref = reference[(k + 1) / 3 - 1];
     assert.ok(Math.abs(ref.time_s - driven.time) < 1e-8);
     if (k <= 71) compare('drive force', binForce, ref.reference_12_force_x);
@@ -64,8 +70,13 @@ for (const [key, {squaredError, squaredReference}] of errors) {
   const relativeRms = Math.sqrt(squaredError / squaredReference);
   assert.ok(relativeRms < .05, key + ' relative RMS error ' + relativeRms);
 }
-assert.ok(Math.abs(returnCrest - .0013733) < .0001 && Math.abs(corkPeak - .0031044) < .0001);
-if (process.argv[2]) writeFileSync(process.argv[2], rows.join('\n') + '\n');
+assert.ok(Math.abs(corkPeak - .0031044) < .0001);
+if (!generate) assert.ok(Math.abs(returnCrest - .0013733) < .0001);
+if (generate) {
+  writeFileSync(process.argv[3], rows.join('\n') + '\n');
+  console.log('Generated browser trace only. Run the reference check separately.');
+  process.exit(0);
+}
 stepTimes.sort((a, b) => a - b);
 console.log({modes: modes.length, peakHorizontalN: peak, heldPeakN: lateForce, corkPeakMm: corkPeak * 1000,
   corkReturnMm: returnCrest * 1000, quietHeave: quiet.data[2 * modes.length],

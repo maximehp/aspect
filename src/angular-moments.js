@@ -3,7 +3,7 @@ import { dot, cross, unit, sub } from './cpu-geometry.js';
 import { imagLi2 } from './dilogarithm.js';
 import { at, cosineMeasure } from './angular-aperture.js';
 import { addArcMoments } from './arc-moments.js';
-import { split } from '../research/lighting/aperture-partition.js';
+import { split } from './aperture-partition.js';
 const indices = Array.from({ length: 5 }, (_, n) =>
   Array.from({ length: n + 1 }, (_, j) => [n - j, j]),
 ).flat();

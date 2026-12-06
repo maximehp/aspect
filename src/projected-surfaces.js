@@ -5,6 +5,7 @@ import { dot, point } from './projective-geometry.js';
 import { roundedNumber, roundedRoot } from './authored-scalar.js';
 import { quadraticField } from './quadratic-scalar.js';
 import { rational, compare, affineValue } from './quadratic-real.js';
+import * as range from './elementary-interval.js';
 import { projectSolid } from './solid-projection.js';
 const floor = (a, b) => (a >= 0n ? a / b : -((-a + b - 1n) / b));
 const at = (l, x, y) => l[0] + x * l[1] + y * l[2];
@@ -77,10 +78,44 @@ function projectPlane(sheet, E, D, width) {
   });
   const side = H > 0n ? 0 : 1;
   const oriented = normal.map((v) => ({ n: side ? -v : v, d: 1n }));
+  const scale = denominator.reduce((m,x)=>m>(x<0n?-x:x)?m:(x<0n?-x:x),1n);
+  const linear=[denominator,...positions].map(line=>line.map(v=>range.interval({n:v,d:scale})));
+  const fixedBounds=fixed.map(v=>v&&range.interval(v));
+  let cachedRow=-1, intercept;
+  const maskCache=new WeakMap();
   return {
     span,
     numerator,
     denominator,
+    shadowIntervals(masks,y,first,end){
+      if(masks.some(m=>m.coplanar))return null;
+      if(!maskCache.has(masks))maskCache.set(masks,masks.map(mask=>mask.inequalities.map(([row,strict])=>[
+        denominator.map((v,k)=>row[3]*v+positions.reduce((a,l,j)=>a+row[j]*l[k],0n)),strict])));
+      const result=[];
+      for(const lines of maskCache.get(masks)){
+        let l=BigInt(first),r=BigInt(end-1);
+        for(const [[a,b,c],strict] of lines){
+          const h=a+c*BigInt(y)-(strict?1n:0n);
+          if(b>0n){const x=-floor(h,b);if(x>l)l=x;}
+          else if(b<0n){const x=floor(h,-b);if(x<r)r=x;}
+          else if(h<0n){r=l-1n;break;}
+          if(l>r)break;
+        }
+        if(l<=r)result.push([Number(l),Number(r)+1]);
+      }
+      return result.sort((a,b)=>a[0]-b[0]);
+    },
+    pointBox(x,y){
+      if(y!==cachedRow){
+        cachedRow=y;
+        intercept=linear.map(l=>range.add(l[0],range.mul([y,y],l[2])));
+      }
+      const at=i=>range.add(intercept[i],range.mul([x,x],linear[i][1]));
+      const den=at(0);
+      if(!(den[0]>0))return null;
+      const box=fixedBounds.map((v,k)=>v??range.div(at(k+1),den));
+      return box.every(([l,r])=>Number.isFinite(l)&&Number.isFinite(r))?{box,side}:null;
+    },
     atPoint(X, Y, physical) {
       const den = at(denominator, X, Y),
         p = positions.map((l, k) => fixed[k] ?? { n: at(l, X, Y), d: den });
@@ -160,5 +195,5 @@ export function projectSurfaces(geometry, eye, base, dx, dy, width, height) {
     );
     return { p, n: g.normal(hit) };
   }
-  return { data, nearer, surfaceAt, kinds: Int32Array.from(owners, (o) => (o.denominator ? 0 : 1)) };
+  return { data, nearer, surfaceAt, planeBox:(x,y,i)=>owners[i].pointBox?.(x,y), shadowIntervals:(i,...args)=>owners[i].shadowIntervals?.(...args), kinds: Int32Array.from(owners, (o) => (o.denominator ? 0 : 1)) };
 }

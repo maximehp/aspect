@@ -1,0 +1,13 @@
+# Positive information from traversal
+
+Use the current hard-ray 36 and ordinary hardware H controls, primary direct only, 64 original sites, native Truck Town and Kitchen states 0,1,5,6. Record both power endpoints on this Mac. Compare fresh complete output in opposing orders, counting construction and every failed attempt. Short screens and instrumented replays remain diagnostics. No default promotion without the existing physical, local, motion and matched-quality external gates.
+
+Test actual custom traversal and a control resolving only the seed. Preserve original nominal sampling outside certified answers. Compare an ordinary second seed against a choice aimed at new coverage with the same search count. Check all positive decisions on 0 and 6 and sample shifted directions for narrow openings. Any false clear rejects sampled agreement. Count unresolved support and added paths separately. Compare at least one dedicated GPU scheduling or representation change. Include newly clear and newly blocked motion checks. Stop after bounded paired implementation evidence and consumer handoff. This is an execution study, with exploratory follow-ups after the first observations.
+
+## Follow-up after the narrow oracle
+
+The uncompressed controls above still lost nearly all other narrow positives. Keep the same states, sites and padding as that oracle. Test a coupled ray-edge predicate on the trimmed finite segment, and its compact interval form. Compare first real nominal versus an ideal first-open shifted seed. Check actual additional openings and a dark control where available, plus an explicit launch perturbation. Separate oracle reach from paid discovery and recheck all proposed decisions in the tested sets against hardware. Report remaining false, unknown, numerical and opportunity limits. Compare the compact batched GPU path and complete 36 on the same changing native states. Stop after this bounded follow-up. No acceptance change.
+
+## Follow-up on neighboring receivers
+
+The coupled oracle retained the endpoint much more often through an artificial launch displacement than it retained nearby directions. Test actual occupied neighboring launches using extra probes at a common endpoint discovered in ordinary sampling. Keep every primary site and never add the biased endpoint choice to the displayed image. Use paired previous 36, selection alone, additional independent hardware queries and the same added work with clearance. Audit all proposed answers and hashes of input and response. Count open, dark, unresolved and narrow support. Charge capture, preparation and delivery on both sides. Stop with one working common endpoint strategy in both environments. No acceptance change.

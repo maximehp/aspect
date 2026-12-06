@@ -1,0 +1,38 @@
+{
+  "vertices": 119519,
+  "triangles": 143163,
+  "draws": 65,
+  "materials": 19,
+  "bounds": [
+    [
+      -0.5134279727935791,
+      -0.0030620000325143337,
+      -3.6353790760040283
+    ],
+    [
+      5.122682094573975,
+      2.879141092300415,
+      0.5928390026092529
+    ]
+  ],
+  "movingGroups": 3,
+  "movingTriangles": 73786,
+  "source": "living-room",
+  "sha256": "e028f7148c18355b1141e148439f371330b9499d4fab85491eca9b52c59728be",
+  "groups": [
+    [
+      "Sofa",
+      "SofaLegs"
+    ],
+    [
+      "Painting",
+      "PaintingBack"
+    ],
+    [
+      "Branches",
+      "Leaves",
+      "PlantPot",
+      "Dirt"
+    ]
+  ]
+}

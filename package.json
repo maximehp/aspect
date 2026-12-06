@@ -3,6 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "python3 -m http.server --bind 127.0.0.1 8736"
+    "start": "python3 scripts/lighting/start.py"
+  },
+  "dependencies": {
+    "fflate": "0.8.2",
+    "three": "0.187.0"
   }
 }

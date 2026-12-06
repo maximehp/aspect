@@ -1,0 +1,7 @@
+# Fourth public check
+
+This is a development replication after observing the admission survey and early results in other rooms. Use the unchanged [external direct screen](EXTERNAL_PROTOCOL.md), public Grey adaptation, four dynamic poses and first physical pair. Keep all continuous scores and the registered crop and tier failures. No new frontier or held-out decision is planned. Use the former point-light and Cycles 8 application clocks for context. Check the old source against the new source directly where possible.
+
+Measure every route at 64 ordinary directions per moving lamp. Compare tuned hardware S, the earlier 36 sampler N and persistent 46 L against the inline clear-cap five-point rule C, fused 64-ring partial integral F and both D. All three additions use 36 as fallback. Give queued paths the same 524,288 capacity as adapted Sponza. Record actual admissions and fallback, complete timings in both orders, distributions, memory, startup and 64 / 3,600-frame lifetime sensitivity. Separate changed optical evaluation and implementation effects.
+
+Score the two complete images and their signed change against two independent 16-path Cycles draws and a two-way 64-path CPU crop. For F and D also check their peak change from N against two 256-path CPU draws when a guarded 240-square crop fits. Report selected extreme changes separately, including unfavorable outcomes. Near boundaries and with noisy references no tolerance pass alone establishes equivalence. Require both higher accuracy and at least 3× complete throughput for any joint claim.

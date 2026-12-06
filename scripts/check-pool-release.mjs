@@ -11,7 +11,8 @@ function table(csv){
   const [header,...lines]=csv.trim().split('\n'), names=header.split(',');
   return lines.map(line=>Object.fromEntries(line.split(',').map((value,i)=>[names[i],Number(value)])));
 }
-const sample=table(gunzipSync(readFileSync(file('pool-release-traces.csv.gz'))).toString());
+if(!process.argv[2]) throw Error('Pass the regenerated pool-release-traces.csv.gz (see FLUID.md)');
+const sample=table(gunzipSync(readFileSync(process.argv[2])).toString());
 const result=measure({base,operator}), driven=table(result.csv);
 const quiet=table(measure({base,operator,quiet:true}).csv);
 assert.ok(result.peakImpulseError<1e-7);

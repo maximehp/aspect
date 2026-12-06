@@ -3,7 +3,7 @@ import { transferIntegral } from './light-work.js';
 // free receiver position. Angular overlap is evaluated before spatial weighting.
 import { cross, dot, sub, unit } from './cpu-geometry.js';
 import { shadowVolume } from './visibility.js';
-import { projectedFootprint, partitionReceiver, square, split } from '../research/lighting/aperture-partition.js';
+import { projectedFootprint, partitionReceiver, square, split } from './aperture-partition.js';
 const add = (a, b) => a.map((x, i) => x + b[i]),
   scale = (p, s) => p.map((x) => x * s);
 export const at = (s, u, v) => add(s.center, add(scale(s.axisU, u), scale(s.axisV, v)));

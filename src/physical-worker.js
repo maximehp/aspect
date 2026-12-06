@@ -1,8 +1,9 @@
 import { lightWork as work, presentation } from './light-work.js';
 import { Scanlines } from './fillet-transport.js';
 import { sceneGeometry } from './cpu-geometry.js';
-import { prepareSettledField } from './settled-field.js';
+import { createSettledCompiler } from './settled-field.js';
 import { rasterize } from './field-raster.js';
+const prepare = createSettledCompiler();
 let scan, field;
 self.onmessage = async ({ data: job }) => {
   try {
@@ -10,7 +11,7 @@ self.onmessage = async ({ data: job }) => {
     const before = { ...work };
     if (job.scene) {
       const pose = sceneGeometry(job.scene);
-      field = prepareSettledField(pose);
+      field = prepare({ ...pose, maxRadianceError: job.scene.maxRadianceError });
       if (field.published) {
         if (!scan) {
           const url = new URL('./fillet-kernel.wasm', import.meta.url);
@@ -40,6 +41,7 @@ self.onmessage = async ({ data: job }) => {
       {
         ...image,
         published: true,
+        certificate: field.certificate,
         compileMs: compiled - start,
         viewMs: projected - compiled,
         outputMs: performance.now() - projected,

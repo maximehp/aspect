@@ -1,5 +1,6 @@
-// The normal room and motion replay share this entry and the worker's field.
-function sameValue(a, b) {
+import { usesDirectionalTransport } from './mixed/support.js';
+// The exact-only viewer and the ordinary room share this field compiler and its publication checks.
+export function sameValue(a, b) {
   if (Object.is(a, b)) return true;
   if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return false;
   const keys = Object.keys(a);
@@ -50,7 +51,9 @@ export class PhysicalRenderer {
         return;
       }
       try {
+        const start = performance.now();
         this.present(data, job.size);
+        data.canvasMs = performance.now() - start;
       } catch (error) {
         job.reject(error);
         return;
@@ -69,6 +72,12 @@ export class PhysicalRenderer {
   }
   render(scene, camera, size) {
     if (this.job) throw Error('A frame is already being evaluated');
+    if (usesDirectionalTransport(scene)) {
+      this.present({published:false}, size);
+      this.target.dataset.published='false';
+      return Promise.resolve({published:false,reason:'Mixed directional and volume transfer requires the approximate field.',
+        compileMs:0,work:{sceneCompilations:0,transferIntegrations:0,equilibriumSolves:0}});
+    }
     return new Promise((resolve, reject) => {
       this.job = { size, resolve, reject };
       const physical = {
@@ -76,6 +85,7 @@ export class PhysicalRenderer {
         roundedBoxes: scene.roundedBoxes,
         lightPosition: scene.lightPosition,
         lampRGB: scene.lampRGB,
+        maxRadianceError: scene.maxRadianceError,
       };
       const changed = !sameValue(this.scene, physical);
       if (changed) {

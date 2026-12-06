@@ -41,9 +41,10 @@ function block(id, [x, y, z], [width, height, depth], color, caps = true) {
   ];
 }
 
-// The four pieces meet at the window edges. The opening has no surface.
+export const STUDIO_WINDOW = { x: -3.4, sill: 0.94, head: 3.10, rear: -3.25, front: 0.75 };
+// The four wall pieces meet at the edges of the opening.
 function windowWall(id, y0, y1, z0, z1) {
-  return rectangle(id, [-3.4, (y0 + y1) / 2, (z0 + z1) / 2],
+  return rectangle(id, [STUDIO_WINDOW.x, (y0 + y1) / 2, (z0 + z1) / 2],
     [0, 0, (z1 - z0) / 2], [0, (y1 - y0) / 2, 0], plaster, [[z0,z1],[y0,y1]]);
 }
 
@@ -53,10 +54,10 @@ const walls = [
   rectangle('north-wall', [0, 1.85, -4.4], [3.4, 0, 0], [0, 1.85, 0], plaster),
   rectangle('south-wall', [0, 1.85, 4.5], [3.4, 0, 0], [0, 1.85, 0], plaster),
   rectangle('east-wall', [3.4, 1.85, 0.05], [0, 0, 4.45], [0, 1.85, 0], [0.69, 0.67, 0.55]),
-  windowWall('window-below', 0, 0.94, -4.4, 4.5),
-  windowWall('window-above', 3.10, 3.7, -4.4, 4.5),
-  windowWall('window-rear', 0.94, 3.10, -4.4, -3.25),
-  windowWall('window-front', 0.94, 3.10, 0.75, 4.5),
+  windowWall('window-below', 0, STUDIO_WINDOW.sill, -4.4, 4.5),
+  windowWall('window-above', STUDIO_WINDOW.head, 3.7, -4.4, 4.5),
+  windowWall('window-rear', STUDIO_WINDOW.sill, STUDIO_WINDOW.head, -4.4, STUDIO_WINDOW.rear),
+  windowWall('window-front', STUDIO_WINDOW.sill, STUDIO_WINDOW.head, STUDIO_WINDOW.front, 4.5),
   rectangle('exterior-wall', [-6.9, 2.5, -1.5], [0, 0, 15], [0, 7, 0], [0.58, 0.69, 0.72]),
 ];
 
@@ -115,8 +116,25 @@ export function buildRoom({
   intensity = 1,
   layout = 'studio',
   floor = 'limestone',
+  assembly = 'room',
 } = {}) {
   if (!Number.isFinite(intensity) || intensity < 0) throw RangeError('Light intensity must be finite and nonnegative');
+  if (assembly === 'seat' || assembly === 'seat-window' || assembly === 'slat') {
+    return {
+      rectangles: [...(assembly === 'seat-window' ? walls.filter(s=>s.id.startsWith('window-')) : []),
+        ...(assembly !== 'slat' ? furnishings[layout].filter(s => s.id.startsWith('bench-seat-')) : [])],
+      roundedBoxes: assembly === 'slat' ? windowBlind(angle, radius, 1) : [],
+      lightPosition, lampRGB: illumination === 'ceiling' ? unpoweredLamp : DEFAULT_LAMP_RGB.map(v => v * intensity),
+    };
+  }
+  if (assembly === 'window' || assembly === 'horizon') {
+    return {
+      rectangles: [furnishings[layout].find(s => s.id === (assembly === 'window' ? 'bench-seat-right' : 'bench-left-leg-front')),
+        ...walls.filter(s => s.id.startsWith('window-'))],
+      roundedBoxes: [], lightPosition,
+      lampRGB: illumination === 'ceiling' ? unpoweredLamp : DEFAULT_LAMP_RGB.map(v => v*intensity),
+    };
+  }
   const suppliedWalls = illumination === 'ceiling' ? ceilingSourceWalls : walls;
   return {
     rectangles: [

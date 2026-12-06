@@ -28,11 +28,11 @@ function split(vertices, a, b, c, tolerance, keepOutside = true) {
   if (!negative) return [vertices, []];
   if (!positive) return [[], vertices];
   const inside = [], outside = [];
+  let p = vertices[0], dp = a * p[0] + b * p[1] + c;
+  if (Math.abs(dp) <= tolerance) dp = 0;
   for (let i = 0; i < vertices.length; i++) {
-    const j = (i + 1) % vertices.length;
-    const p = vertices[i], q = vertices[j];
-    let dp = a * p[0] + b * p[1] + c, dq = a * q[0] + b * q[1] + c;
-    if (Math.abs(dp) <= tolerance) dp = 0;
+    const q = vertices[i + 1] ?? vertices[0];
+    let dq = a * q[0] + b * q[1] + c;
     if (Math.abs(dq) <= tolerance) dq = 0;
     if (dp >= 0) inside.push(p);
     if (keepOutside && dp <= 0) outside.push(p);
@@ -42,6 +42,8 @@ function split(vertices, a, b, c, tolerance, keepOutside = true) {
       inside.push(crossing);
       if (keepOutside) outside.push(crossing);
     }
+    p = q;
+    dp = dq;
   }
   return [inside, outside];
 }
@@ -49,7 +51,7 @@ function split(vertices, a, b, c, tolerance, keepOutside = true) {
 function projectedFootprint(receiver, planes) {
   if (!planes) return null;
   let uv = square, previousOrigin, delta, tolerance;
-  const size = Math.hypot(...receiver.axisU) + Math.hypot(...receiver.axisV);
+  const size = receiver.axisLengthSum ?? Math.hypot(...receiver.axisU) + Math.hypot(...receiver.axisV);
   for (let i = 0; i < planes.length; i++) {
     const { normal, origin } = planes[i];
     if (origin !== previousOrigin) {
@@ -82,33 +84,59 @@ function footprintEdges(polygon) {
 }
 
 const polygonBounds = new WeakMap();
+function polygonExtent(uv) {
+  let left = Infinity, right = -Infinity, bottom = Infinity, top = -Infinity;
+  for (const p of uv) {
+    const u = p[0], v = p[1];
+    left = Math.min(left, u);
+    right = Math.max(right, u);
+    bottom = Math.min(bottom, v);
+    top = Math.max(top, v);
+  }
+  return [left, right, bottom, top];
+}
 export function boundsOf(uv) {
   let box = polygonBounds.get(uv);
   if (!box) {
-    let left = Infinity, right = -Infinity, bottom = Infinity, top = -Infinity;
-    for (const p of uv) {
-      const u = p[0], v = p[1];
-      left = Math.min(left, u);
-      right = Math.max(right, u);
-      bottom = Math.min(bottom, v);
-      top = Math.max(top, v);
-    }
-    box = [left, right, bottom, top];
+    box = polygonExtent(uv);
     polygonBounds.set(uv, box);
   }
   return box;
 }
-function partitionReceiver(footprints, initial) {
-  let lit = initial ? initial.filter(c => c.lit).map(c => c.uv) : [square];
-  const dark = initial ? initial.filter(c => !c.lit).map(c => c.uv) : [];
+function cutFootprints(footprints, lit, dark, bounds, recordCut) {
+  let index=0;
   for (const polygon of footprints.values()) {
     if (!lit.length) break;
-    const edges = footprintEdges(polygon), next = [], mask = boundsOf(polygon);
+    const next = [], mask = bounds(polygon);
+    let edges, span, affected=false;
     for (const original of lit) {
-      const b = boundsOf(original);
+      const b = bounds(original);
       if (mask[0] >= b[1] || mask[1] <= b[0] || mask[2] >= b[3] || mask[3] <= b[2]) {
         next.push(original);
         continue;
+      }
+      edges ??= footprintEdges(polygon);
+      // Thin oblique masks have overlapping axis-aligned boxes even when
+      // their supporting strips are disjoint. The full cut would restore
+      // the original polygon on discovering the separating edge.
+      if (lit.length > 2 && !dark) {
+        if (span === undefined) {
+          const e = edges.reduce((best, e) => e[0]*e[0] + e[1]*e[1] > best[0]*best[0] + best[1]*best[1] ? e : best);
+          const u = e[0], v = e[1], along = polygon.map(p => u*p[0]+v*p[1]);
+          const lo = Math.min(...along), hi = Math.max(...along);
+          const pad = 1e-11*(Math.abs(u)+Math.abs(v));
+          span = (hi-lo) < .4*(u*u+v*v) ? [u,v,lo-pad,hi+pad] : null;
+        }
+        if (span) {
+          const [u,v,lo,hi] = span;
+          let below = true, above = true;
+          for (const p of original) {
+            const d=u*p[0]+v*p[1];
+            below &&= d<lo; above &&= d>hi;
+            if (!below && !above) break;
+          }
+          if (below || above) { next.push(original); continue; }
+        }
       }
       const uncovered = [];
       let intersection = original;
@@ -123,7 +151,8 @@ function partitionReceiver(footprints, initial) {
         if (hasArea(outside)) uncovered.push(outside);
       }
       if (intersection) {
-        dark.push(intersection);
+        affected=true;
+        dark?.push(intersection);
         next.push(...uncovered);
       } else {
         // A disjoint footprint should not leave artificial cuts behind.
@@ -131,8 +160,21 @@ function partitionReceiver(footprints, initial) {
       }
     }
     lit = next;
+    if(affected && recordCut)recordCut(index);
+    index++;
   }
-  return [...lit.map(uv => ({ uv, lit: true })), ...dark.map(uv => ({ uv, lit: false }))];
+  return lit;
+}
+
+// Finite-source integration consumes only the surviving polygons. The transient
+// aperture masks need neither an identity cache nor a list of already dark cells.
+function partitionReceiver(footprints, initial, visibleOnly = false, recordCut) {
+  const lit = initial ? initial.filter(c => c.lit).map(c => c.uv) : [square];
+  const dark = visibleOnly ? null : initial ? initial.filter(c => !c.lit).map(c => c.uv) : [];
+  const visible = cutFootprints(footprints, lit, dark, visibleOnly ? polygonExtent : boundsOf,recordCut);
+  const cells = visible.map(uv => ({ uv, lit: true }));
+  if (dark) for (const uv of dark) cells.push({ uv, lit: false });
+  return cells;
 }
 
 export { square, projectedFootprint, partitionReceiver, split };

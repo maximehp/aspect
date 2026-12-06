@@ -14,7 +14,7 @@ import {
 } from './contour-polynomial.js';
 import { dot, cross, sub, unit } from './cpu-geometry.js';
 import { filletFootprint } from './fillet-footprint.js';
-import { boundsOf, split } from '../research/lighting/aperture-partition.js';
+import { boundsOf, split } from './aperture-partition.js';
 import { emittedMeasure } from './angular-moments.js';
 import { cosineMeasure } from './angular-aperture.js';
 const clamp = (x) => Math.max(-1, Math.min(1, x));

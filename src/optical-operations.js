@@ -42,6 +42,17 @@ export function dielectric(incident, outwardNormal, exteriorIndex, interiorIndex
   };
 }
 
+// Both interfaces of a thin parallel plate are in the same exterior medium.
+export function paneTransmission(cosine, ior) {
+  if (ior === 1) return 1;
+  const c = Math.min(1, Math.abs(cosine));
+  const ct = Math.sqrt(1 - (1 - c * c) / (ior * ior));
+  const rs = (c - ior * ct) / (c + ior * ct);
+  const rp = (ior * c - ct) / (ior * c + ct);
+  const R = 0.5 * (rs * rs + rp * rp);
+  return (1 - R) / (1 + R);
+}
+
 export function phaseHG(g = 0) {
   if (!(Math.abs(g) < 1)) throw RangeError('HG anisotropy must lie strictly between -1 and 1.');
   if (g === 0) return () => 1 / (4 * Math.PI);

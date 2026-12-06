@@ -8,10 +8,10 @@
 <link rel="stylesheet" href="./room.css">
 </head>
 <body>
-<header><strong>3D vector engine</strong><span>Diffuse global illumination</span></header>
+<header><strong>3D vector engine</strong><span>Global illumination</span></header>
 <main>
   <section class="stage">
-    <div class="stage-head"><h1>Room study</h1><output id="dimensions" aria-label="Frame resolution"></output></div>
+    <div class="stage-head"><h1 id="scene-title">Limestone studio</h1><output id="dimensions" aria-label="Frame resolution"></output></div>
     <div class="room-view">
       <div class="frame">
         <div id="room" role="region" tabindex="0" aria-label="Walkable studio. Drag to look and use W A S D to move."></div>
@@ -24,16 +24,74 @@
       </div>
       <p id="field-status" role="status">Preparing the scene illumination.</p>
     </div>
+    <p id="scene-caption"></p>
     <p id="problem" role="alert" hidden></p>
-    <div class="navigation"><span>Drag to look · WASD to walk</span><button id="reset-camera" type="button">Reset view</button></div>
+    <div class="navigation"><span>Drag to look · WASD to walk</span><div class="camera-views"><button id="pool-detail" type="button" hidden>View cork</button> <button id="pool-view" type="button" hidden>Dive underwater</button> <button id="window-view" type="button" hidden>View window</button> <button id="reset-camera" type="button">Reset view</button></div></div>
     <div class="touch-controls" aria-label="Walk"><button data-move="KeyA" aria-label="Step left">←</button><button data-move="KeyW" aria-label="Step forward">↑</button><button data-move="KeyS" aria-label="Step back">↓</button><button data-move="KeyD" aria-label="Step right">→</button></div>
   </section>
   <aside>
     <h2>Room controls</h2>
+    <label for="assembly">Scene</label>
+    <select id="assembly"><option value="limestone">Limestone studio</option><option value="courtyard">Rose courtyard</option><option value="pool">Arcade pool</option><option value="imports">External models</option><option value="area-light">Area light and blocker</option><option value="lamp-sequence">Moving finite lamp</option><optgroup label="Reference scenes"><option value="room">Original matte studio</option><option value="window">Window surround and bench face</option><option value="horizon">Window surround and bench leg</option><option value="seat-window">Window surround and complete bench seat</option><option value="seat">Bench seat</option><option value="slat">Single rounded slat</option><option value="shelves">Crossed shelves</option><option value="materials">Material test room</option></optgroup></select>
+    <div id="lamp-sequence-controls" hidden>
+      <label for="lamp-frame">Lamp sequence</label>
+      <input id="lamp-frame" type="range" min="0" max="60" step="1" value="0">
+      <button type="button" id="lamp-replay">Play sequence</button>
+    </div>
+    <div id="blocker-controls" hidden>
+      <label for="blocker-x">Blocker X (m)</label><input id="blocker-x" type="number" step="any" value="0">
+      <label for="blocker-y">Blocker height (m)</label><input id="blocker-y" type="number" step="any" value="0.92">
+      <label for="blocker-z">Blocker Z (m)</label><input id="blocker-z" type="number" step="any" value="0">
+    </div>
+    <div id="import-controls" hidden>
+      <label for="mesh-asset">Model</label>
+      <select id="mesh-asset"><option value="robot">Expressive robot</option><option value="lantern">Signal lanterns</option></select>
+      <label for="mesh-files">Open local model and companion files</label>
+      <input id="mesh-files" type="file" multiple aria-describedby="mesh-help">
+      <button type="button" id="mesh-folder-button">Open a glTF folder</button>
+      <input id="mesh-folder" type="file" webkitdirectory multiple hidden>
+      <p id="mesh-help">Choose a GLB, a glTF with its buffers and textures, or a Minecraft Java block resource-pack ZIP.</p>
+      <div id="mesh-choice-row" hidden><label id="mesh-choice-label" for="mesh-choice">Pose</label><select id="mesh-choice"></select></div>
+      <div id="mesh-time-row" hidden><label for="mesh-time">Pose time <output id="mesh-clock"></output></label><input type="range" id="mesh-time" min="0" max="1000" value="0"></div>
+      <p id="mesh-status" role="status"></p>
+    </div>
+    <div id="pool-controls" hidden>
+      <label for="water-state">Water</label>
+      <select id="water-state"><option value="crossed">Crossed waves and paddle</option><option value="stroke">Paddle from still water</option><option value="quiet">Still water</option><option value="pour">Pour into pool</option><option value="catch">Catch pour in tray</option></select>
+      <label for="pool-time">Time <output id="pool-clock">0.00 s</output></label>
+      <input id="pool-time" type="range" min="0" max="10.8" value="0" step=".01">
+      <div class="pool-actions"><button type="button" id="pool-play">Play</button><button type="button" id="pool-replay">Replay</button></div>
+      <label for="sun-angle">Sun azimuth <output id="sun-angle-value">−57°</output></label>
+      <input id="sun-angle" type="range" min="-160" max="160" value="-57" step="1">
+      <label for="pool-screen">Timber screen offset <output id="pool-screen-value">0.0 m</output></label>
+      <input id="pool-screen" type="range" min="-2" max="2" value="0" step=".1">
+    </div>
+    <div id="material-controls" hidden>
+      <label for="specimen">Optical material</label>
+      <select id="specimen"><option value="mixed">All materials</option><option value="matte">Matte control</option><option value="pane">Flat glass pane</option><option value="glass">Glass sphere</option><option value="mirror">Planar mirror</option><option value="gloss">Glossy reflector</option><option value="absorbing air">Absorbing air</option><option value="dust">Dust cloud</option><option value="putty">Matte putty</option><option value="gel">Absorbing gel</option><option value="wax">Scattering wax</option></select>
+      <label for="roughness">Reflector roughness <output for="roughness" id="roughness-value">0.22</output></label><input id="roughness" type="range" min=".05" max=".65" value=".22" step=".01">
+      <label for="material-angle">Blind angle (degrees) <output for="material-angle" id="material-angle-value">0</output></label><input id="material-angle" type="range" min="-60" max="60" value="0" step="any">
+      <label for="density">Medium density <output for="density" id="density-value">1</output></label><input id="density" type="range" min="0" max="4" value="1" step=".1">
+      <label for="cloud-move">Cloud offset (m) <output for="cloud-move" id="cloud-move-value">0</output></label><input id="cloud-move" type="range" min="-.45" max=".45" value="0" step=".01">
+      <label for="source-move">Source offset (m) <output for="source-move" id="source-move-value">0</output></label><input id="source-move" type="range" min="-.45" max=".45" value="0" step=".01">
+      <label class="check"><input id="deform" type="checkbox"> Flatten wedge</label>
+    </div>
+    <div id="shelf-controls" hidden>
+      <label for="reflector">Freestanding reflector</label>
+      <select id="reflector"><option value="matte">Matte</option><option value="black">Absorbing</option><option value="absent">Removed</option></select>
+      <label class="check"><input type="checkbox" id="near-wall"> Move lamp beside the return wall</label>
+    </div>
+    <div id="light-type-controls">
     <label for="illumination">Light source</label>
-    <select id="illumination"><option value="lamp">Point lamp</option><option value="ceiling">Spatial RGB ceiling</option></select>
+    <select id="illumination"><option value="lamp">Point lamp</option><option value="ceiling">Spatial RGB ceiling</option><option value="finite" hidden disabled>Finite area lamp</option></select>
+    </div>
     <label for="lamp">Source intensity <output id="lamp-value" for="lamp">100%</output></label>
     <input type="range" id="lamp" min="0" max="160" value="100">
+    <div id="legacy-controls">
+    <label for="lamp-height">Lamp height offset <output id="lamp-height-value">0 cm</output></label>
+    <input type="range" id="lamp-height" min="-50" max="50" value="0">
+    <label for="lamp-depth">Lamp depth offset <output id="lamp-depth-value">0 cm</output></label>
+    <input type="range" id="lamp-depth" min="-50" max="50" value="0">
     <label for="slats">Window geometry</label>
     <select id="slats"><option value="1">Single slat</option><option value="9">Full blind</option></select>
     <label class="check"><input type="checkbox" id="animate"> Animate slats</label>
@@ -52,13 +110,18 @@
     <select id="layout"><option value="studio">Studio</option><option value="alternate">Rearranged studio</option></select>
     <label for="floor">Floor material</label>
     <select id="floor"><option value="limestone">Limestone</option><option value="red">Red tile</option><option value="blue">Cobalt tile</option></select>
+    </div>
     <h2>Rendering</h2>
     <label class="check"><input type="checkbox" id="cap-fps" checked> Cap FPS to display refresh</label>
+    <div id="research-links">
     <a href="./motion.html">Continuous motion benchmark at 4K</a>
-    <a id="reference-image" href="./benchmarks/studio-response.png">Compare the research field and path reference</a>
+    </div>
+    <label for="pixel-sampling">Pixel sampling</label>
+    <select id="pixel-sampling"><option value="full">Full quality</option><option value="adaptive">Adaptive matte</option></select>
     <label for="resolution">Output</label>
-    <select id="resolution"><option value="90">160 × 90</option><option value="native">Fit viewport</option><option value="1080">1920 × 1080</option><option value="2160">3840 × 2160</option></select>
+    <select id="resolution"><option value="90">160 × 90</option><option value="360">640 × 360</option><option value="540">960 × 540</option><option value="native">Fit viewport</option><option value="1080">1920 × 1080</option><option value="2160">3840 × 2160</option></select>
   </aside>
 </main>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
 <script type="module" src="./src/app.js"></script>
 </body></html>

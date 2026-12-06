@@ -7,6 +7,17 @@ function ratio(n, d = 1n) {
     n = -n;
     d = -d;
   }
+  if (!n) return { n: 0n, d: 1n };
+  if (d === 1n) return { n, d };
+  // A binary coordinate and all sums and products of such coordinates
+  // have power-of-two denominators. Their gcd is the smaller of the
+  // denominator and the lowest set bit, also for negative numerators.
+  if (!(d & (d - 1n))) {
+    if (n & 1n) return { n, d };
+    const bit = n & -n;
+    const common = bit < d ? bit : d;
+    return { n: n / common, d: d / common };
+  }
   let a = n < 0n ? -n : n,
     b = d;
   while (b) {
@@ -32,6 +43,7 @@ export function exact(value) {
     return power >= 0 ? ratio(n * 10n ** BigInt(power)) : ratio(n, 10n ** BigInt(-power));
   }
   if (!Number.isFinite(value)) throw TypeError('Expected a finite scalar.');
+  if (Number.isSafeInteger(value)) return { n: BigInt(value), d: 1n };
   bits.setFloat64(0, value);
   const word = bits.getBigUint64(0),
     e = Number((word >> 52n) & 2047n);

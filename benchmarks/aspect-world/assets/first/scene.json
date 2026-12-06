@@ -1,0 +1,908 @@
+{
+  "vertices": "vertices.bin",
+  "indices": "indices.bin",
+  "draws": [
+    {
+      "first": 0,
+      "count": 15138,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0001",
+      "source": "models/Mesh038.obj"
+    },
+    {
+      "first": 15138,
+      "count": 114,
+      "material": 15,
+      "object": 0,
+      "name": "Transluscent_0001",
+      "source": "models/Mesh036.obj"
+    },
+    {
+      "first": 15252,
+      "count": 354,
+      "material": 9,
+      "object": 0,
+      "name": "MattePaint_0001",
+      "source": "models/Mesh035.obj"
+    },
+    {
+      "first": 15606,
+      "count": 3120,
+      "material": 8,
+      "object": 0,
+      "name": "BrushedStainlessSteel_0001",
+      "source": "models/Mesh041.obj"
+    },
+    {
+      "first": 18726,
+      "count": 114,
+      "material": 15,
+      "object": 0,
+      "name": "Transluscent_0002",
+      "source": "models/Mesh040.obj"
+    },
+    {
+      "first": 18840,
+      "count": 354,
+      "material": 9,
+      "object": 0,
+      "name": "MattePaint_0002",
+      "source": "models/Mesh028.obj"
+    },
+    {
+      "first": 19194,
+      "count": 3120,
+      "material": 8,
+      "object": 0,
+      "name": "BrushedStainlessSteel_0002",
+      "source": "models/Mesh022.obj"
+    },
+    {
+      "first": 22314,
+      "count": 2052,
+      "material": 13,
+      "object": 3,
+      "name": "PlantPot_0001",
+      "source": "models/Mesh020.obj"
+    },
+    {
+      "first": 24366,
+      "count": 372,
+      "material": 0,
+      "object": 3,
+      "name": "Dirt_0001",
+      "source": "models/Mesh026.obj"
+    },
+    {
+      "first": 24738,
+      "count": 1368,
+      "material": 17,
+      "object": 3,
+      "name": "Branches_0001",
+      "source": "models/Mesh018.obj"
+    },
+    {
+      "first": 26106,
+      "count": 2448,
+      "material": 16,
+      "object": 3,
+      "name": "Leaves_0001",
+      "source": "models/Mesh025.obj"
+    },
+    {
+      "first": 28554,
+      "count": 1368,
+      "material": 17,
+      "object": 3,
+      "name": "Branches_0002",
+      "source": "models/Mesh060.obj"
+    },
+    {
+      "first": 29922,
+      "count": 2448,
+      "material": 16,
+      "object": 3,
+      "name": "Leaves_0002",
+      "source": "models/Mesh032.obj"
+    },
+    {
+      "first": 32370,
+      "count": 8592,
+      "material": 8,
+      "object": 0,
+      "name": "BrushedStainlessSteel_0003",
+      "source": "models/Mesh016.obj"
+    },
+    {
+      "first": 40962,
+      "count": 8592,
+      "material": 8,
+      "object": 0,
+      "name": "BrushedStainlessSteel_0004",
+      "source": "models/Mesh015.obj"
+    },
+    {
+      "first": 49554,
+      "count": 1944,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0002",
+      "source": "models/Mesh029.obj"
+    },
+    {
+      "first": 51498,
+      "count": 2274,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0003",
+      "source": "models/Mesh043.obj"
+    },
+    {
+      "first": 53772,
+      "count": 1362,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0004",
+      "source": "models/Mesh033.obj"
+    },
+    {
+      "first": 55134,
+      "count": 1362,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0005",
+      "source": "models/Mesh046.obj"
+    },
+    {
+      "first": 56496,
+      "count": 2016,
+      "material": 8,
+      "object": 0,
+      "name": "BrushedStainlessSteel_0005",
+      "source": "models/Mesh049.obj"
+    },
+    {
+      "first": 58512,
+      "count": 1944,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0006",
+      "source": "models/Mesh039.obj"
+    },
+    {
+      "first": 60456,
+      "count": 2220,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0007",
+      "source": "models/Mesh027.obj"
+    },
+    {
+      "first": 62676,
+      "count": 1362,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0008",
+      "source": "models/Mesh050.obj"
+    },
+    {
+      "first": 64038,
+      "count": 2016,
+      "material": 8,
+      "object": 0,
+      "name": "BrushedStainlessSteel_0006",
+      "source": "models/Mesh052.obj"
+    },
+    {
+      "first": 66054,
+      "count": 1362,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0009",
+      "source": "models/Mesh048.obj"
+    },
+    {
+      "first": 67416,
+      "count": 5232,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0010",
+      "source": "models/Mesh024.obj"
+    },
+    {
+      "first": 72648,
+      "count": 36,
+      "material": 5,
+      "object": 0,
+      "name": "Walls_0001",
+      "source": "models/Mesh054.obj"
+    },
+    {
+      "first": 72684,
+      "count": 15138,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0011",
+      "source": "models/Mesh055.obj"
+    },
+    {
+      "first": 87822,
+      "count": 24,
+      "material": 14,
+      "object": 0,
+      "name": "FireplaceGlass",
+      "source": "models/Mesh056.obj"
+    },
+    {
+      "first": 87846,
+      "count": 30,
+      "material": 7,
+      "object": 0,
+      "name": "Mirror",
+      "source": "models/Mesh045.obj"
+    },
+    {
+      "first": 87876,
+      "count": 264,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0012",
+      "source": "models/Mesh063.obj"
+    },
+    {
+      "first": 88140,
+      "count": 294,
+      "material": 9,
+      "object": 0,
+      "name": "MattePaint_0003",
+      "source": "models/Mesh057.obj"
+    },
+    {
+      "first": 88434,
+      "count": 333,
+      "material": 1,
+      "object": 0,
+      "name": "Floor",
+      "source": "models/Mesh019.obj"
+    },
+    {
+      "first": 88767,
+      "count": 648,
+      "material": 5,
+      "object": 0,
+      "name": "Walls_0002",
+      "source": "models/Mesh059.obj"
+    },
+    {
+      "first": 89415,
+      "count": 90,
+      "material": 9,
+      "object": 0,
+      "name": "MattePaint_0004",
+      "source": "models/Mesh042.obj"
+    },
+    {
+      "first": 89505,
+      "count": 984,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0013",
+      "source": "models/Mesh051.obj"
+    },
+    {
+      "first": 90489,
+      "count": 7752,
+      "material": 6,
+      "object": 0,
+      "name": "Paneling_0014",
+      "source": "models/Mesh061.obj"
+    },
+    {
+      "first": 98241,
+      "count": 19776,
+      "material": 3,
+      "object": 1,
+      "name": "Sofa_0001",
+      "source": "models/Mesh047.obj"
+    },
+    {
+      "first": 118017,
+      "count": 20352,
+      "material": 3,
+      "object": 1,
+      "name": "Sofa_0002",
+      "source": "models/Mesh062.obj"
+    },
+    {
+      "first": 138369,
+      "count": 49104,
+      "material": 3,
+      "object": 1,
+      "name": "Sofa_0003",
+      "source": "models/Mesh064.obj"
+    },
+    {
+      "first": 187473,
+      "count": 49104,
+      "material": 3,
+      "object": 1,
+      "name": "Sofa_0004",
+      "source": "models/Mesh014.obj"
+    },
+    {
+      "first": 236577,
+      "count": 49104,
+      "material": 3,
+      "object": 1,
+      "name": "Sofa_0005",
+      "source": "models/Mesh013.obj"
+    },
+    {
+      "first": 285681,
+      "count": 13440,
+      "material": 3,
+      "object": 1,
+      "name": "Sofa_0006",
+      "source": "models/Mesh034.obj"
+    },
+    {
+      "first": 299121,
+      "count": 288,
+      "material": 4,
+      "object": 1,
+      "name": "SofaLegs",
+      "source": "models/Mesh021.obj"
+    },
+    {
+      "first": 299409,
+      "count": 38124,
+      "material": 9,
+      "object": 0,
+      "name": "MattePaint_0005",
+      "source": "models/Mesh012.obj"
+    },
+    {
+      "first": 337533,
+      "count": 720,
+      "material": 9,
+      "object": 0,
+      "name": "MattePaint_0006",
+      "source": "models/Mesh011.obj"
+    },
+    {
+      "first": 338253,
+      "count": 720,
+      "material": 9,
+      "object": 0,
+      "name": "MattePaint_0007",
+      "source": "models/Mesh053.obj"
+    },
+    {
+      "first": 338973,
+      "count": 2052,
+      "material": 13,
+      "object": 3,
+      "name": "PlantPot_0002",
+      "source": "models/Mesh010.obj"
+    },
+    {
+      "first": 341025,
+      "count": 372,
+      "material": 0,
+      "object": 3,
+      "name": "Dirt_0002",
+      "source": "models/Mesh009.obj"
+    },
+    {
+      "first": 341397,
+      "count": 1368,
+      "material": 17,
+      "object": 3,
+      "name": "Branches_0003",
+      "source": "models/Mesh017.obj"
+    },
+    {
+      "first": 342765,
+      "count": 2448,
+      "material": 16,
+      "object": 3,
+      "name": "Leaves_0003",
+      "source": "models/Mesh058.obj"
+    },
+    {
+      "first": 345213,
+      "count": 1368,
+      "material": 17,
+      "object": 3,
+      "name": "Branches_0004",
+      "source": "models/Mesh008.obj"
+    },
+    {
+      "first": 346581,
+      "count": 2448,
+      "material": 16,
+      "object": 3,
+      "name": "Leaves_0004",
+      "source": "models/Mesh007.obj"
+    },
+    {
+      "first": 349029,
+      "count": 6,
+      "material": 10,
+      "object": 2,
+      "name": "Painting",
+      "source": "models/Mesh023.obj"
+    },
+    {
+      "first": 349035,
+      "count": 72,
+      "material": 9,
+      "object": 0,
+      "name": "MattePaint_0008",
+      "source": "models/Mesh006.obj"
+    },
+    {
+      "first": 349107,
+      "count": 72,
+      "material": 11,
+      "object": 2,
+      "name": "PaintingBack",
+      "source": "models/Mesh005.obj"
+    },
+    {
+      "first": 349179,
+      "count": 24,
+      "material": 2,
+      "object": 0,
+      "name": "TableWood_0001",
+      "source": "models/Mesh004.obj"
+    },
+    {
+      "first": 349203,
+      "count": 336,
+      "material": 2,
+      "object": 0,
+      "name": "TableWood_0002",
+      "source": "models/Mesh003.obj"
+    },
+    {
+      "first": 349539,
+      "count": 8154,
+      "material": 12,
+      "object": 0,
+      "name": "Glass_0001",
+      "source": "models/Mesh002.obj"
+    },
+    {
+      "first": 357693,
+      "count": 11136,
+      "material": 18,
+      "object": 0,
+      "name": "BottleCap",
+      "source": "models/Mesh001.obj"
+    },
+    {
+      "first": 368829,
+      "count": 12672,
+      "material": 12,
+      "object": 0,
+      "name": "Glass_0002",
+      "source": "models/Mesh030.obj"
+    },
+    {
+      "first": 381501,
+      "count": 12672,
+      "material": 12,
+      "object": 0,
+      "name": "Glass_0003",
+      "source": "models/Mesh044.obj"
+    },
+    {
+      "first": 394173,
+      "count": 4980,
+      "material": 2,
+      "object": 0,
+      "name": "TableWood_0003",
+      "source": "models/Mesh000.obj"
+    },
+    {
+      "first": 399153,
+      "count": 7104,
+      "material": 2,
+      "object": 0,
+      "name": "TableWood_0004",
+      "source": "models/Mesh037.obj"
+    },
+    {
+      "first": 406257,
+      "count": 23232,
+      "material": 2,
+      "object": 0,
+      "name": "TableWood_0005",
+      "source": "models/Mesh031.obj"
+    }
+  ],
+  "materials": [
+    {
+      "name": "DirtBSDF",
+      "base": [
+        0.098504,
+        0.045968,
+        0.035887,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "FloorBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "wood.jpg",
+      "metallic": 0,
+      "roughness": 0.3872983346207417,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "TableWoodBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "wood5.jpg",
+      "metallic": 0,
+      "roughness": 0.22360679774997896,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "SofaBSDF",
+      "base": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "SofaLegsBSDF",
+      "base": [
+        0.1,
+        0.1,
+        0.1,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "WallsBSDF",
+      "base": [
+        0.1,
+        0.1,
+        0.1,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "PanelingBSDF",
+      "base": [
+        0.8,
+        0.8,
+        0.8,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.4472135954999579,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "MirrorBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.12,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BrushedStainlessSteelBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 1,
+      "roughness": 0.1414213562373095,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "MattePaintBSDF",
+      "base": [
+        0.578596,
+        0.578596,
+        0.578596,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "PaintingBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "picture8.jpg",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "PaintingBackBSDF",
+      "base": [
+        0.26,
+        0.25,
+        0.14,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "GlassBSDF",
+      "base": [
+        0.65,
+        0.65,
+        0.65,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "PlantPotBSDF",
+      "base": [
+        0.1,
+        0.1,
+        0.1,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "FireplaceGlassBSDF",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.03162277660168379,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "TransluscentBSDF",
+      "base": [
+        0.9,
+        0.9,
+        0.9,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "LeavesBSDF",
+      "base": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "leaf.png",
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": 0.5,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BranchesBSDF",
+      "base": [
+        0.160444,
+        0.0824142,
+        0.0199178,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    },
+    {
+      "name": "BottleCapBSDF",
+      "base": [
+        0.456263,
+        0.0,
+        0.0,
+        1
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.67,
+      "cutoff": -1,
+      "mrTexture": null,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveTexture": null
+    }
+  ]
+}

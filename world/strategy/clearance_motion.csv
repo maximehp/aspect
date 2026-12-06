@@ -1,0 +1,4 @@
+scene,mode,oldOpen,oldClose,liveOpen,liveClose,oldStale,oldFalse,oldGlobal,oldBox,oldLocal,liveStale,liveFalse,liveGlobal,liveBox,liveLocal,projectedTotal,projectedCandidate,projectedFalse,projectedGlobal,projectedBox,projectedLocal,projectedCenter,guardedWrong
+town,gap,42996,13999,44176,299486,114305,86,57256,33149,114219,0,0,0,0,0,2275648,25781,0,15402,0,25706,19991,0
+second,wave,50360,42164,153427,143537,20349,688,0,15422,19608,264,9,0,33,255,1710080,14299,15,0,12434,14284,6265,0
+second,gap,50360,42164,153427,143537,14866,649,0,11122,14199,738,80,0,57,658,1710080,8773,124,0,7538,8649,3814,0
